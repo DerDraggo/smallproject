@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🔥 DE Hardware & Insane Deal Live-Tracker</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0f1117; color: #e6edf3; margin: 0; padding: 18px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; border-bottom: 1px solid #262c36; padding-bottom: 12px; }
+  h1 { margin: 0; font-size: 1.35rem; }
+  .status { font-size: 0.88rem; color: #8b949e; margin-top: 4px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  button { background: #1c2128; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px; padding: 7px 13px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+  button:hover, button.active { background: #238636; border-color: #2ea043; }
+  button.insane-btn.active { background: #da3633; border-color: #f85149; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+  .card.insane { border-color: #f85149; box-shadow: 0 0 12px rgba(248,81,73,0.25); }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .badge { font-size: 0.74rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: #1f6feb; }
+  .badge.insane { background: #da3633; }
+  .price { font-size: 1.12rem; font-weight: 800; color: #3fb950; }
+  .title { font-size: 0.96rem; font-weight: 600; line-height: 1.35; }
+  .title a { color: #e6edf3; text-decoration: none; }
+  .title a:hover { color: #58a6ff; text-decoration: underline; }
+  .meta { font-size: 0.78rem; color: #8b949e; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .reason { font-size: 0.8rem; color: #f0b429; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🔥 DE Hardware &amp; Insane Deal Live-Tracker (24/7 Cloud)</h1>
+    <div class="status" id="status">Lade Deals...</div>
+  </div>
+  <button onclick="loadDeals()">🔄 Aktualisieren</button>
+</header>
+<div class="controls" id="filters">
+  <button class="active" onclick="setFilter('ALL', this)">Alle</button>
+  <button class="insane-btn" onclick="setFilter('INSANE', this)">🔥 Nur Insane Deals</button>
+  <button onclick="setFilter('GPU', this)">Grafikkarten</button>
+  <button onclick="setFilter('RAM', this)">RAM</button>
+  <button onclick="setFilter('HDD', this)">Große HDDs</button>
+  <button onclick="setFilter('SSD', this)">SSDs</button>
+  <button onclick="setFilter('PREBUILT', this)">Fertig-PCs</button>
+  <button onclick="setFilter('MINI-PC', this)">Mini-PCs / Pi</button>
+</div>
+<div class="grid" id="deals"></div>
+<script>
+let currentFilter = 'ALL';
+let allData = { deals: [] };
+
+function setFilter(f, btn) {
+  currentFilter = f;
+  document.querySelectorAll('#filters button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  render();
+}
+
+function render() {
+  const list = (allData.deals || []).filter(d => {
+    if (currentFilter === 'ALL') return true;
+    if (currentFilter === 'INSANE') return d.is_insane === 1;
+    return d.category === currentFilter;
+  });
+  document.getElementById('status').innerText =
+    `Letzter Cloud-Scan: ${allData.last_scan || '-'} | Geprüfte Einträge: ${allData.total_checked || 0} | Angezeigt: ${list.length}`;
+  const container = document.getElementById('deals');
+  if (!list.length) {
+    container.innerHTML = '<p style="color:#8b949e">Noch keine Treffer in dieser Kategorie. Sobald der nächste GitHub-Actions-Scan läuft, erscheinen hier alle Deals.</p>';
+    return;
+  }
+  container.innerHTML = list.map(d => `
+    <div class="card ${d.is_insane ? 'insane' : ''}">
+      <div class="top">
+        <span class="badge ${d.is_insane ? 'insane' : ''}">${d.is_insane ? '🔥 INSANE · ' : ''}${d.category}</span>
+        <span class="price">${d.price ? Number(d.price).toFixed(2) + ' €' : 'Preis im Link'}</span>
+      </div>
+      <div class="title"><a href="${d.link}" target="_blank" rel="noopener">${d.title}</a></div>
+      ${d.unit_metric ? `<div class="reason">📊 ${d.unit_metric}</div>` : ''}
+      <div class="reason">⚡ ${d.reason}</div>
+      <div class="meta"><span>📡 ${d.source}</span><span>🕒 ${d.seen_at}</span></div>
+    </div>
+  `).join('');
+}
+
+async function loadDeals() {
+  try {
+    const res = await fetch('./deals.json?t=' + Date.now());
+    allData = await res.json();
+    render();
+  } catch (e) {
+    document.getElementById('status').innerText = 'Fehler beim Laden von deals.json: ' + e;
+  }
+}
+loadDeals();
+setInterval(loadDeals, 60000);
+</script>
+</body>
+</html>

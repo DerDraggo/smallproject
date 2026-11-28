@@ -1,0 +1,68 @@
+{
+  "poll_interval_seconds": 180,
+  "dashboard_port": 8765,
+  "notifications": {
+    "windows_toast": true,
+    "only_notify_insane_or_watched": true,
+    "discord_webhook_url": "",
+    "ntfy_topic_url": "",
+    "telegram_bot_token": "",
+    "telegram_chat_id": ""
+  },
+  "feeds": [
+    { "name": "MyDealz Hot", "url": "https://www.mydealz.de/rss/hot", "default_cat": "ALL" },
+    { "name": "MyDealz Neu", "url": "https://www.mydealz.de/rss/new", "default_cat": "ALL" },
+    { "name": "MyDealz Grafikkarten", "url": "https://www.mydealz.de/rss/gruppe/grafikkarten", "default_cat": "GPU" },
+    { "name": "MyDealz Arbeitsspeicher", "url": "https://www.mydealz.de/rss/gruppe/arbeitsspeicher", "default_cat": "RAM" },
+    { "name": "MyDealz SSD", "url": "https://www.mydealz.de/rss/gruppe/ssd", "default_cat": "SSD" },
+    { "name": "MyDealz Festplatten", "url": "https://www.mydealz.de/rss/gruppe/festplatten", "default_cat": "HDD" },
+    { "name": "MyDealz Gaming-PC", "url": "https://www.mydealz.de/rss/gruppe/gaming-pc", "default_cat": "PREBUILT" },
+    { "name": "MyDealz Mini-PC", "url": "https://www.mydealz.de/rss/gruppe/mini-pc", "default_cat": "MINI-PC" },
+    { "name": "MyDealz Elektronik", "url": "https://www.mydealz.de/rss/gruppe/elektronik", "default_cat": "ALL" },
+    { "name": "DealDoktor", "url": "https://www.dealdoktor.de/feed/", "default_cat": "ALL" },
+    { "name": "Schnaeppchenfuchs", "url": "https://schnaeppchenfuchs.com/feed", "default_cat": "ALL" },
+    { "name": "Mein-Deal", "url": "https://www.mein-deal.com/feed/", "default_cat": "ALL" },
+    { "name": "China-Gadgets", "url": "https://www.china-gadgets.de/feed/", "default_cat": "ALL" },
+    { "name": "Reddit r/buildapcsalesDE", "url": "https://www.reddit.com/r/buildapcsalesDE/new/.rss", "default_cat": "ALL" }
+  ],
+  "insane_keywords": [
+    "preisfehler", "bestpreis", "tiefstpreis", "abverkauf", "mindstar", "aldi", "lidl", "medion", "refurbished", "warehouse"
+  ],
+  "rules": {
+    "GPU": {
+      "keywords": ["rtx 5090", "rtx 5080", "rtx 5070 ti", "rtx 5070", "rtx 5060 ti", "rtx 4090", "rtx 3090", "rx 9070 xt", "rx 9070", "rx 7900 xtx", "grafikkarte"],
+      "insane_max_price_by_keyword": {
+        "rtx 5090": 2600,
+        "rtx 5080": 1350,
+        "rtx 5070 ti": 980,
+        "rtx 4090": 1650,
+        "rtx 3090": 750,
+        "rx 9070 xt": 750,
+        "rtx 5060 ti": 450
+      }
+    },
+    "RAM": {
+      "keywords": ["ddr4", "ddr5", "arbeitsspeicher", "ram kit", "32gb", "64gb", "128gb", "corsair vengeance", "kingston fury", "g.skill", "crucial pro"],
+      "max_eur_per_gb_ddr4": 3.5,
+      "max_eur_per_gb_ddr5": 6.5
+    },
+    "HDD": {
+      "keywords": ["hdd", "festplatte", "exos", "ironwolf", "wd elements", "wd red", "my book", "toshiba mg", "seagate", "nas festplatte", "12tb", "14tb", "16tb", "18tb", "20tb", "22tb", "24tb"],
+      "min_tb": 8,
+      "insane_max_eur_per_tb": 15.0
+    },
+    "SSD": {
+      "keywords": ["nvme", "m.2", "ssd", "sn850x", "990 pro", "nm790", "kc3000", "crucial t500", "p310", "lexar"],
+      "min_tb": 2,
+      "insane_max_eur_per_tb": 60.0
+    },
+    "PREBUILT": {
+      "keywords": ["gaming pc", "gaming-pc", "komplett-pc", "fertig-pc", "dubaro", "csl sprint", "memorypc", "erazer", "medion pc", "aldi pc", "7800x3d", "9800x3d"],
+      "insane_max_price": 2200
+    },
+    "MINI-PC": {
+      "keywords": ["mini-pc", "mini pc", "n100", "n150", "beelink", "gmktec", "geekom", "minisforum", "nipogi", "raspberry pi 5", "raspberry pi 4", "orange pi 5", "thinkcentre", "elitedesk", "optiplex micro"],
+      "insane_max_price": 190
+    }
+  }
+}
