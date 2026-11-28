@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-28 17:10 UTC",
+  "last_scan": "2026-11-28 22:12 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,61 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hp-15-fd0151ng-156-fhd-ips-intel-n250-8gb-ram-512gb-ssd-win-11-home-fur-30299eur-inkl-versand-mit-code-nbb150-bei-notebooksbilliger-2885026",
+      "title": "HP Laptop 15-fd0151ng (15,6\" FHD IPS, Intel N250, 8GB RAM, 512GB SSD, Win 11 Home) für 302,99€ inkl. Versand mit Code NBB150",
+      "link": "https://www.mydealz.de/deals/hp-15-fd0151ng-156-fhd-ips-intel-n250-8gb-ram-512gb-ssd-win-11-home-fur-30299eur-inkl-versand-mit-code-nbb150-bei-notebooksbilliger-2885026",
+      "source": "MyDealz Neu",
+      "merchant": "notebooksbilliger",
+      "category": "SSD",
+      "price": 294.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 28 Nov 2026 22:18:56 +0100",
+      "pub_ts": 1795900736,
+      "seen_at": "2026-11-28 22:12 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/laptop-hp-omnibook-5-16-zoll-2884979",
+      "title": "Laptop HP OmniBook 5 16 Zoll",
+      "link": "https://www.mydealz.de/deals/laptop-hp-omnibook-5-16-zoll-2884979",
+      "source": "MyDealz Elektronik",
+      "merchant": "Böttcher AG",
+      "category": "RAM",
+      "price": 753.84,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Böttcher AG",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 28 Nov 2026 20:50:53 +0100",
+      "pub_ts": 1795895453,
+      "seen_at": "2026-11-28 22:12 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-macbook-air-136-2025-m4-16-gb-ram-256-gb-ssd-polarstern-mediamarkt-2884948",
+      "title": "Apple MacBook Air 13,6″ (2025) – M4, 16 GB RAM, 256 GB SSD, Polarstern (MediaMarkt)",
+      "link": "https://www.mydealz.de/deals/apple-macbook-air-136-2025-m4-16-gb-ram-256-gb-ssd-polarstern-mediamarkt-2884948",
+      "source": "MyDealz Elektronik",
+      "merchant": "MediaMarkt",
+      "category": "SSD",
+      "price": 769.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 28 Nov 2026 19:31:19 +0100",
+      "pub_ts": 1795890679,
+      "seen_at": "2026-11-28 22:12 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
       "title": "Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
@@ -787,26 +842,6 @@
       "reason": "Aktueller Treffer",
       "published": "Sun, 22 Nov 2026 00:16:43 +0100",
       "pub_ts": 1795303003,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/prime-seagate-8tb-expansion-desktop-festplatte-microb-to-usb-c-stnp8000400-2878211",
-      "title": "[Prime] Seagate 8TB Expansion Desktop-Festplatte | MicroB to USB-C (STNP8000400)",
-      "link": "https://www.mydealz.de/deals/prime-seagate-8tb-expansion-desktop-festplatte-microb-to-usb-c-stnp8000400-2878211",
-      "source": "MyDealz Festplatten",
-      "merchant": "Amazon",
-      "category": "HDD",
-      "price": 233.99,
-      "unit_metric": "29.25 €/TB (8 TB)",
-      "specs": [
-        "🏪 Amazon",
-        "💾 8 TB",
-        "📦 Extern"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 21 Nov 2026 21:38:09 +0100",
-      "pub_ts": 1795293489,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
