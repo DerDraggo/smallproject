@@ -1,0 +1,38 @@
+name: 24/7 Hardware Deal Scanner
+
+on:
+  schedule:
+    # Alle 15 Minuten automatisch (100% kostenlos auf GitHub!)
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Deals scannen & Push-Alarme senden
+        env:
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python cloud_scan.py
+
+      - name: Live-Website (docs/deals.json) aktualisieren
+        run: |
+          git config user.name "Deal Tracker Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/deals.json
+          git diff --staged --quiet || git commit -m "Update deals $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
