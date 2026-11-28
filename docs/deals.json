@@ -1,11 +1,76 @@
 {
-  "last_scan": "2026-11-28 06:10 UTC",
+  "last_scan": "2026-11-28 15:27 UTC",
   "total_checked": 306,
   "feed_errors": [
     "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/black-friday-corsair-corsair-vengeance-rgb-32-gb-216-gb-ddr5-7000-cl34-intel-xmp-30-fur-65499-eur-vgp-ca-700-eur-2884541",
+      "title": "[Black Friday/Corsair/Enthusiasten] Corsair Vengeance RGB 32 GB (2×16 GB) DDR5-7000 CL34, Intel XMP 3.0 für 654,99 € (VGP: ca. 700 €)",
+      "link": "https://www.mydealz.de/deals/black-friday-corsair-corsair-vengeance-rgb-32-gb-216-gb-ddr5-7000-cl34-intel-xmp-30-fur-65499-eur-vgp-ca-700-eur-2884541",
+      "source": "MyDealz Arbeitsspeicher",
+      "category": "RAM",
+      "price": 654.99,
+      "unit_metric": "20.47 €/GB (32 GB)",
+      "is_insane": 0,
+      "reason": "Treffer in Watchlist",
+      "published": "Sat, 28 Nov 2026 08:19:42 +0100",
+      "seen_at": "2026-11-28 15:27 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
+      "title": "Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
+      "source": "MyDealz Elektronik",
+      "category": "SSD",
+      "price": 62.0,
+      "unit_metric": "",
+      "is_insane": 0,
+      "reason": "Treffer in Watchlist",
+      "published": "Sat, 28 Nov 2026 14:24:16 +0100",
+      "seen_at": "2026-11-28 15:27 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/lokal-mm-bad-durrheim-mac-studio-m4-max-prozessor-36gb-ram-512gb-ssd-2884742",
+      "title": "(Lokal MM Bad Dürrheim) Mac Studio M4 Max Prozessor 36GB RAM, 512GB SSD",
+      "link": "https://www.mydealz.de/deals/lokal-mm-bad-durrheim-mac-studio-m4-max-prozessor-36gb-ram-512gb-ssd-2884742",
+      "source": "MyDealz Elektronik",
+      "category": "SSD",
+      "price": 249.5,
+      "unit_metric": "",
+      "is_insane": 0,
+      "reason": "Treffer in Watchlist",
+      "published": "Sat, 28 Nov 2026 12:42:49 +0100",
+      "seen_at": "2026-11-28 15:27 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cb-lenovo-thinkbook-14x-gen-1-laptop-core-ultra-5-226v-16gb-ddr5-2884721",
+      "title": "(CB) Lenovo ThinkBook 14x Gen 1 Laptop Core Ultra 5 226V, 16GB DDR5",
+      "link": "https://www.mydealz.de/deals/cb-lenovo-thinkbook-14x-gen-1-laptop-core-ultra-5-226v-16gb-ddr5-2884721",
+      "source": "MyDealz Elektronik",
+      "category": "RAM",
+      "price": 583.98,
+      "unit_metric": "36.50 €/GB (16 GB)",
+      "is_insane": 0,
+      "reason": "Treffer in Watchlist",
+      "published": "Sat, 28 Nov 2026 12:21:18 +0100",
+      "seen_at": "2026-11-28 15:27 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-ascent-gx10-nvidia-dgx-spark-ki-supercomputer-gb10-grace-blackwell-128gb-ram-1tb-ssd-10g-lan-pl-sieger-fur-lokale-ki-2884703",
+      "title": "ASUS Ascent GX10 NVIDIA DGX Spark KI-Supercomputer (GB10 Grace Blackwell, 128GB RAM, 1TB SSD, 10G LAN) P/L-Sieger für lokale KI",
+      "link": "https://www.mydealz.de/deals/asus-ascent-gx10-nvidia-dgx-spark-ki-supercomputer-gb10-grace-blackwell-128gb-ram-1tb-ssd-10g-lan-pl-sieger-fur-lokale-ki-2884703",
+      "source": "MyDealz Elektronik",
+      "category": "RAM",
+      "price": 555.0,
+      "unit_metric": "4.34 €/GB (128 GB)",
+      "is_insane": 0,
+      "reason": "Treffer in Watchlist",
+      "published": "Sat, 28 Nov 2026 12:08:05 +0100",
+      "seen_at": "2026-11-28 15:27 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/preisfehler-ddr5-32gb-einzelmodul-2884494",
       "title": "Preisfehler - DDR5 32GB Einzelmodul",
