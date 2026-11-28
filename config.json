@@ -1,6 +1,7 @@
 {
   "poll_interval_seconds": 180,
   "dashboard_port": 8765,
+  "max_deal_age_days": 7,
   "notifications": {
     "windows_toast": true,
     "only_notify_insane_or_watched": true,
@@ -17,6 +18,7 @@
     { "name": "MyDealz SSD", "url": "https://www.mydealz.de/rss/gruppe/ssd", "default_cat": "SSD" },
     { "name": "MyDealz Festplatten", "url": "https://www.mydealz.de/rss/gruppe/festplatten", "default_cat": "HDD" },
     { "name": "MyDealz Gaming-PC", "url": "https://www.mydealz.de/rss/gruppe/gaming-pc", "default_cat": "PREBUILT" },
+    { "name": "MyDealz PC-Systeme", "url": "https://www.mydealz.de/rss/gruppe/pc-systeme", "default_cat": "PREBUILT" },
     { "name": "MyDealz Mini-PC", "url": "https://www.mydealz.de/rss/gruppe/mini-pc", "default_cat": "MINI-PC" },
     { "name": "MyDealz Elektronik", "url": "https://www.mydealz.de/rss/gruppe/elektronik", "default_cat": "ALL" },
     { "name": "DealDoktor", "url": "https://www.dealdoktor.de/feed/", "default_cat": "ALL" },
@@ -26,11 +28,33 @@
     { "name": "Reddit r/buildapcsalesDE", "url": "https://www.reddit.com/r/buildapcsalesDE/new/.rss", "default_cat": "ALL" }
   ],
   "insane_keywords": [
-    "preisfehler", "bestpreis", "tiefstpreis", "abverkauf", "mindstar", "aldi", "lidl", "medion", "refurbished", "warehouse"
+    "preisfehler", "tiefstpreis", "bestpreis", "abverkauf", "mindstar", "aldi", "lidl", "medion", "warehouse"
   ],
   "rules": {
+    "PREBUILT": {
+      "keywords": [
+        "gaming pc", "gaming-pc", "komplett-pc", "fertig-pc", "komplettsystem",
+        "dubaro", "csl sprint", "csl speed", "memorypc", "memory pc", "krotus",
+        "erazer hunter", "erazer engineer", "medion pc", "aldi pc", "captiva"
+      ],
+      "min_plausible_price": 450,
+      "insane_max_price": 2200
+    },
+    "MINI-PC": {
+      "keywords": [
+        "mini-pc", "mini pc", "n100", "n150", "n95", "beelink", "gmktec",
+        "geekom", "minisforum", "nipogi", "raspberry pi 5", "raspberry pi 4",
+        "orange pi 5", "thinkcentre", "elitedesk", "optiplex micro", "prodesk mini"
+      ],
+      "min_plausible_price": 40,
+      "insane_max_price": 190
+    },
     "GPU": {
-      "keywords": ["rtx 5090", "rtx 5080", "rtx 5070 ti", "rtx 5070", "rtx 5060 ti", "rtx 4090", "rtx 3090", "rx 9070 xt", "rx 9070", "rx 7900 xtx", "grafikkarte"],
+      "keywords": [
+        "rtx 5090", "rtx 5080", "rtx 5070 ti", "rtx 5070", "rtx 5060 ti",
+        "rtx 4090", "rtx 3090", "rx 9070 xt", "rx 9070", "rx 7900 xtx", "grafikkarte"
+      ],
+      "min_plausible_price": 180,
       "insane_max_price_by_keyword": {
         "rtx 5090": 2600,
         "rtx 5080": 1350,
@@ -42,27 +66,30 @@
       }
     },
     "RAM": {
-      "keywords": ["ddr4", "ddr5", "arbeitsspeicher", "ram kit", "32gb", "64gb", "128gb", "corsair vengeance", "kingston fury", "g.skill", "crucial pro"],
+      "keywords": [
+        "ddr4", "ddr5", "arbeitsspeicher", "ram kit", "ram-kit",
+        "corsair vengeance", "kingston fury", "g.skill", "crucial pro"
+      ],
+      "min_plausible_price": 25,
       "max_eur_per_gb_ddr4": 3.5,
       "max_eur_per_gb_ddr5": 6.5
     },
     "HDD": {
-      "keywords": ["hdd", "festplatte", "exos", "ironwolf", "wd elements", "wd red", "my book", "toshiba mg", "seagate", "nas festplatte", "12tb", "14tb", "16tb", "18tb", "20tb", "22tb", "24tb"],
-      "min_tb": 8,
+      "keywords": [
+        "hdd", "festplatte", "exos", "ironwolf", "wd elements", "wd red",
+        "my book", "expansion desktop", "toshiba mg", "nas festplatte", "seagate barracuda"
+      ],
+      "min_tb": 6,
+      "min_plausible_eur_per_tb": 6.0,
       "insane_max_eur_per_tb": 15.0
     },
     "SSD": {
-      "keywords": ["nvme", "m.2", "ssd", "sn850x", "990 pro", "nm790", "kc3000", "crucial t500", "p310", "lexar"],
+      "keywords": [
+        "nvme", "m.2", "ssd", "sn850x", "990 pro", "nm790", "kc3000", "crucial t500", "p310"
+      ],
       "min_tb": 2,
+      "min_plausible_eur_per_tb": 20.0,
       "insane_max_eur_per_tb": 60.0
-    },
-    "PREBUILT": {
-      "keywords": ["gaming pc", "gaming-pc", "komplett-pc", "fertig-pc", "dubaro", "csl sprint", "memorypc", "erazer", "medion pc", "aldi pc", "7800x3d", "9800x3d"],
-      "insane_max_price": 2200
-    },
-    "MINI-PC": {
-      "keywords": ["mini-pc", "mini pc", "n100", "n150", "beelink", "gmktec", "geekom", "minisforum", "nipogi", "raspberry pi 5", "raspberry pi 4", "orange pi 5", "thinkcentre", "elitedesk", "optiplex micro"],
-      "insane_max_price": 190
     }
   }
 }

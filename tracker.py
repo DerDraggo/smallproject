@@ -1,17 +1,13 @@
 #!/usr/bin/env python3
 """
-DE Hardware & Insane Deal Live-Tracker (Zero external dependencies!)
-Monitors MyDealz, DealDoktor, Schnäppchenfuchs, Mein-Deal, China-Gadgets, Reddit DE
-(covering Aldi, Lidl, MindStar, Amazon, eBay, Alternate, NBB, Galaxus, Preisfehler, etc.).
-
-Features:
-- Automatic price, TB/GB, €/TB, and €/GB extraction
-- Category matching (GPU, RAM, HDD, SSD, PREBUILT, MINI-PC)
-- Native Windows 11 Toast Notifications + optional Discord / ntfy.sh / Telegram alerts
-- Local SQLite deduplication (deals.db)
-- Live dark-mode Web Dashboard on http://localhost:8765
+DE Hardware & Insane Deal Live-Tracker v2 (Zero external dependencies!)
+- Exakte Preise & Händler direkt aus MyDealz XML (<pepper:merchant>)
+- Filtert abgelaufene & alte Deals (> max_deal_age_days) automatisch raus
+- Korrekte Kategorie-Priorität (Fertig-PCs & Mini-PCs VOR GPU/RAM/SSD!)
+- Automatische Spec-Tags (Extern/Intern, TB/GB, €/TB, DDR4/DDR5, NVMe/SATA, CPU/GPU, Händler)
 """
 
+import email.utils
 import html
 import json
 import os
@@ -25,7 +21,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -33,7 +29,7 @@ BASE_DIR = Path(__file__).resolve().parent
 CONFIG_PATH = BASE_DIR / "config.json"
 DB_PATH = BASE_DIR / "deals.db"
 
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) HardwareDealTracker/1.0"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) HardwareDealTracker/2.0"
 
 state = {
     "last_scan": "Noch kein Scan",
@@ -57,12 +53,15 @@ def init_db():
             title TEXT NOT NULL,
             link TEXT NOT NULL,
             source TEXT NOT NULL,
+            merchant TEXT,
             category TEXT NOT NULL,
             price REAL,
             unit_metric TEXT,
+            specs TEXT,
             is_insane INTEGER DEFAULT 0,
             reason TEXT,
             published TEXT,
+            pub_ts INTEGER DEFAULT 0,
             seen_at TEXT NOT NULL
         )
         """
@@ -71,31 +70,84 @@ def init_db():
     conn.close()
 
 
-def extract_price(text: str):
-    """Extract lowest plausible EUR price from German deal titles/descriptions."""
-    # Matches patterns like "82,99€", "1.349 €", "€ 299", "299,00 EUR", "ab 149€"
+def parse_eur_string(raw: str):
+    """Parse German/EU price string like '1.222€', '1180,93', '82.99 €' safely."""
+    if not raw:
+        return None
+    s = raw.strip().replace("€", "").replace("EUR", "").replace("eur", "").strip()
+    # Remove spaces
+    s = re.sub(r"\s+", "", s)
+    # Pattern 1: 1.234,56 or 1.234
+    if re.fullmatch(r"\d{1,2}\.\d{3}(?:,\d{1,2})?", s):
+        s = s.replace(".", "").replace(",", ".")
+    # Pattern 2: 1234,56
+    elif re.fullmatch(r"\d{1,5},\d{1,2}", s):
+        s = s.replace(",", ".")
+    # Pattern 3: plain integer or dot-decimal 1234.56
+    elif re.fullmatch(r"\d{1,5}(?:\.\d{1,2})?", s):
+        pass
+    else:
+        return None
+    try:
+        val = float(s)
+        return val if 5.0 <= val <= 20000.0 else None
+    except ValueError:
+        return None
+
+
+def extract_price(title: str, xml_price: str = ""):
+    """Prefer exact XML merchant price; fallback ONLY to clean price patterns in title (never rabatt/gutschein)."""
+    if xml_price:
+        p = parse_eur_string(xml_price)
+        if p:
+            return p
+
+    # Strip discount/cashback phrases from title so '30€ Rabatt' or '4% CB' isn't picked as price
+    cleaned = re.sub(
+        r"\d+[.,]?\d*\s*(?:€|eur)\s*(?:rabatt|gutschein|ersparnis|cashback|cb|günstiger|off|sparen)",
+        " ",
+        title,
+        flags=re.IGNORECASE,
+    )
+    # Match full numbers with word boundary so '1180,93' is NEVER sliced into '180,93'
     patterns = [
-        r"(?:ab\s*)?(\d{1,2}\.\d{3}(?:,\d{1,2})?)\s*(?:€|eur\b)",
-        r"(?:ab\s*)?(\d{1,4}(?:,\d{1,2})?)\s*(?:€|eur\b)",
-        r"(?:€|eur)\s*(\d{1,2}\.\d{3}(?:,\d{1,2})?)",
-        r"(?:€|eur)\s*(\d{1,4}(?:,\d{1,2})?)",
+        r"(?<!\d)(\d{1,2}\.\d{3}(?:,\d{1,2})?)\s*(?:€|eur\b)",
+        r"(?<!\d)(\d{1,5}(?:,\d{1,2})?)\s*(?:€|eur\b)",
+        r"(?:€|eur)\s*(\d{1,2}\.\d{3}(?:,\d{1,2})?)(?!\d)",
+        r"(?:€|eur)\s*(\d{1,5}(?:,\d{1,2})?)(?!\d)",
     ]
-    prices = []
-    lower = text.lower()
+    found = []
     for pat in patterns:
-        for m in re.finditer(pat, lower):
-            raw = m.group(1).replace(".", "").replace(",", ".")
-            try:
-                val = float(raw)
-                if 5.0 <= val <= 15000.0:
-                    prices.append(val)
-            except ValueError:
-                pass
-    return min(prices) if prices else None
+        for m in re.finditer(pat, cleaned, flags=re.IGNORECASE):
+            val = parse_eur_string(m.group(1))
+            if val:
+                found.append(val)
+    # Return the first valid price in title (usually the actual deal price, not comparison UVP)
+    return found[0] if found else None
+
+
+def parse_pub_timestamp(pub_str: str) -> int:
+    if not pub_str:
+        return int(time.time())
+    try:
+        dt = email.utils.parsedate_to_datetime(pub_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return int(dt.timestamp())
+    except Exception:
+        pass
+    # ISO-8601 fallback (Atom/Reddit)
+    try:
+        dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return int(dt.timestamp())
+    except Exception:
+        return int(time.time())
 
 
 def extract_capacity_tb(text: str):
-    m = re.search(r"\b(\d{1,2}(?:[.,]\d)?)\s*tb\b", text.lower())
+    m = re.search(r"(?<!\d)(\d{1,2}(?:[.,]\d)?)\s*tb\b", text.lower())
     if m:
         try:
             return float(m.group(1).replace(",", "."))
@@ -105,45 +157,151 @@ def extract_capacity_tb(text: str):
 
 
 def extract_capacity_gb(text: str):
-    m = re.search(r"\b(16|32|48|64|96|128|256)\s*gb\b", text.lower())
+    m = re.search(r"(?<!\d)(16|24|32|48|64|96|128|256)\s*gb\b", text.lower())
     if m:
         return int(m.group(1))
     return None
 
 
-def classify_and_score(title: str, summary: str, default_cat: str, cfg: dict):
+def extract_specs(category: str, title: str, summary: str, merchant: str) -> list:
+    """Build concise, useful spec badges for the dashboard card."""
     text = f"{title} {summary}".lower()
-    price = extract_price(title) or extract_price(summary)
+    specs = []
+    if merchant:
+        specs.append(f"🏪 {merchant}")
+
+    if category == "HDD":
+        tb = extract_capacity_tb(title) or extract_capacity_tb(summary)
+        if tb:
+            specs.append(f"💾 {tb:g} TB")
+        if any(k in text for k in ["extern", "external", "usb", "elements", "my book", "expansion", "portable"]):
+            specs.append("📦 Extern")
+        elif any(k in text for k in ["intern", "sata", "exos", "ironwolf", "wd red", "toshiba mg", "barracuda", "3,5", "3.5"]):
+            specs.append("🔧 Intern")
+        if any(k in text for k in ["exos", "enterprise", "toshiba mg", "ultrastar", "nas", "ironwolf", "wd red", "cmr"]):
+            specs.append("🏭 NAS/Enterprise")
+        if any(k in text for k in ["recertified", "refurbished", "generalüberholt"]):
+            specs.append("♻️ Refurbished")
+
+    elif category == "SSD":
+        tb = extract_capacity_tb(title) or extract_capacity_tb(summary)
+        if tb:
+            specs.append(f"💾 {tb:g} TB")
+        if any(k in text for k in ["extern", "external", "portable", "usb-c", "x10 pro", "t7", "t9"]):
+            specs.append("📦 Extern USB")
+        elif any(k in text for k in ["nvme", "m.2", "pcie"]):
+            specs.append("🔌 Intern M.2 NVMe")
+        elif "sata" in text:
+            specs.append("🔌 Intern SATA")
+        if "pcie 5" in text or "gen5" in text or "gen 5" in text:
+            specs.append("⚡ PCIe 5.0")
+        elif "pcie 4" in text or "gen4" in text or "gen 4" in text:
+            specs.append("⚡ PCIe 4.0")
+
+    elif category == "RAM":
+        gb = extract_capacity_gb(title)
+        if gb:
+            specs.append(f"🧠 {gb} GB")
+        if "ddr5" in text:
+            specs.append("⚡ DDR5")
+        elif "ddr4" in text:
+            specs.append("⚡ DDR4")
+        mhz = re.search(r"\b(3200|3600|4800|5200|5600|6000|6400|7200)\s*(?:mhz|mt/s)?\b", text)
+        if mhz:
+            specs.append(f"⏱️ {mhz.group(1)} MHz")
+        cl = re.search(r"\b(cl\s*\d{2})\b", text)
+        if cl:
+            specs.append(cl.group(1).upper().replace(" ", ""))
+
+    elif category == "GPU":
+        vram = re.search(r"\b(8|10|12|16|20|24|32)\s*gb\b", text)
+        if vram:
+            specs.append(f"🎮 {vram.group(1)} GB VRAM")
+        if "rtx" in text or "nvidia" in text:
+            specs.append("🟢 NVIDIA CUDA")
+        elif "rx " in text or "radeon" in text:
+            specs.append("🔴 AMD Radeon")
+
+    elif category == "PREBUILT":
+        cpu = re.search(r"\b(9800x3d|7800x3d|9950x3d|7700|7500f|i9-\d+|i7-\d+|i5-\d+|ultra [579] \d+\w*)\b", text)
+        if cpu:
+            specs.append(f"🧠 {cpu.group(1).upper()}")
+        gpu = re.search(r"\b(rtx\s*5090|rtx\s*5080|rtx\s*5070\s*ti|rtx\s*5070|rtx\s*5060\s*ti|rtx\s*4090|rx\s*9070\s*xt|rx\s*9070)\b", text)
+        if gpu:
+            specs.append(f"🎮 {gpu.group(1).upper()}")
+        ram = re.search(r"\b(16|32|64)\s*gb\s*(?:ddr[45]|ram)\b", text)
+        if ram:
+            specs.append(f"⚡ {ram.group(1)} GB RAM")
+        ssd = extract_capacity_tb(title)
+        if ssd:
+            specs.append(f"💾 {ssd:g} TB SSD")
+
+    elif category == "MINI-PC":
+        chip = re.search(r"\b(n100|n150|n95|raspberry pi [45]|orange pi 5|i5-\d+t|ryzen [579] \w+)\b", text)
+        if chip:
+            specs.append(f"🧠 {chip.group(1).upper()}")
+        ram = re.search(r"\b(4|8|16|32)\s*gb\b", text)
+        if ram:
+            specs.append(f"⚡ {ram.group(1)} GB RAM")
+
+    return specs
+
+
+def classify_and_score(title: str, summary: str, default_cat: str, cfg: dict, xml_price: str = "", merchant: str = "", pub_ts: int = 0):
+    text = f"{title} {summary}".lower()
+
+    # 1. Filter expired / too old deals
+    if any(exp in text for exp in ["[abgelaufen]", "abgelaufen", "deal abgelaufen", "ausverkauft", "nicht mehr verfügbar"]):
+        return None
+    max_age_days = int(cfg.get("max_deal_age_days", 7))
+    if pub_ts and (time.time() - pub_ts) > max_age_days * 86400:
+        return None
+
+    # 2. Extract exact price (XML merchant price preferred!)
+    price = extract_price(title, xml_price)
     tb = extract_capacity_tb(title) or extract_capacity_tb(summary)
     gb = extract_capacity_gb(title)
     rules = cfg["rules"]
 
+    # 3. Classify in CORRECT priority order: PREBUILT & MINI-PC FIRST!
     matched_cat = None
-    # Check specific categories in priority order
-    for cat in ["GPU", "RAM", "HDD", "SSD", "MINI-PC", "PREBUILT"]:
-        kws = rules.get(cat, {}).get("keywords", [])
-        if any(kw in text for kw in kws):
-            matched_cat = cat
-            break
+    if default_cat in ("PREBUILT", "MINI-PC"):
+        matched_cat = default_cat
+    else:
+        for cat in ["PREBUILT", "MINI-PC", "GPU", "RAM", "HDD", "SSD"]:
+            kws = rules.get(cat, {}).get("keywords", [])
+            if any(kw in text for kw in kws):
+                matched_cat = cat
+                break
 
     if not matched_cat and default_cat != "ALL":
         matched_cat = default_cat
-
     if not matched_cat:
-        return None  # Not relevant to tracked hardware categories
+        return None
+
+    # Ignore accessories / cables / enclosures that sneak into storage/GPU feeds
+    if matched_cat in ("HDD", "SSD") and any(k in title.lower() for k in ["gehäuse", "adapter", "kabel", "docking", "rahmen", "tasche"]):
+        return None
+    if matched_cat == "GPU" and any(k in title.lower() for k in ["halterung", "support", "riser", "wasserblock", "waterblock", "lüfter"]):
+        return None
+
+    # 4. Plausibility guard against bad coupon/accessory prices
+    cat_rule = rules.get(matched_cat, {})
+    is_preisfehler = "preisfehler" in text
+    min_plausible = cat_rule.get("min_plausible_price", 0)
+    if price and min_plausible and price < min_plausible and not is_preisfehler:
+        return None
 
     is_insane = False
     reasons = []
     unit_metric = ""
 
-    # Check global insane keywords (Preisfehler, MindStar, Aldi, etc.)
     for ikw in cfg.get("insane_keywords", []):
         if ikw in text:
             reasons.append(f"Keyword: {ikw}")
             if ikw in ("preisfehler", "mindstar", "tiefstpreis", "abverkauf"):
                 is_insane = True
 
-    # Category-specific scoring
     if matched_cat == "GPU" and price:
         for gpu_kw, max_p in rules["GPU"].get("insane_max_price_by_keyword", {}).items():
             if gpu_kw in text and price <= max_p:
@@ -160,23 +318,27 @@ def classify_and_score(title: str, summary: str, default_cat: str, cfg: dict):
             is_insane = True
             reasons.append(f"DDR5 <= {rules['RAM']['max_eur_per_gb_ddr5']} €/GB")
 
-    elif matched_cat == "HDD" and tb:
-        min_tb = rules["HDD"].get("min_tb", 8)
-        if tb < min_tb:
-            return None  # Ignore tiny HDDs
-        if price:
+    elif matched_cat == "HDD":
+        min_tb = rules["HDD"].get("min_tb", 6)
+        if tb and tb < min_tb:
+            return None
+        if price and tb:
             eur_per_tb = price / tb
+            if eur_per_tb < rules["HDD"].get("min_plausible_eur_per_tb", 6.0) and not is_preisfehler:
+                return None  # Reject bogus 30€ voucher / cable matches
             unit_metric = f"{eur_per_tb:.2f} €/TB ({tb:g} TB)"
             if eur_per_tb <= rules["HDD"].get("insane_max_eur_per_tb", 15.0):
                 is_insane = True
                 reasons.append(f"HDD <= {rules['HDD']['insane_max_eur_per_tb']} €/TB")
 
-    elif matched_cat == "SSD" and tb:
+    elif matched_cat == "SSD":
         min_tb = rules["SSD"].get("min_tb", 2)
-        if tb < min_tb:
-            return None  # Ignore small <2TB SSDs
-        if price:
+        if tb and tb < min_tb:
+            return None
+        if price and tb:
             eur_per_tb = price / tb
+            if eur_per_tb < rules["SSD"].get("min_plausible_eur_per_tb", 20.0) and not is_preisfehler:
+                return None
             unit_metric = f"{eur_per_tb:.2f} €/TB ({tb:g} TB)"
             if eur_per_tb <= rules["SSD"].get("insane_max_eur_per_tb", 60.0):
                 is_insane = True
@@ -193,12 +355,16 @@ def classify_and_score(title: str, summary: str, default_cat: str, cfg: dict):
             is_insane = True
             reasons.append(f"Mini-PC <= {rules['MINI-PC']['insane_max_price']}€")
 
+    specs = extract_specs(matched_cat, title, summary, merchant)
+
     return {
         "category": matched_cat,
         "price": price,
+        "merchant": merchant,
         "unit_metric": unit_metric,
+        "specs": specs,
         "is_insane": 1 if is_insane else 0,
-        "reason": " | ".join(reasons) if reasons else "Treffer in Watchlist",
+        "reason": " | ".join(reasons) if reasons else "Aktueller Treffer",
     }
 
 
@@ -208,17 +374,40 @@ def fetch_feed(url: str):
         raw = resp.read()
     root = ET.fromstring(raw)
     items = []
-    # RSS 2.0
+    # RSS 2.0 (incl. MyDealz pepper:merchant!)
     for item in root.findall(".//item"):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         desc = (item.findtext("description") or "").strip()
         pub = (item.findtext("pubDate") or "").strip()
         guid = (item.findtext("guid") or link or title).strip()
-        # Strip HTML tags from description
+
+        xml_price = ""
+        merchant = ""
+        for child in item:
+            if child.tag.endswith("merchant"):
+                xml_price = child.attrib.get("price", "") or xml_price
+                merchant = child.attrib.get("name", "") or merchant
+
+        # Extract [Merchant] prefix from MyDealz title if merchant tag missing
+        if not merchant:
+            m = re.match(r"^\[([^\]]{2,25})\]", title)
+            if m:
+                merchant = m.group(1)
+
         desc_clean = re.sub(r"<[^>]+>", " ", html.unescape(desc))
-        items.append({"id": guid, "title": html.unescape(title), "link": link, "summary": desc_clean[:500], "published": pub})
-    # Atom (e.g. Reddit)
+        items.append({
+            "id": guid,
+            "title": html.unescape(title),
+            "link": link,
+            "summary": desc_clean[:600],
+            "published": pub,
+            "pub_ts": parse_pub_timestamp(pub),
+            "xml_price": xml_price,
+            "merchant": merchant,
+        })
+
+    # Atom (Reddit)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     for entry in root.findall(".//atom:entry", ns):
         title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
@@ -228,7 +417,16 @@ def fetch_feed(url: str):
         pub = (entry.findtext("atom:updated", default="", namespaces=ns) or "").strip()
         guid = (entry.findtext("atom:id", default=link or title, namespaces=ns) or "").strip()
         desc_clean = re.sub(r"<[^>]+>", " ", html.unescape(desc))
-        items.append({"id": guid, "title": html.unescape(title), "link": link, "summary": desc_clean[:500], "published": pub})
+        items.append({
+            "id": guid,
+            "title": html.unescape(title),
+            "link": link,
+            "summary": desc_clean[:600],
+            "published": pub,
+            "pub_ts": parse_pub_timestamp(pub),
+            "xml_price": "",
+            "merchant": "",
+        })
     return items
 
 
@@ -262,13 +460,13 @@ def send_notifications(deal: dict, cfg: dict):
     prefix = "🔥 INSANE DEAL" if deal["is_insane"] else f"🔔 [{deal['category']}]"
     price_str = f"{deal['price']:.2f} €" if deal["price"] else "Preis prüfen"
     metric_str = f" ({deal['unit_metric']})" if deal["unit_metric"] else ""
+    specs_str = " · ".join(deal.get("specs", []))
     short_title = f"{prefix} – {deal['category']} {price_str}"
-    body = f"{deal['title']}{metric_str} [{deal['source']}]"
+    body = f"{deal['title']}{metric_str}\n{specs_str}"
 
     if notif.get("windows_toast", True):
         send_windows_toast(short_title, body)
 
-    # Discord Webhook
     webhook = notif.get("discord_webhook_url", "").strip()
     if webhook:
         payload = json.dumps({
@@ -279,7 +477,7 @@ def send_notifications(deal: dict, cfg: dict):
                 "fields": [
                     {"name": "Kategorie", "value": deal["category"], "inline": True},
                     {"name": "Preis", "value": f"{price_str}{metric_str}", "inline": True},
-                    {"name": "Quelle", "value": deal["source"], "inline": True},
+                    {"name": "Specs", "value": specs_str or "-", "inline": False},
                     {"name": "Grund", "value": deal["reason"], "inline": False},
                 ],
             }]
@@ -290,7 +488,6 @@ def send_notifications(deal: dict, cfg: dict):
         except Exception:
             pass
 
-    # ntfy.sh (kostenlose Handy-Push-App ohne Account!)
     ntfy_url = notif.get("ntfy_topic_url", "").strip()
     if ntfy_url:
         try:
@@ -307,11 +504,10 @@ def send_notifications(deal: dict, cfg: dict):
         except Exception:
             pass
 
-    # Telegram Bot
     tg_token = notif.get("telegram_bot_token", "").strip()
     tg_chat = notif.get("telegram_chat_id", "").strip()
     if tg_token and tg_chat:
-        msg = f"<b>{html.escape(short_title)}</b>\n{html.escape(deal['title'])}\n{html.escape(deal['reason'])}\n{deal['link']}"
+        msg = f"<b>{html.escape(short_title)}</b>\n{html.escape(deal['title'])}\n{html.escape(specs_str)}\n{deal['link']}"
         data = urllib.parse.urlencode({"chat_id": tg_chat, "text": msg, "parse_mode": "HTML"}).encode("utf-8")
         try:
             urllib.request.urlopen(f"https://api.telegram.org/bot{tg_token}/sendMessage", data=data, timeout=10)
@@ -339,7 +535,10 @@ def scan_once(notify_new: bool = True):
                 cur.execute("SELECT 1 FROM deals WHERE id = ?", (item["id"],))
                 if cur.fetchone():
                     continue
-                scored = classify_and_score(item["title"], item["summary"], feed.get("default_cat", "ALL"), cfg)
+                scored = classify_and_score(
+                    item["title"], item["summary"], feed.get("default_cat", "ALL"),
+                    cfg, xml_price=item["xml_price"], merchant=item["merchant"], pub_ts=item["pub_ts"],
+                )
                 if not scored:
                     continue
                 now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -348,20 +547,23 @@ def scan_once(notify_new: bool = True):
                     "title": item["title"],
                     "link": item["link"],
                     "source": feed["name"],
+                    "merchant": scored["merchant"],
                     "category": scored["category"],
                     "price": scored["price"],
                     "unit_metric": scored["unit_metric"],
+                    "specs": scored["specs"],
                     "is_insane": scored["is_insane"],
                     "reason": scored["reason"],
                     "published": item["published"],
+                    "pub_ts": item["pub_ts"],
                     "seen_at": now_str,
                 }
                 cur.execute(
-                    "INSERT OR IGNORE INTO deals VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    "INSERT OR IGNORE INTO deals VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (
-                        deal["id"], deal["title"], deal["link"], deal["source"],
-                        deal["category"], deal["price"], deal["unit_metric"],
-                        deal["is_insane"], deal["reason"], deal["published"], deal["seen_at"],
+                        deal["id"], deal["title"], deal["link"], deal["source"], deal["merchant"],
+                        deal["category"], deal["price"], deal["unit_metric"], json.dumps(deal["specs"], ensure_ascii=False),
+                        deal["is_insane"], deal["reason"], deal["published"], deal["pub_ts"], deal["seen_at"],
                     ),
                 )
                 new_count += 1
@@ -379,12 +581,11 @@ def scan_once(notify_new: bool = True):
     state["feed_errors"] = errors
     state["total_checked"] = checked
     state["scanning"] = False
-    print(f"[{state['last_scan']}] Scan fertig: {checked} Einträge geprüft, {new_count} neue Treffer ({len(errors)} Feed-Fehler).")
+    print(f"[{state['last_scan']}] Scan fertig: {checked} geprüft, {new_count} neu ({len(errors)} Feed-Fehler).")
     return new_count
 
 
 def background_loop():
-    # Erster Scan ohne 50 Popups auf einmal zu feuern (nur echte INSANE Deals melden!)
     scan_once(notify_new=True)
     while True:
         cfg = load_config()
@@ -393,172 +594,69 @@ def background_loop():
         scan_once(notify_new=True)
 
 
-DASHBOARD_HTML = """<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<title>DE Hardware Live Deal-Tracker</title>
-<style>
-  body { font-family: system-ui, -apple-system, sans-serif; background: #0f1117; color: #e6edf3; margin: 0; padding: 20px; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; border-bottom: 1px solid #262c36; padding-bottom: 12px; }
-  h1 { margin: 0; font-size: 1.4rem; }
-  .status { font-size: 0.9rem; color: #8b949e; }
-  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-  button { background: #1c2128; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px; padding: 7px 14px; cursor: pointer; font-weight: 600; }
-  button:hover, button.active { background: #238636; border-color: #2ea043; }
-  button.insane-btn.active { background: #da3633; border-color: #f85149; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 12px; }
-  .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
-  .card.insane { border-color: #f85149; box-shadow: 0 0 12px rgba(248,81,73,0.22); }
-  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-  .badge { font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: #1f6feb; }
-  .badge.insane { background: #da3633; }
-  .price { font-size: 1.15rem; font-weight: 800; color: #3fb950; }
-  .title { font-size: 0.98rem; font-weight: 600; line-height: 1.35; }
-  .title a { color: #e6edf3; text-decoration: none; }
-  .title a:hover { color: #58a6ff; text-decoration: underline; }
-  .meta { font-size: 0.8rem; color: #8b949e; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-  .reason { font-size: 0.8rem; color: #f0b429; }
-</style>
-</head>
-<body>
-<header>
-  <div>
-    <h1>🔥 DE Hardware &amp; Insane Deal Live-Tracker</h1>
-    <div class="status" id="status">Lade Status...</div>
-  </div>
-  <div>
-    <button onclick="triggerScan()">🔄 Jetzt scannen</button>
-  </div>
-</header>
-<div class="controls" id="filters">
-  <button class="active" onclick="setFilter('ALL', this)">Alle</button>
-  <button class="insane-btn" onclick="setFilter('INSANE', this)">🔥 Nur Insane Deals</button>
-  <button onclick="setFilter('GPU', this)">Grafikkarten</button>
-  <button onclick="setFilter('RAM', this)">RAM</button>
-  <button onclick="setFilter('HDD', this)">Große HDDs</button>
-  <button onclick="setFilter('SSD', this)">SSDs</button>
-  <button onclick="setFilter('PREBUILT', this)">Fertig-PCs</button>
-  <button onclick="setFilter('MINI-PC', this)">Mini-PCs / Pi</button>
-</div>
-<div class="grid" id="deals"></div>
-<script>
-let currentFilter = 'ALL';
-function setFilter(f, btn) {
-  currentFilter = f;
-  document.querySelectorAll('#filters button').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  loadDeals();
-}
-async function triggerScan() {
-  document.getElementById('status').innerText = 'Scanne alle Feeds...';
-  await fetch('/api/scan', {method: 'POST'});
-  await loadDeals();
-}
-async function loadDeals() {
-  const res = await fetch('/api/deals?filter=' + encodeURIComponent(currentFilter));
-  const data = await res.json();
-  document.getElementById('status').innerText =
-    `Letzter Scan: ${data.last_scan} | Geprüfte Einträge: ${data.total_checked} | Angezeigt: ${data.deals.length}` +
-    (data.feed_errors.length ? ` | Feed-Hinweise: ${data.feed_errors.length}` : '');
-  const container = document.getElementById('deals');
-  if (!data.deals.length) {
-    container.innerHTML = '<p style="color:#8b949e">Noch keine Treffer in dieser Kategorie. Klicke auf "Jetzt scannen" oder passe config.json an.</p>';
-    return;
-  }
-  container.innerHTML = data.deals.map(d => `
-    <div class="card ${d.is_insane ? 'insane' : ''}">
-      <div class="top">
-        <span class="badge ${d.is_insane ? 'insane' : ''}">${d.is_insane ? '🔥 INSANE · ' : ''}${d.category}</span>
-        <span class="price">${d.price ? d.price.toFixed(2) + ' €' : 'Preis im Link'}</span>
-      </div>
-      <div class="title"><a href="${d.link}" target="_blank" rel="noopener">${d.title}</a></div>
-      ${d.unit_metric ? `<div class="reason">📊 ${d.unit_metric}</div>` : ''}
-      <div class="reason">⚡ ${d.reason}</div>
-      <div class="meta"><span>📡 ${d.source}</span><span>🕒 ${d.seen_at}</span></div>
-    </div>
-  `).join('');
-}
-loadDeals();
-setInterval(loadDeals, 30000);
-</script>
-</body>
-</html>
-"""
-
-
-class Handler(BaseHTTPRequestHandler):
-    def log_message(self, format, *args):
-        return
-
-    def do_GET(self):
-        parsed = urllib.parse.urlparse(self.path)
-        if parsed.path == "/":
-            self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.end_headers()
-            self.wfile.write(DASHBOARD_HTML.encode("utf-8"))
-        elif parsed.path == "/api/deals":
-            qs = urllib.parse.parse_qs(parsed.query)
-            flt = qs.get("filter", ["ALL"])[0]
-            conn = sqlite3.connect(DB_PATH)
-            conn.row_factory = sqlite3.Row
-            cur = conn.cursor()
-            if flt == "INSANE":
-                rows = cur.execute("SELECT * FROM deals WHERE is_insane = 1 ORDER BY seen_at DESC LIMIT 150").fetchall()
-            elif flt != "ALL":
-                rows = cur.execute("SELECT * FROM deals WHERE category = ? ORDER BY is_insane DESC, seen_at DESC LIMIT 150", (flt,)).fetchall()
-            else:
-                rows = cur.execute("SELECT * FROM deals ORDER BY is_insane DESC, seen_at DESC LIMIT 150").fetchall()
-            conn.close()
-            out = {
-                "last_scan": state["last_scan"],
-                "total_checked": state["total_checked"],
-                "feed_errors": state["feed_errors"],
-                "deals": [dict(r) for r in rows],
-            }
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.end_headers()
-            self.wfile.write(json.dumps(out).encode("utf-8"))
-        else:
-            self.send_response(404)
-            self.end_headers()
-
-    def do_POST(self):
-        if self.path == "/api/scan":
-            scan_once(notify_new=True)
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(b'{"ok": true}')
-        else:
-            self.send_response(404)
-            self.end_headers()
-
-
 def main():
-    init_db()
     cfg = load_config()
-    port = int(cfg.get("dashboard_port", 8765))
-
     if "--test" in sys.argv:
-        # Offline parser self-test
-        samples = [
-            ("Toshiba MG09 18TB Enterprise HDD für 229€ bei MindStar", "", "HDD"),
-            ("RTX 5070 Ti 16GB Preisfehler 899,00€ bei Aldi", "", "GPU"),
-            ("Beelink N150 Mini-PC 16GB/512GB 169€", "", "MINI-PC"),
-            ("Crucial Pro 64GB DDR4-3200 Kit 189€", "", "RAM"),
+        now_ts = int(time.time())
+        old_ts = now_ts - 28 * 86400
+        tests = [
+            ("Old RTX 5070 Ti (31 Oct, should be filtered!)", "[Amazon] PNY GeForce RTX 5070 Ti OC 16GB [1180,93 mit 4% Dealwise CB möglich]", "", "GPU", "1.222€", "Amazon", old_ts),
+            ("Fresh RTX 5070 Ti (exact XML price 1.222€ -> NOT insane!)", "[Amazon] PNY GeForce RTX 5070 Ti OC 16GB [1180,93 mit 4% Dealwise CB möglich]", "", "GPU", "1.222€", "Amazon", now_ts),
+            ("Bogus 30€ 8TB HDD (rejected by plausibility!)", "[Prime] Seagate 8TB Expansion Desktop-Festplatte", "30€ Rabatt mit Gutschein", "HDD", "30€", "Amazon", now_ts),
+            ("Real 18TB Extern HDD 229€ (INSANE + Specs!)", "[MindStar] WD Elements 18TB Externe Festplatte USB 3.0", "", "HDD", "229€", "Mindfactory", now_ts),
+            ("Fertig-PC with RTX 5070 Ti (must be PREBUILT, not GPU!)", "[Dubaro] Gaming PC Ryzen 7 7800X3D + RTX 5070 Ti 16GB + 32GB DDR5 + 2TB SSD", "", "PREBUILT", "2.149€", "Dubaro", now_ts),
         ]
-        for t, s, c in samples:
-            print(t, "=>", classify_and_score(t, s, c, cfg))
+        for label, t, s, c, xp, m, ts in tests:
+            print(f"- {label}\n  => {classify_and_score(t, s, c, cfg, xml_price=xp, merchant=m, pub_ts=ts)}")
         return
 
+    init_db()
+    port = int(cfg.get("dashboard_port", 8765))
     t = threading.Thread(target=background_loop, daemon=True)
     t.start()
     print(f"🔥 Live Deal-Tracker läuft auf http://localhost:{port}")
-    print("Drücke Strg+C zum Beenden.")
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+
+    # Local server serves docs/index.html + live SQLite API
+    class LocalHandler(BaseHTTPRequestHandler):
+        def log_message(self, format, *args):
+            return
+
+        def do_GET(self):
+            parsed = urllib.parse.urlparse(self.path)
+            if parsed.path in ("/", "/index.html"):
+                html_path = BASE_DIR / "docs" / "index.html"
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(html_path.read_bytes())
+            elif parsed.path == "/deals.json":
+                conn = sqlite3.connect(DB_PATH)
+                conn.row_factory = sqlite3.Row
+                rows = conn.execute("SELECT * FROM deals ORDER BY pub_ts DESC LIMIT 250").fetchall()
+                conn.close()
+                deals = []
+                for r in rows:
+                    d = dict(r)
+                    try:
+                        d["specs"] = json.loads(d.get("specs") or "[]")
+                    except Exception:
+                        d["specs"] = []
+                    deals.append(d)
+                out = {
+                    "last_scan": state["last_scan"],
+                    "total_checked": state["total_checked"],
+                    "feed_errors": state["feed_errors"],
+                    "deals": deals,
+                }
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(json.dumps(out, ensure_ascii=False).encode("utf-8"))
+            else:
+                self.send_response(404)
+                self.end_headers()
+
+    server = ThreadingHTTPServer(("127.0.0.1", port), LocalHandler)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
