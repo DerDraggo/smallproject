@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-29 11:50 UTC",
+  "last_scan": "2026-11-29 19:42 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,104 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
+      "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung)",
+      "link": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
+      "source": "MyDealz Elektronik",
+      "merchant": "MacTrade",
+      "category": "SSD",
+      "price": 646.95,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MacTrade"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 20:40:34 +0100",
+      "pub_ts": 1795981234,
+      "seen_at": "2026-11-29 19:42 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/acer-extensa-15-exo15-41-r87p-156-fhd-ryzen-7-7730u-32gb-ram-512gb-ssd-win-11-pro-fur-669eur-2885562",
+      "title": "119° - Acer Extensa 15 (EXO15-41-R87P) 15,6\" FHD | Ryzen 7 7730U | 32GB RAM | 512GB SSD | Win 11 Pro für 669€",
+      "link": "https://www.mydealz.de/deals/acer-extensa-15-exo15-41-r87p-156-fhd-ryzen-7-7730u-32gb-ram-512gb-ssd-win-11-pro-fur-669eur-2885562",
+      "source": "MyDealz Hot",
+      "merchant": "ONE.de",
+      "category": "SSD",
+      "price": 669.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ONE.de"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 20:32:32 +0100",
+      "pub_ts": 1795980752,
+      "seen_at": "2026-11-29 19:42 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/tulpar-t6-v38-rtx-5070-ti-mit-140-w-i9-14900hx-16-gb-ram-500-gb-ssd-und-windows-11-guteschein-bf26-2885572",
+      "title": "123° - Tulpar Gaming-Laptop T6 V3.8: RTX 5070 Ti mit 140 W, i9-14900HX, 16 GB RAM, 500 GB SSD und Windows 11 | Gutschein: BF26",
+      "link": "https://www.mydealz.de/deals/tulpar-t6-v38-rtx-5070-ti-mit-140-w-i9-14900hx-16-gb-ram-500-gb-ssd-und-windows-11-guteschein-bf26-2885572",
+      "source": "MyDealz Hot",
+      "merchant": "Tulpar Notebook",
+      "category": "GPU",
+      "price": 1610.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Tulpar Notebook",
+        "🎮 16 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 20:32:00 +0100",
+      "pub_ts": 1795980720,
+      "seen_at": "2026-11-29 19:42 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gaming-pc-ryzen-7800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-1tb-nvme-ssd-b850m-240mm-rgb-waku-850w-gold-2885574",
+      "title": "238° - Gaming PC - Ryzen 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5-6000, 1TB NVMe SSD, B850M, 240mm RGB WaKü, 850W Gold",
+      "link": "https://www.mydealz.de/deals/gaming-pc-ryzen-7800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-1tb-nvme-ssd-b850m-240mm-rgb-waku-850w-gold-2885574",
+      "source": "MyDealz Hot",
+      "merchant": "x-kom",
+      "category": "PREBUILT",
+      "price": 2349.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 x-kom",
+        "🧠 7800X3D",
+        "🎮 RTX 5070 TI",
+        "⚡ 32 GB RAM",
+        "💾 1 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 20:16:09 +0100",
+      "pub_ts": 1795979769,
+      "seen_at": "2026-11-29 19:42 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-um760-slim-mini-pc-fur-539eur-ryzen-5-7640hs-6c12t-16gb-ddr5-1tb-ssd-oder-um870-slim-ryzen-7-8745h-8c16t-als-barebone-289eur-2885402",
+      "title": "Minisforum UM760 Slim Mini-PC für 539€ (Ryzen 5 7640HS 6C12T, 16GB DDR5, 1TB SSD) oder UM870 Slim (Ryzen 7 8745H 8C16T) als Barebone 289€",
+      "link": "https://www.mydealz.de/deals/minisforum-um760-slim-mini-pc-fur-539eur-ryzen-5-7640hs-6c12t-16gb-ddr5-1tb-ssd-oder-um870-slim-ryzen-7-8745h-8c16t-als-barebone-289eur-2885402",
+      "source": "MyDealz Mini-PC",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 539.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU",
+        "🧠 RYZEN 5 7640HS",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 15:02:27 +0100",
+      "pub_ts": 1795960947,
+      "seen_at": "2026-11-29 19:42 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/msi-mag-forge-321r-airflow-mesh-midi-tower-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-gpu-bis-390-mm-bis-360-mm-radiator-2885337",
       "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, GPU bis 390 mm, bis 360-mm-Radiator)",
@@ -877,48 +975,6 @@
       "reason": "Aktueller Treffer",
       "published": "Mon, 23 Nov 2026 09:01:09 +0100",
       "pub_ts": 1795420869,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/csl-sprint-5756-gaming-pc-ryzen-7-7800x3d-rx-9070xt-16gb-ddr5-1tb-ssd-konfigurierbar-2878772",
-      "title": "CSL Sprint 5756 - Gaming PC - Ryzen 7 7800x3D, RX 9070XT, 16GB DDR5, 1TB SSD, konfigurierbar",
-      "link": "https://www.mydealz.de/deals/csl-sprint-5756-gaming-pc-ryzen-7-7800x3d-rx-9070xt-16gb-ddr5-1tb-ssd-konfigurierbar-2878772",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "CSL Computer",
-      "category": "PREBUILT",
-      "price": 1859.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 CSL Computer",
-        "🧠 7800X3D",
-        "🎮 RX 9070XT",
-        "⚡ 16 GB RAM",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 1,
-      "reason": "Starker Fertig-PC <= 2200€",
-      "published": "Sun, 22 Nov 2026 17:16:22 +0100",
-      "pub_ts": 1795364182,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-gaming-oc-16g-grafikkarte-16-gb-gddr6-2878616",
-      "title": "Gigabyte Radeon RX 9070 Gaming OC 16G Grafikkarte - 16 GB GDDR6",
-      "link": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-gaming-oc-16g-grafikkarte-16-gb-gddr6-2878616",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 806.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 22 Nov 2026 12:50:42 +0100",
-      "pub_ts": 1795348242,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
