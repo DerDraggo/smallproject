@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-29 03:02 UTC",
+  "last_scan": "2026-11-29 11:50 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,63 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/msi-mag-forge-321r-airflow-mesh-midi-tower-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-gpu-bis-390-mm-bis-360-mm-radiator-2885337",
+      "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, GPU bis 390 mm, bis 360-mm-Radiator)",
+      "link": "https://www.mydealz.de/deals/msi-mag-forge-321r-airflow-mesh-midi-tower-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-gpu-bis-390-mm-bis-360-mm-radiator-2885337",
+      "source": "MyDealz Neu",
+      "merchant": "Amazon",
+      "category": "HDD",
+      "price": 60.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "📦 Extern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 12:41:48 +0100",
+      "pub_ts": 1795952508,
+      "seen_at": "2026-11-29 11:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-evo-oc-192bit-gddr6-hdmi-3x-dp-pcie-50-x16-grafikkarte-2885321",
+      "title": "12GB ASUS Prime Radeon RX 9070 GRE EVO OC, 192bit GDDR6, HDMI, 3x DP, PCIe 5.0 x16, Grafikkarte",
+      "link": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-evo-oc-192bit-gddr6-hdmi-3x-dp-pcie-50-x16-grafikkarte-2885321",
+      "source": "MyDealz Neu",
+      "merchant": "notebooksbilliger",
+      "category": "GPU",
+      "price": 699.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "🎮 12 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 12:11:15 +0100",
+      "pub_ts": 1795950675,
+      "seen_at": "2026-11-29 11:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/evektiv-1579eur-apple-macbook-air-15-2026-m524512gb-5-cashback-2885296",
+      "title": "[effektiv 1579€] Apple MacBook Air 15\" 2026 M5/24/512GB - 5% Cashback",
+      "link": "https://www.mydealz.de/deals/evektiv-1579eur-apple-macbook-air-15-2026-m524512gb-5-cashback-2885296",
+      "source": "MyDealz Elektronik",
+      "merchant": "Cyberport",
+      "category": "SSD",
+      "price": 1649.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Cyberport"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 29 Nov 2026 11:38:29 +0100",
+      "pub_ts": 1795948709,
+      "seen_at": "2026-11-29 11:50 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/terramaster-f2-425-plus-32-bay-hybrid-nas-intel-n150-8-gb-ddr5-3-m2-nvme-dual-5gbe-alu-gehause-terramaster-black-friday-2885117",
       "title": "TerraMaster F2-425 Plus 3+2-Bay Hybrid-NAS (Intel N150, 8 GB DDR5, 3× M.2 NVMe, Dual 5GbE, Alu-Gehäuse) [TerraMaster Black Friday]",
