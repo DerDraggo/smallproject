@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-29 19:42 UTC",
+  "last_scan": "2026-11-30 01:38 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
+      "title": "138° - ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
+      "link": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
+      "source": "MyDealz Hot",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 588.97,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 30 Nov 2026 01:07:14 +0100",
+      "pub_ts": 1795997234,
+      "seen_at": "2026-11-30 01:38 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/notebook-medion-sprchrgd-14-s2-elite-14-2880x1800-120-hz-intel-core-ultra-5-32gb-ram-512gb-ssd-retourniert-fur-760-eur-2885627",
+      "title": "Notebook Medion SPRCHRGD 14 S2 ELITE (14\", 2880x1800, 120 Hz, Intel Core Ultra 5, 32GB RAM, 512GB SSD) – Retourniert für 760 €",
+      "link": "https://www.mydealz.de/deals/notebook-medion-sprchrgd-14-s2-elite-14-2880x1800-120-hz-intel-core-ultra-5-32gb-ram-512gb-ssd-retourniert-fur-760-eur-2885627",
+      "source": "MyDealz Elektronik",
+      "merchant": "Coolblue",
+      "category": "RAM",
+      "price": 760.0,
+      "unit_metric": "23.75 €/GB (32 GB)",
+      "specs": [
+        "🏪 Coolblue",
+        "🧠 32 GB"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: medion",
+      "published": "Sun, 29 Nov 2026 21:22:46 +0100",
+      "pub_ts": 1795983766,
+      "seen_at": "2026-11-30 01:38 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
       "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung)",
