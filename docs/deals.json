@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-30 01:38 UTC",
+  "last_scan": "2026-11-30 10:35 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,44 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/lenovo-thinkpad-l15-gen-3-156-laptop-mit-numpad-ab-349eur-300-nits-amd-ryzen-5-5675u-16gb-ram-512-gb-m2-ssd-2x-usb-c-refurbished-2885843",
+      "title": "Lenovo ThinkPad L15 Gen 3, 15,6\" Laptop mit Numpad ab 349€ - AMD Ryzen 5 5675u, 16GB RAM, 512 GB M.2 SSD, 2x USB-C, HDMI 2.0 - refurbished",
+      "link": "https://www.mydealz.de/deals/lenovo-thinkpad-l15-gen-3-156-laptop-mit-numpad-ab-349eur-300-nits-amd-ryzen-5-5675u-16gb-ram-512-gb-m2-ssd-2x-usb-c-refurbished-2885843",
+      "source": "MyDealz Elektronik",
+      "merchant": "Interzero",
+      "category": "SSD",
+      "price": 379.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Interzero",
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 30 Nov 2026 08:53:43 +0100",
+      "pub_ts": 1796025223,
+      "seen_at": "2026-11-30 10:35 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
+      "title": "HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC",
+      "link": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
+      "source": "MyDealz Mini-PC",
+      "merchant": "RAM-König",
+      "category": "MINI-PC",
+      "price": 189.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 RAM-König",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Mon, 30 Nov 2026 08:53:19 +0100",
+      "pub_ts": 1796025199,
+      "seen_at": "2026-11-30 10:35 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
       "title": "138° - ASUS Grafikkarten (evtl. 7,5% Cashback möglich): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
@@ -954,66 +992,6 @@
       "reason": "Aktueller Treffer",
       "published": "Mon, 23 Nov 2026 12:29:38 +0100",
       "pub_ts": 1795433378,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lincplus-lincstation-n1-6-bay-ssd-nas-16gb-ram128g-rom-storage-6x8tb-ssd-festplattenlos-2879323",
-      "title": "LincPlus LincStation N1 6-Bay SSD NAS | 16GB RAM+128G ROM | Storage 6x8TB SSD (festplattenlos)",
-      "link": "https://www.mydealz.de/deals/lincplus-lincstation-n1-6-bay-ssd-nas-16gb-ram128g-rom-storage-6x8tb-ssd-festplattenlos-2879323",
-      "source": "MyDealz SSD",
-      "merchant": "",
-      "category": "HDD",
-      "price": 237.99,
-      "unit_metric": "29.75 €/TB (8 TB)",
-      "specs": [
-        "💾 8 TB",
-        "📦 Extern",
-        "🏭 NAS/Enterprise"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 10:51:02 +0100",
-      "pub_ts": 1795427462,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/nykta-x-mydealz-community-gaming-pc-2879217",
-      "title": "Nykta x mydealz Community Gaming PC (7800X3D, 32GB/1TB, RTX 5070 Ti, Arctic LF3 Pro, ASUS B850-E WIFI, Corsair RM750e, Lian Li Vector V100)",
-      "link": "https://www.mydealz.de/deals/nykta-x-mydealz-community-gaming-pc-2879217",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "Nykta GmbH",
-      "category": "PREBUILT",
-      "price": 2608.9,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Nykta GmbH",
-        "🧠 7800X3D",
-        "🎮 RTX 5070 TI",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 09:56:48 +0100",
-      "pub_ts": 1795424208,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/dell-optiplex-7080-micro-mini-pc-intel-i5-10500t-16gb-ddr4-ram-256-gb-ssd-usb-c-refurbished-office-pc-diy-proxmox-server-sehr-gut-2879196",
-      "title": "Dell Optiplex 7080 Micro Mini PC - Intel i5 10500T, 16GB DDR4 RAM, 2x M.2 SSD Slots - refurbished Office-PC, DiY Proxmox Server - sehr gut",
-      "link": "https://www.mydealz.de/deals/dell-optiplex-7080-micro-mini-pc-intel-i5-10500t-16gb-ddr4-ram-256-gb-ssd-usb-c-refurbished-office-pc-diy-proxmox-server-sehr-gut-2879196",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Interzero",
-      "category": "MINI-PC",
-      "price": 289.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Interzero",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 09:01:09 +0100",
-      "pub_ts": 1795420869,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
