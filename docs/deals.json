@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-11-30 10:35 UTC",
+  "last_scan": "2026-11-30 23:41 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,43 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/philips-27e1n1500l00-27-qhd-monitor-2560x1440-75hz-ips-1ms-mprt-adaptive-sync-hdr10-schwarz-prime-2886437",
+      "title": "Philips 27E1N1500L/00 27\" QHD Monitor (2560x1440, 75Hz, IPS, 1ms MPRT, Adaptive Sync, HDR10, Schwarz) (Prime)",
+      "link": "https://www.mydealz.de/deals/philips-27e1n1500l00-27-qhd-monitor-2560x1440-75hz-ips-1ms-mprt-adaptive-sync-hdr10-schwarz-prime-2886437",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "MINI-PC",
+      "price": 97.5,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Mon, 30 Nov 2026 21:38:38 +0100",
+      "pub_ts": 1796071118,
+      "seen_at": "2026-11-30 23:41 UTC"
+    },
+    {
+      "id": "https://www.china-gadgets.de/?p=433261",
+      "title": "Cyber-Monday-Deal: NVIDIA RTX 3060 12GB für 307,01€ – Warum der AliExpress-Grafikkarten-Deal 2026 einfach top ist",
+      "link": "https://www.china-gadgets.de/soyo-nvidia-geforce-rtx-3060-12gb-deal/",
+      "source": "China-Gadgets",
+      "merchant": "",
+      "category": "GPU",
+      "price": 307.01,
+      "unit_metric": "",
+      "specs": [
+        "🎮 12 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "pub_ts": 1796036400,
+      "seen_at": "2026-11-30 23:41 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/lenovo-thinkpad-l15-gen-3-156-laptop-mit-numpad-ab-349eur-300-nits-amd-ryzen-5-5675u-16gb-ram-512-gb-m2-ssd-2x-usb-c-refurbished-2885843",
       "title": "Lenovo ThinkPad L15 Gen 3, 15,6\" Laptop mit Numpad ab 349€ - AMD Ryzen 5 5675u, 16GB RAM, 512 GB M.2 SSD, 2x USB-C, HDMI 2.0 - refurbished",
@@ -910,88 +947,6 @@
       "reason": "Aktueller Treffer",
       "published": "Tue, 24 Nov 2026 12:31:24 +0100",
       "pub_ts": 1795519884,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/seagate-expansion-desktop-drive-6tb-2879766",
-      "title": "Seagate Expansion Desktop Drive 6TB",
-      "link": "https://www.mydealz.de/deals/seagate-expansion-desktop-drive-6tb-2879766",
-      "source": "MyDealz Festplatten",
-      "merchant": "Seagate",
-      "category": "HDD",
-      "price": 169.99,
-      "unit_metric": "28.33 €/TB (6 TB)",
-      "specs": [
-        "🏪 Seagate",
-        "💾 6 TB",
-        "📦 Extern"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 17:11:41 +0100",
-      "pub_ts": 1795450301,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/acer-predator-gm7-ssd-4tb-nvme-20-pcie-40-2879668",
-      "title": "Acer Predator GM7 SSD 4TB NVMe 2.0 PCIe 4.0",
-      "link": "https://www.mydealz.de/deals/acer-predator-gm7-ssd-4tb-nvme-20-pcie-40-2879668",
-      "source": "MyDealz Festplatten",
-      "merchant": "Amazon",
-      "category": "SSD",
-      "price": 474.99,
-      "unit_metric": "118.75 €/TB (4 TB)",
-      "specs": [
-        "🏪 Amazon",
-        "💾 4 TB",
-        "🔌 Intern M.2 NVMe",
-        "⚡ PCIe 4.0"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 15:24:03 +0100",
-      "pub_ts": 1795443843,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/captiva-highend-gaming-r10-3116-pc-ryzen-7-7800x3d-rtx-5080-32gb1tb-b650-850w-msi-mag-a850gl-rgb-wi-fi-6-win11-2874652",
-      "title": "Captiva Highend Gaming PC R10-3116 | Ryzen 7 7800X3D - RTX 5080 | 32GB/1TB | B650, 850W MSI MAG A850GL, RGB, Wi-Fi 6, Win11",
-      "link": "https://www.mydealz.de/deals/captiva-highend-gaming-r10-3116-pc-ryzen-7-7800x3d-rtx-5080-32gb1tb-b650-850w-msi-mag-a850gl-rgb-wi-fi-6-win11-2874652",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "MediaMarkt",
-      "category": "PREBUILT",
-      "price": 2599.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MediaMarkt",
-        "🧠 7800X3D",
-        "🎮 RTX 5080",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 14:57:33 +0100",
-      "pub_ts": 1795442253,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9060-xt-gaming-2879455",
-      "title": "GIGABYTE Radeon RX 9060 XT GAMING 16GB",
-      "link": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9060-xt-gaming-2879455",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "computeruniverse",
-      "category": "GPU",
-      "price": 636.94,
-      "unit_metric": "",
-      "specs": [
-        "🏪 computeruniverse",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 23 Nov 2026 12:29:38 +0100",
-      "pub_ts": 1795433378,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
