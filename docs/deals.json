@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-01 12:12 UTC",
+  "last_scan": "2026-12-02 10:51 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,42 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/gutscheine/christmas-shopping-days-12-auf-alles-zb-hp-elitedesk-hp-elitebook-lenovo-thinkpad-usw-heute-20-im-adventskalender-2887552",
+      "title": "Christmas Shopping Days · 12 % auf alles, z.B. HP EliteDesk, HP Elitebook, Lenovo ThinkPad usw. / Heute 20% im Adventskalender",
+      "link": "https://www.mydealz.de/gutscheine/christmas-shopping-days-12-auf-alles-zb-hp-elitedesk-hp-elitebook-lenovo-thinkpad-usw-heute-20-im-adventskalender-2887552",
+      "source": "MyDealz Elektronik",
+      "merchant": "",
+      "category": "MINI-PC",
+      "price": null,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 02 Dec 2026 09:43:26 +0100",
+      "pub_ts": 1796201006,
+      "seen_at": "2026-12-02 10:51 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/alza-xfx-swift-amd-radeon-rx-9060-xt-oc-white-16g-triple-fan-2886932",
+      "title": "[alza] XFX Swift AMD Radeon RX 9060 XT OC White 16G Triple Fan (DHL Paketshop)",
+      "link": "https://www.mydealz.de/deals/alza-xfx-swift-amd-radeon-rx-9060-xt-oc-white-16g-triple-fan-2886932",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Alza",
+      "category": "GPU",
+      "price": 598.88,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 01 Dec 2026 13:34:52 +0100",
+      "pub_ts": 1796128492,
+      "seen_at": "2026-12-02 10:51 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/thinkpad-e16-gen-3-notebook-16-wuxga-ips-touch-ryzen-7-249-amd-780m-16256gb-wi-fi-7-fingerprint-64wh-alu-fur-84710eur-lenovo-2886783",
       "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
@@ -848,125 +884,6 @@
       "reason": "Aktueller Treffer",
       "published": "Wed, 25 Nov 2026 14:27:13 +0100",
       "pub_ts": 1795613233,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/xfx-mercury-amd-radeon-rx-9070xt-oc-gaming-edition-mit-rgb-16gb-gddr6-hdmi-3xdp-amd-rdna-2881309",
-      "title": "XFX Mercury AMD Radeon RX 9070XT OC Gaming Edition mit RGB 16GB GDDR6, HDMI 3xDP, AMD RDNA",
-      "link": "https://www.mydealz.de/deals/xfx-mercury-amd-radeon-rx-9070xt-oc-gaming-edition-mit-rgb-16gb-gddr6-hdmi-3xdp-amd-rdna-2881309",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 869.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 25 Nov 2026 11:18:31 +0100",
-      "pub_ts": 1795601911,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/eff-297529eur-hp-omen-45l-gaming-pc-gt22-3775ng-rtx-5080-ultra-7-265k-32gb-6000mhz-ddr5-2tb-ssd-1000w-nt-z890-mb-win11-2881155",
-      "title": "(eff. 2975,29€) HP OMEN 45L Gaming PC GT22-3775ng | RTX 5080 | Ultra 7 265K | 32GB 6000Mhz DDR5 | 2TB SSD | 1000W NT | Z890 MB | Win11",
-      "link": "https://www.mydealz.de/deals/eff-297529eur-hp-omen-45l-gaming-pc-gt22-3775ng-rtx-5080-ultra-7-265k-32gb-6000mhz-ddr5-2tb-ssd-1000w-nt-z890-mb-win11-2881155",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "HP",
-      "category": "PREBUILT",
-      "price": 3148.43,
-      "unit_metric": "",
-      "specs": [
-        "🏪 HP",
-        "🧠 ULTRA 7 265K",
-        "🎮 RTX 5080",
-        "💾 2 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 25 Nov 2026 08:23:46 +0100",
-      "pub_ts": 1795591426,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/csl-gaming-pc-amd-8400f-rx-9060-xt-16-gb-ram-500-gb-ssd-windows-11-pro-2880979",
-      "title": "CSL Gaming PC - AMD 8400F, RX 9060 XT, 16 GB RAM, 500 GB SSD, Windows 11 Pro",
-      "link": "https://www.mydealz.de/deals/csl-gaming-pc-amd-8400f-rx-9060-xt-16-gb-ram-500-gb-ssd-windows-11-pro-2880979",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "Amazon",
-      "category": "PREBUILT",
-      "price": 1299.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 24 Nov 2026 21:54:04 +0100",
-      "pub_ts": 1795553644,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/cb-lenovo-nvidia-rtx-5000-ada-32gb-ecc-workstation-grafikkarte-ki-llm-cad-3d-176eur-lenovo-rewards-unidays-368817-eur-2880912",
-      "title": "[CB] Lenovo NVIDIA RTX 5000 Ada 32GB ECC Workstation-Grafikkarte (KI / LLM / CAD / 3D) + 176€ Lenovo Rewards | UNIDAYS 3.688,17 €",
-      "link": "https://www.mydealz.de/deals/cb-lenovo-nvidia-rtx-5000-ada-32gb-ecc-workstation-grafikkarte-ki-llm-cad-3d-176eur-lenovo-rewards-unidays-368817-eur-2880912",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Lenovo",
-      "category": "GPU",
-      "price": 3503.75,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Lenovo",
-        "🎮 32 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 24 Nov 2026 20:16:20 +0100",
-      "pub_ts": 1795547780,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gaming-pc-csl-sprint-5548-ryzen-5-2880744",
-      "title": "Gaming PC - CSL Sprint 5548 - AMD Ryzen 5 7500F - 9060XT - 16GB DDR5",
-      "link": "https://www.mydealz.de/deals/gaming-pc-csl-sprint-5548-ryzen-5-2880744",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "CSL Computer",
-      "category": "PREBUILT",
-      "price": 1358.85,
-      "unit_metric": "",
-      "specs": [
-        "🏪 CSL Computer",
-        "🧠 7500F",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 24 Nov 2026 16:52:32 +0100",
-      "pub_ts": 1795535552,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-mac-mini-m6-12c12c-16-gb-ram-256-gb-ssd-6eur-cashback-823eur-effektiv-2880713",
-      "title": "Apple Mac Mini M6 (12C/12C, 16 GB Ram, 256 GB SSD) + 6€ Cashback = 823€ effektiv",
-      "link": "https://www.mydealz.de/deals/apple-mac-mini-m6-12c12c-16-gb-ram-256-gb-ssd-6eur-cashback-823eur-effektiv-2880713",
-      "source": "MyDealz Mini-PC",
-      "merchant": "notebooksbilliger",
-      "category": "MINI-PC",
-      "price": 829.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 24 Nov 2026 16:25:19 +0100",
-      "pub_ts": 1795533919,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
