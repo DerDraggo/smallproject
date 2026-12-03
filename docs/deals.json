@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-02 10:51 UTC",
+  "last_scan": "2026-12-03 13:02 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,178 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/nintendo-sandisk-microsd-express-card-256-gb-switch-2-2888358",
+      "title": "Nintendo SanDisk microSD EXPRESS Card 256 GB (Switch 2)",
+      "link": "https://www.mydealz.de/deals/nintendo-sandisk-microsd-express-card-256-gb-switch-2-2888358",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "SSD",
+      "price": 48.42,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🔌 Intern M.2 NVMe"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 03 Dec 2026 12:48:06 +0100",
+      "pub_ts": 1796298486,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
+      "title": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro",
+      "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 201.6,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 03 Dec 2026 12:09:39 +0100",
+      "pub_ts": 1796296179,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/verfugbarkeitsdeal-asus-dual-radeon-rx-9060-xt-16gb-gddr6-white-edition-gaming-grafikkarte-2888289",
+      "title": "[Verfügbarkeitsdeal] ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition Gaming Grafikkarte",
+      "link": "https://www.mydealz.de/deals/verfugbarkeitsdeal-asus-dual-radeon-rx-9060-xt-16gb-gddr6-white-edition-gaming-grafikkarte-2888289",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 588.97,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 03 Dec 2026 11:20:55 +0100",
+      "pub_ts": 1796293255,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-oculink-gpu-dock-deg1-ref-2888279",
+      "title": "Minisforum Oculink GPU Dock DEG1-REF (certified refurbished)",
+      "link": "https://www.mydealz.de/deals/minisforum-oculink-gpu-dock-deg1-ref-2888279",
+      "source": "MyDealz Elektronik",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 69.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Thu, 03 Dec 2026 11:01:17 +0100",
+      "pub_ts": 1796292077,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/firebat-mini-pc-f1-p-amd-ryzen-7-h255-16gb-ddr5-512gb-ssd-windows-11-pro-2888237",
+      "title": "Firebat Mini-PC F1 P AMD Ryzen 7 H255 16GB DDR5 512GB SSD Windows 11 Pro",
+      "link": "https://www.mydealz.de/deals/firebat-mini-pc-f1-p-amd-ryzen-7-h255-16gb-ddr5-512gb-ssd-windows-11-pro-2888237",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 301.18,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "🧠 RYZEN 7 H255",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 03 Dec 2026 10:13:25 +0100",
+      "pub_ts": 1796289205,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
+      "title": "Dell Optiplex 7060 Micro Mini PC - Intel i5 8500, 8GB DDR4 RAM (upgradebar), USB C - refurbished Office-PC, DiY Proxmox Server - Klasse A",
+      "link": "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AMSO",
+      "category": "MINI-PC",
+      "price": 139.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AMSO",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Thu, 03 Dec 2026 06:27:48 +0100",
+      "pub_ts": 1796275668,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ugreen-mac-mini-m4-dock-mit-m2-nvme-ssd-gehause-40gbit-s-5x10gbits-usb-8k-hdmi-2887988",
+      "title": "UGREEN Mac Mini M4 Dock mit M.2-NVMe-SSD-Gehäuse (40Gbit/ s, 5x10Gbit/s USB, 8K HDMI)",
+      "link": "https://www.mydealz.de/deals/ugreen-mac-mini-m4-dock-mit-m2-nvme-ssd-gehause-40gbit-s-5x10gbits-usb-8k-hdmi-2887988",
+      "source": "MyDealz Mini-PC",
+      "merchant": "UGREEN",
+      "category": "MINI-PC",
+      "price": 75.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 UGREEN"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Wed, 02 Dec 2026 21:44:12 +0100",
+      "pub_ts": 1796244252,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/memory-pc-gaming-pc-mit-ryzen-5-7500f-und-rtx-5060-2887817",
+      "title": "Memory PC Gaming PC mit Ryzen 5 7500F und RTX 5060",
+      "link": "https://www.mydealz.de/deals/memory-pc-gaming-pc-mit-ryzen-5-7500f-und-rtx-5060-2887817",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Memory PC",
+      "category": "PREBUILT",
+      "price": 1299.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Memory PC",
+        "🧠 7500F",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 02 Dec 2026 16:09:19 +0100",
+      "pub_ts": 1796224159,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-512-gb-ssd-bestpreis-2887652",
+      "title": "Apple Mac Mini M6, 16 GB RAM, 512 GB SSD",
+      "link": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-512-gb-ssd-bestpreis-2887652",
+      "source": "MyDealz Mini-PC",
+      "merchant": "notebooksbilliger",
+      "category": "MINI-PC",
+      "price": 959.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: bestpreis",
+      "published": "Wed, 02 Dec 2026 12:02:09 +0100",
+      "pub_ts": 1796209329,
+      "seen_at": "2026-12-03 13:02 UTC"
+    },
     {
       "id": "https://www.mydealz.de/gutscheine/christmas-shopping-days-12-auf-alles-zb-hp-elitedesk-hp-elitebook-lenovo-thinkpad-usw-heute-20-im-adventskalender-2887552",
       "title": "Christmas Shopping Days · 12 % auf alles, z.B. HP EliteDesk, HP Elitebook, Lenovo ThinkPad usw. / Heute 20% im Adventskalender",
@@ -784,106 +956,6 @@
       "reason": "Aktueller Treffer",
       "published": "Thu, 26 Nov 2026 14:06:19 +0100",
       "pub_ts": 1795698379,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/pcspecialist-impact-306-gaming-pc-i9-14900kf-rtx-5080-64gb-ddr5-6000-2tb-ssd-wasserkuhlung-2882408",
-      "title": "PCSpecialist Impact 306 Gaming-PC: i9-14900KF, RTX 5080, 64GB DDR5-6000, 2TB SSD, Wasserkühlung",
-      "link": "https://www.mydealz.de/deals/pcspecialist-impact-306-gaming-pc-i9-14900kf-rtx-5080-64gb-ddr5-6000-2tb-ssd-wasserkuhlung-2882408",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "Coolblue",
-      "category": "PREBUILT",
-      "price": 3699.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Coolblue",
-        "🎮 RTX 5080",
-        "⚡ 64 GB RAM",
-        "💾 2 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 13:34:07 +0100",
-      "pub_ts": 1795696447,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/amazon-apple-mac-mini-m6-12c12c-16gb-ram-256gb-ssd-4fach-payback-86144eur-effektiv-2869020",
-      "title": "[787,60€ eff.] [Amazon] APPLE Mac Mini M6 (12C/12C, 16GB Ram, 256GB SSD) + 10fach Payback",
-      "link": "https://www.mydealz.de/deals/amazon-apple-mac-mini-m6-12c12c-16gb-ram-256gb-ssd-4fach-payback-86144eur-effektiv-2869020",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Amazon",
-      "category": "MINI-PC",
-      "price": 829.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 10:54:43 +0100",
-      "pub_ts": 1795686883,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-prodesk-400-g4-mini-pc-intel-i5-8500t-8gb-ram-aufrustbar-m2-ssd-office-pc-proxmox-server-refurbished-a-ware-2863132",
-      "title": "HP ProDesk 400 G4 Mini PC ab 129€ – Intel i5 8500T, 8GB RAM (aufrüstbar), opt. mit SSD & Win 11 - Office-PC / Proxmox, refurbished A-Ware",
-      "link": "https://www.mydealz.de/deals/hp-prodesk-400-g4-mini-pc-intel-i5-8500t-8gb-ram-aufrustbar-m2-ssd-office-pc-proxmox-server-refurbished-a-ware-2863132",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AMSO",
-      "category": "MINI-PC",
-      "price": 129.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AMSO",
-        "🧠 I5-8500T",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 26 Nov 2026 06:38:00 +0100",
-      "pub_ts": 1795671480,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/mini-pc-dell-optiplex-3090-micro-pc-intel-core-i3-10105t-8gb-256gb-wlan-win11-2881838",
-      "title": "Mini PC Dell OptiPlex 3090 Micro PC | Intel Core i3-10105T | 8GB | 256GB | WLAN | Win11, refurbished",
-      "link": "https://www.mydealz.de/deals/mini-pc-dell-optiplex-3090-micro-pc-intel-core-i3-10105t-8gb-256gb-wlan-win11-2881838",
-      "source": "MyDealz Mini-PC",
-      "merchant": "eBay",
-      "category": "MINI-PC",
-      "price": 134.91,
-      "unit_metric": "",
-      "specs": [
-        "🏪 eBay",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Wed, 25 Nov 2026 20:55:48 +0100",
-      "pub_ts": 1795636548,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/labdoocb-eff-236102eur-hp-hyperx-omen-35l-gaming-pc-gt18-0772ng-rtx-5080-ultra-7-270k-32gb-6000mhz-ddr5-1tb-ssd-win-11-2881506",
-      "title": "[Labdoo/CB] (eff. 2361,02€) HP HyperX OMEN 35L Gaming PC GT18-0772ng | RTX 5080 | Ultra 7 270K | 32GB 6000Mhz DDR5 | 1TB SSD | Win 11",
-      "link": "https://www.mydealz.de/deals/labdoocb-eff-236102eur-hp-hyperx-omen-35l-gaming-pc-gt18-0772ng-rtx-5080-ultra-7-270k-32gb-6000mhz-ddr5-1tb-ssd-win-11-2881506",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "HP",
-      "category": "PREBUILT",
-      "price": 2498.41,
-      "unit_metric": "",
-      "specs": [
-        "🏪 HP",
-        "🧠 ULTRA 7 270K",
-        "🎮 RTX 5080",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 25 Nov 2026 14:27:13 +0100",
-      "pub_ts": 1795613233,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
