@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-04 08:17 UTC",
+  "last_scan": "2026-12-04 17:12 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,65 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/msi-gaming-bundle-draco-epic-2889180",
+      "title": "MSI Gaming Bundle DRACO Epic",
+      "link": "https://www.mydealz.de/deals/msi-gaming-bundle-draco-epic-2889180",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "MSi",
+      "category": "GPU",
+      "price": 5999.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MSi",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 04 Dec 2026 17:10:09 +0100",
+      "pub_ts": 1796400609,
+      "seen_at": "2026-12-04 17:12 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ab-712-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-aliexpress-weihnachts-sale-2889088",
+      "title": "Ab 7.12. | GMKtec G10 Mini-PC Barebone, AMD Ryzen 5 3500U, Triple 4K, 2,5 GbE LAN, WiFi 5 (ohne RAM/SSD) | AliExpress Weihnachts-Sale",
+      "link": "https://www.mydealz.de/deals/ab-712-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-aliexpress-weihnachts-sale-2889088",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 104.72,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "🧠 RYZEN 5 3500U"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Fri, 04 Dec 2026 14:18:49 +0100",
+      "pub_ts": 1796390329,
+      "seen_at": "2026-12-04 17:12 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/captiva-gaming-pc-ryzen-8400f-rtx-5070-12gb-32gb-ddr5-ram-1tb-ssd-b840-850w-win11-2-cashback-2889061",
+      "title": "Captiva Gaming PC - Ryzen 8400F, RTX 5070 12GB, 32GB DDR5 RAM, 1TB SSD, B840, 850W, Win11 (2% Cashback) (mit RTX 5060 für 999€)",
+      "link": "https://www.mydealz.de/deals/captiva-gaming-pc-ryzen-8400f-rtx-5070-12gb-32gb-ddr5-ram-1tb-ssd-b840-850w-win11-2-cashback-2889061",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "MediaMarkt",
+      "category": "PREBUILT",
+      "price": 1299.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt",
+        "🎮 RTX 5070",
+        "⚡ 32 GB RAM",
+        "💾 1 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 04 Dec 2026 13:30:06 +0100",
+      "pub_ts": 1796387406,
+      "seen_at": "2026-12-04 17:12 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/computer-bild-checkdrive-plus-kostenlose-vollversion-festplatten-und-ssds-uberprufen-und-fehler-fruhzeitig-erkennen-2888814",
       "title": "COMPUTER BILD: CheckDrive Plus kostenlose Vollversion – Festplatten und SSDs überprüfen und Fehler frühzeitig erkennen",
@@ -751,68 +810,6 @@
       "reason": "Aktueller Treffer",
       "published": "Fri, 27 Nov 2026 22:32:01 +0100",
       "pub_ts": 1795815121,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/cblabdoo-eff-223673eur-hp-hyperx-omen-35l-gt16-1772ng-gaming-pc-rtx-5070-ti-16gb-ryzen-7-9800x3d-32gb-6000mhz-1tb-ssd-win-11-2883891",
-      "title": "[CB/Labdoo] (eff. 2236,73€) HP HyperX Omen 35L GT16-1772ng Gaming PC | RTX 5070 Ti 16GB | Ryzen 7 9800X3D | 32GB 6000Mhz | 1TB SSD | Win 11",
-      "link": "https://www.mydealz.de/deals/cblabdoo-eff-223673eur-hp-hyperx-omen-35l-gt16-1772ng-gaming-pc-rtx-5070-ti-16gb-ryzen-7-9800x3d-32gb-6000mhz-1tb-ssd-win-11-2883891",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "HP",
-      "category": "PREBUILT",
-      "price": 2379.41,
-      "unit_metric": "",
-      "specs": [
-        "🏪 HP",
-        "🧠 9800X3D",
-        "🎮 RTX 5070 TI",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 13:58:35 +0100",
-      "pub_ts": 1795784315,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/netac-32gb-2x16gb-ddr4-3200-cl16-desktop-ram-kit-udimm-at-ebay-netac-official-eu-2883706",
-      "title": "Netac 32GB (2x16GB) DDR4-3200 CL16 Desktop RAM Kit (UDIMM) @ eBay (netac_official_eu)",
-      "link": "https://www.mydealz.de/deals/netac-32gb-2x16gb-ddr4-3200-cl16-desktop-ram-kit-udimm-at-ebay-netac-official-eu-2883706",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "eBay",
-      "category": "RAM",
-      "price": 170.39,
-      "unit_metric": "5.32 €/GB (32 GB)",
-      "specs": [
-        "🏪 eBay",
-        "🧠 32 GB",
-        "⚡ DDR4",
-        "⏱️ 3200 MHz",
-        "CL16"
-      ],
-      "is_insane": 0,
-      "reason": "Keyword: bestpreis",
-      "published": "Fri, 27 Nov 2026 12:07:40 +0100",
-      "pub_ts": 1795777660,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/black-friday-2026-gaming-pc-ryzen-7-9700x-rtx-5070-2883708",
-      "title": "Black Friday 2026 Gaming PC Ryzen 7 9700X - RTX 5070",
-      "link": "https://www.mydealz.de/deals/black-friday-2026-gaming-pc-ryzen-7-9700x-rtx-5070-2883708",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "MIFCOM",
-      "category": "PREBUILT",
-      "price": 2149.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MIFCOM",
-        "🎮 RTX 5070"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 12:07:39 +0100",
-      "pub_ts": 1795777659,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
