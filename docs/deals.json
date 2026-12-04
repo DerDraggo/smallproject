@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-04 17:12 UTC",
+  "last_scan": "2026-12-04 23:55 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,25 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/amazon-samsung-9100-pro-1-tb-fur-20160-eur-inkl-versand-pcie-50-ssd-mit-bis-zu-14700-mbs-2889246",
+      "title": "[Amazon] Samsung 9100 PRO 1 TB für 201,60 € inkl. Versand | PCIe-5.0-SSD mit bis zu 14.700 MB/s",
+      "link": "https://www.mydealz.de/deals/amazon-samsung-9100-pro-1-tb-fur-20160-eur-inkl-versand-pcie-50-ssd-mit-bis-zu-14700-mbs-2889246",
+      "source": "MyDealz SSD",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 201.6,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 04 Dec 2026 18:45:06 +0100",
+      "pub_ts": 1796406306,
+      "seen_at": "2026-12-04 23:55 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/msi-gaming-bundle-draco-epic-2889180",
       "title": "MSI Gaming Bundle DRACO Epic",
@@ -770,46 +789,6 @@
       "reason": "Aktueller Treffer",
       "published": "Sat, 28 Nov 2026 08:19:42 +0100",
       "pub_ts": 1795850382,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitebook-865-g9-grading-sehr-gut-amd-ryzen-7-pro-6850u-at-47-ghz-500-gb-ssd-16-gb-ddr5-2884388",
-      "title": "HP EliteBook 865 G9, 16 Zoll, Grading: Sehr gut | AMD Ryzen 7 Pro 6850U @ 4,7 GHz | 500 GB SSD | 16 GB DDR5",
-      "link": "https://www.mydealz.de/deals/hp-elitebook-865-g9-grading-sehr-gut-amd-ryzen-7-pro-6850u-at-47-ghz-500-gb-ssd-16-gb-ddr5-2884388",
-      "source": "MyDealz Festplatten",
-      "merchant": "AfB",
-      "category": "RAM",
-      "price": 498.42,
-      "unit_metric": "31.15 €/GB (16 GB)",
-      "specs": [
-        "🏪 AfB",
-        "🧠 16 GB",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 22:56:57 +0100",
-      "pub_ts": 1795816617,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/black-friday-deal-ryzen-7-7800x3d-rx-9070-xt-16gb-lp-black-week-deal-2884359",
-      "title": "Black Friday Deal Ryzen 7 7800X3D · RX 9070 XT 16GB - LP Black Week Deal",
-      "link": "https://www.mydealz.de/deals/black-friday-deal-ryzen-7-7800x3d-rx-9070-xt-16gb-lp-black-week-deal-2884359",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "",
-      "category": "PREBUILT",
-      "price": 2499.0,
-      "unit_metric": "",
-      "specs": [
-        "🧠 7800X3D",
-        "🎮 RX 9070 XT",
-        "⚡ 32 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 22:32:01 +0100",
-      "pub_ts": 1795815121,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
