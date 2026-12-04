@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-03 13:02 UTC",
+  "last_scan": "2026-12-04 08:17 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,43 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/computer-bild-checkdrive-plus-kostenlose-vollversion-festplatten-und-ssds-uberprufen-und-fehler-fruhzeitig-erkennen-2888814",
+      "title": "COMPUTER BILD: CheckDrive Plus kostenlose Vollversion – Festplatten und SSDs überprüfen und Fehler frühzeitig erkennen",
+      "link": "https://www.mydealz.de/deals/computer-bild-checkdrive-plus-kostenlose-vollversion-festplatten-und-ssds-uberprufen-und-fehler-fruhzeitig-erkennen-2888814",
+      "source": "MyDealz Elektronik",
+      "merchant": "COMPUTER BILD",
+      "category": "HDD",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 COMPUTER BILD",
+        "📦 Extern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 04 Dec 2026 07:44:08 +0100",
+      "pub_ts": 1796366648,
+      "seen_at": "2026-12-04 08:17 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-14-zoll-intel-core-5-8-gb-ram-512gb-ssd-699eur-statt-849eur-18-2888612",
+      "title": "Samsung Galaxy Book6 14 Zoll Intel Core 5 8 GB RAM 512GB SSD 699€ statt 849€ -18%",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-14-zoll-intel-core-5-8-gb-ram-512gb-ssd-699eur-statt-849eur-18-2888612",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "SSD",
+      "price": 699.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 03 Dec 2026 19:13:12 +0100",
+      "pub_ts": 1796321592,
+      "seen_at": "2026-12-04 08:17 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/nintendo-sandisk-microsd-express-card-256-gb-switch-2-2888358",
       "title": "Nintendo SanDisk microSD EXPRESS Card 256 GB (Switch 2)",
@@ -776,186 +813,6 @@
       "reason": "Aktueller Treffer",
       "published": "Fri, 27 Nov 2026 12:07:39 +0100",
       "pub_ts": 1795777659,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-xt-gaming-oc-ice-16g-gddr6-2883265",
-      "title": "Gigabyte Radeon RX 9070 XT Gaming OC ICE 16G GDDR6",
-      "link": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-xt-gaming-oc-ice-16g-gddr6-2883265",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "x-kom",
-      "category": "GPU",
-      "price": 899.9,
-      "unit_metric": "",
-      "specs": [
-        "🏪 x-kom",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 07:35:21 +0100",
-      "pub_ts": 1795761321,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/aliexpress-gmktec-k12-mini-pc-amd-ryzen-7-h255-radeon-780m-ddr5-wifi6e-oculink-barebone-ohne-ram-und-ssd-2883132",
-      "title": "[AliExpress] GMKtec K12 Mini-PC AMD Ryzen 7 H255 Radeon 780M DDR5 WIFI6E Oculink Barebone (Ohne RAM und SSD) (effektiv 126,64 € mit TCB)",
-      "link": "https://www.mydealz.de/deals/aliexpress-gmktec-k12-mini-pc-amd-ryzen-7-h255-radeon-780m-ddr5-wifi6e-oculink-barebone-ohne-ram-und-ssd-2883132",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 166.65,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "🧠 RYZEN 7 H255"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Fri, 27 Nov 2026 02:15:11 +0100",
-      "pub_ts": 1795742111,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/cb-lenovo-nvidia-rtx-pro-4000-blackwell-24gb-ecc-workstation-grafikkarte-gddr7-77eur-lenovo-rewards-unidays-160845-eur-2883105",
-      "title": "[CB] Lenovo NVIDIA RTX PRO 4000 Blackwell 24GB ECC Workstation-Grafikkarte (GDDR7) + 77€ Lenovo Rewards | UNIDAYS 1.608,45 €",
-      "link": "https://www.mydealz.de/deals/cb-lenovo-nvidia-rtx-pro-4000-blackwell-24gb-ecc-workstation-grafikkarte-gddr7-77eur-lenovo-rewards-unidays-160845-eur-2883105",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Lenovo",
-      "category": "GPU",
-      "price": 1528.03,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Lenovo",
-        "🎮 24 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 27 Nov 2026 01:18:08 +0100",
-      "pub_ts": 1795738688,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gaming-pc-konfigurierbar-ryzen-9800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-2tb-nvme-ssd-b850-wifi-850w-gold-2882889",
-      "title": "Gaming PC [konfigurierbar] Ryzen 9800X3D, RTX 5070 Ti 16GB, 32GB DDR5-6000, 2TB NVMe SSD, B850 Wifi, 850W Gold ( + weitere Konfigurationen)",
-      "link": "https://www.mydealz.de/deals/gaming-pc-konfigurierbar-ryzen-9800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-2tb-nvme-ssd-b850-wifi-850w-gold-2882889",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "",
-      "category": "PREBUILT",
-      "price": 2423.99,
-      "unit_metric": "",
-      "specs": [
-        "🧠 9800X3D",
-        "🎮 RTX 5070 TI",
-        "⚡ 32 GB RAM",
-        "💾 2 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 21:48:51 +0100",
-      "pub_ts": 1795726131,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ab-2711-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-2882720",
-      "title": "Ab 27.11. | GMKtec G10 Mini-PC Barebone, AMD Ryzen 5 3500U, Triple 4K, 2,5 GbE LAN, WiFi 5 (ohne RAM/SSD)",
-      "link": "https://www.mydealz.de/deals/ab-2711-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-2882720",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 105.69,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "🧠 RYZEN 5 3500U"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 26 Nov 2026 19:01:18 +0100",
-      "pub_ts": 1795716078,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/12gb-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-edition-192bit-gddr6-hdmi-3x-dp-grafikkarte-versand-in-dhl-paketshop-2882690",
-      "title": "12GB XFX Swift Radeon RX 9070 GRE Triple Fan Gaming Edition, 192bit GDDR6, HDMI, 3x DP, Grafikkarte (Versand in DHL-Paketshop)",
-      "link": "https://www.mydealz.de/deals/12gb-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-edition-192bit-gddr6-hdmi-3x-dp-grafikkarte-versand-in-dhl-paketshop-2882690",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Alza",
-      "category": "GPU",
-      "price": 667.89,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Alza",
-        "🎮 12 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 18:35:38 +0100",
-      "pub_ts": 1795714538,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ab-2711-soyo-m5-mini-pc-mit-ryzen-3-4300u-16-gb-lpddr4x-ram-und-512-gb-m2-ssd-2882628",
-      "title": "Ab 27.11. | SOYO M5 Mini-PC mit Ryzen 3 4300U, 16 GB LPDDR4X RAM und 512 GB M.2 SSD",
-      "link": "https://www.mydealz.de/deals/ab-2711-soyo-m5-mini-pc-mit-ryzen-3-4300u-16-gb-lpddr4x-ram-und-512-gb-m2-ssd-2882628",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 174.52,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 26 Nov 2026 17:22:30 +0100",
-      "pub_ts": 1795710150,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gaming-pc-mit-intel-core-i9-12900kf-prozessor-32-gb-ram-1000-gb-ssd-nvidia-geforce-rtx-5060-ti-windows-11-pro-2882502",
-      "title": "Gaming PC mit Intel Core i9 12900KF Prozessor, 32 GB RAM, 1000 GB SSD, NVIDIA GeForce RTX 5060 Ti, Windows 11 Pro",
-      "link": "https://www.mydealz.de/deals/gaming-pc-mit-intel-core-i9-12900kf-prozessor-32-gb-ram-1000-gb-ssd-nvidia-geforce-rtx-5060-ti-windows-11-pro-2882502",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "MediaMarkt",
-      "category": "PREBUILT",
-      "price": 2099.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MediaMarkt",
-        "🎮 RTX 5060 TI",
-        "⚡ 32 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 15:18:44 +0100",
-      "pub_ts": 1795702724,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/adata-udimm-32gb-kit-ddr5-4800-cl40-40-40-77-x8-tray-2882432",
-      "title": "ADATA UDIMM 32GB Kit, DDR5-4800, CL40-40-40-77, X8, tray",
-      "link": "https://www.mydealz.de/deals/adata-udimm-32gb-kit-ddr5-4800-cl40-40-40-77-x8-tray-2882432",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Alza",
-      "category": "RAM",
-      "price": 472.89,
-      "unit_metric": "14.78 €/GB (32 GB)",
-      "specs": [
-        "🏪 Alza",
-        "🧠 32 GB",
-        "⚡ DDR5",
-        "⏱️ 4800 MHz",
-        "CL40"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 26 Nov 2026 14:06:19 +0100",
-      "pub_ts": 1795698379,
       "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
