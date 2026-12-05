@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-05 05:31 UTC",
+  "last_scan": "2026-12-05 14:41 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,121 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693",
+      "title": "Lenovo ThinkPad X390 Yoga (refurbished) – i5-8365U, 16 GB RAM, 256 GB SSD, 13,3\" FHD Touch + Stift, Win 11 Pro für 236,72 €",
+      "link": "https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693",
+      "source": "MyDealz Elektronik",
+      "merchant": "",
+      "category": "SSD",
+      "price": 236.72,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 13:12:18 +0100",
+      "pub_ts": 1796472738,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/rtx-5090-teuer-aber-aktueller-bestpreis-2889676",
+      "title": "MSI GeForce RTX 5090 32G SUPRIM SOC",
+      "link": "https://www.mydealz.de/deals/rtx-5090-teuer-aber-aktueller-bestpreis-2889676",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Amazon.es",
+      "category": "GPU",
+      "price": 6731.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon.es",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 12:48:29 +0100",
+      "pub_ts": 1796471309,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/amazon-memory-storage-offer-10-rabatt-ua-corsair-vengance-samsung-9100-pro-2889654",
+      "title": "[Amazon] Memory & Storage Offer -10% Rabatt - u.a. Corsair Vengeance, Samsung 9100 Pro",
+      "link": "https://www.mydealz.de/deals/amazon-memory-storage-offer-10-rabatt-ua-corsair-vengance-samsung-9100-pro-2889654",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 485.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 12:16:50 +0100",
+      "pub_ts": 1796469410,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/esm-hp-elitebook-865-g9-16-ryzen-7-pro-6850u-16-gb-ddr5-500-gb-nvme-win-11-pro-refurbished-gut-fur-50310-eur-mit-code-geschenk10-2889627",
+      "title": "[ESM] HP EliteBook 865 G9 (16\" Ryzen 7 Pro 6850U, 16 GB DDR5, 500 GB NVMe, Win 11 Pro) refurbished „Gut“ für 503,10 € mit Code GESCHENK10",
+      "link": "https://www.mydealz.de/deals/esm-hp-elitebook-865-g9-16-ryzen-7-pro-6850u-16-gb-ddr5-500-gb-nvme-win-11-pro-refurbished-gut-fur-50310-eur-mit-code-geschenk10-2889627",
+      "source": "MyDealz Elektronik",
+      "merchant": "ESM-Computer",
+      "category": "RAM",
+      "price": 503.1,
+      "unit_metric": "31.44 €/GB (16 GB)",
+      "specs": [
+        "🏪 ESM-Computer",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 11:39:28 +0100",
+      "pub_ts": 1796467168,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/sapphire-pulse-amd-radeon-rx-9070-xt-gaming-16gb-dual-hdmidual-dp-2889626",
+      "title": "Sapphire Pulse AMD Radeon RX 9070 XT Gaming 16GB DUAL HDMI/DUAL DP",
+      "link": "https://www.mydealz.de/deals/sapphire-pulse-amd-radeon-rx-9070-xt-gaming-16gb-dual-hdmidual-dp-2889626",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 912.8,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 11:38:20 +0100",
+      "pub_ts": 1796467100,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gskill-f4-3200c16d-32gis-aegis-ddr4-32gb-pc-3200-cl16-kit-2x16gb-2889477",
+      "title": "G.SKILL F4-3200C16D-32GIS Aegis DDR4 32GB PC 3200 CL16 KIT (2x16GB)",
+      "link": "https://www.mydealz.de/deals/gskill-f4-3200c16d-32gis-aegis-ddr4-32gb-pc-3200-cl16-kit-2x16gb-2889477",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 203.78,
+      "unit_metric": "6.37 €/GB (32 GB)",
+      "specs": [
+        "🏪 Amazon",
+        "🧠 32 GB",
+        "⚡ DDR4",
+        "⏱️ 3200 MHz",
+        "CL16"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 07:54:10 +0100",
+      "pub_ts": 1796453650,
+      "seen_at": "2026-12-05 14:41 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/amazon-samsung-9100-pro-1-tb-fur-20160-eur-inkl-versand-pcie-50-ssd-mit-bis-zu-14700-mbs-2889246",
       "title": "[Amazon] Samsung 9100 PRO 1 TB für 201,60 € inkl. Versand | PCIe-5.0-SSD mit bis zu 14.700 MB/s",
@@ -732,64 +847,6 @@
       "published": "Sat, 28 Nov 2026 19:31:19 +0100",
       "pub_ts": 1795890679,
       "seen_at": "2026-11-28 22:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
-      "title": "Samsung Galaxy Book6 Edge 16\" – 3K 120Hz OLED Touch, Snapdragon X2 Elite (18-Core), 16GB RAM, 512GB SSD, Wi-Fi 7, Win 11 (effektiv 924.62€)",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-edge-16-120hz-oled-touch-snapdragon-x2-elite-18-core-16gb-ram-512gb-ssd-wi-fi-7-win-11-effektiv-92462eur-2884801",
-      "source": "MyDealz Elektronik",
-      "merchant": "Cyberport",
-      "category": "SSD",
-      "price": 974.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Cyberport"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 14:24:16 +0100",
-      "pub_ts": 1795872256,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lokal-mm-bad-durrheim-mac-studio-m4-max-prozessor-36gb-ram-512gb-ssd-2884742",
-      "title": "(Lokal MM Bad Dürrheim) Mac Studio M4 Max Prozessor 36GB RAM, 512GB SSD",
-      "link": "https://www.mydealz.de/deals/lokal-mm-bad-durrheim-mac-studio-m4-max-prozessor-36gb-ram-512gb-ssd-2884742",
-      "source": "MyDealz Elektronik",
-      "merchant": "MediaMarkt",
-      "category": "RAM",
-      "price": 1249.5,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MediaMarkt",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 12:42:49 +0100",
-      "pub_ts": 1795866169,
-      "seen_at": "2026-11-28 17:10 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/black-friday-corsair-corsair-vengeance-rgb-32-gb-216-gb-ddr5-7000-cl34-intel-xmp-30-fur-65499-eur-vgp-ca-700-eur-2884541",
-      "title": "[Black Friday/Corsair/Enthusiasten] Corsair Vengeance RGB 32 GB (2×16 GB) DDR5-7000 CL34, Intel XMP 3.0 für 654,99 € (VGP: ca. 700 €)",
-      "link": "https://www.mydealz.de/deals/black-friday-corsair-corsair-vengeance-rgb-32-gb-216-gb-ddr5-7000-cl34-intel-xmp-30-fur-65499-eur-vgp-ca-700-eur-2884541",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "CORSAIR",
-      "category": "RAM",
-      "price": 654.99,
-      "unit_metric": "20.47 €/GB (32 GB)",
-      "specs": [
-        "🏪 CORSAIR",
-        "🧠 32 GB",
-        "⚡ DDR5",
-        "CL34"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 08:19:42 +0100",
-      "pub_ts": 1795850382,
-      "seen_at": "2026-11-28 17:10 UTC"
     }
   ]
 }
