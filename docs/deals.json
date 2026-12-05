@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-05 14:41 UTC",
+  "last_scan": "2026-12-05 22:00 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
+      "title": "HyperX OMEN 15-ga0179ng, Gaming-Notebook schwarz, Intel Core Ultra 7 245H, NVIDIA GeForce RTX 5060, 16 GB DDR5, (512 GB SSD)",
+      "link": "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
+      "source": "MyDealz Elektronik",
+      "merchant": "Alternate",
+      "category": "RAM",
+      "price": 1106.99,
+      "unit_metric": "69.19 €/GB (16 GB)",
+      "specs": [
+        "🏪 Alternate",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 20:52:28 +0100",
+      "pub_ts": 1796500348,
+      "seen_at": "2026-12-05 22:00 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ipad-pro-m4-11-256gb-schwarz-exzellent-3-jahre-garantie-2889845",
+      "title": "iPad Pro M4 11“ (256GB, schwarz, exzellent) + 3 Jahre Garantie (mit Cellular +8€)",
+      "link": "https://www.mydealz.de/deals/ipad-pro-m4-11-256gb-schwarz-exzellent-3-jahre-garantie-2889845",
+      "source": "MyDealz Elektronik",
+      "merchant": "reBuy",
+      "category": "RAM",
+      "price": 841.47,
+      "unit_metric": "3.29 €/GB (256 GB)",
+      "specs": [
+        "🏪 reBuy",
+        "🧠 256 GB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 05 Dec 2026 19:06:18 +0100",
+      "pub_ts": 1796493978,
+      "seen_at": "2026-12-05 22:00 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693",
       "title": "Lenovo ThinkPad X390 Yoga (refurbished) – i5-8365U, 16 GB RAM, 256 GB SSD, 13,3\" FHD Touch + Stift, Win 11 Pro für 236,72 €",
@@ -792,61 +831,6 @@
       "published": "Sun, 29 Nov 2026 00:58:54 +0100",
       "pub_ts": 1795910334,
       "seen_at": "2026-11-29 03:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-15-fd0151ng-156-fhd-ips-intel-n250-8gb-ram-512gb-ssd-win-11-home-fur-30299eur-inkl-versand-mit-code-nbb150-bei-notebooksbilliger-2885026",
-      "title": "HP Laptop 15-fd0151ng (15,6\" FHD IPS, Intel N250, 8GB RAM, 512GB SSD, Win 11 Home) für 302,99€ inkl. Versand mit Code NBB150",
-      "link": "https://www.mydealz.de/deals/hp-15-fd0151ng-156-fhd-ips-intel-n250-8gb-ram-512gb-ssd-win-11-home-fur-30299eur-inkl-versand-mit-code-nbb150-bei-notebooksbilliger-2885026",
-      "source": "MyDealz Neu",
-      "merchant": "notebooksbilliger",
-      "category": "SSD",
-      "price": 294.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 notebooksbilliger"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 22:18:56 +0100",
-      "pub_ts": 1795900736,
-      "seen_at": "2026-11-28 22:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/laptop-hp-omnibook-5-16-zoll-2884979",
-      "title": "Laptop HP OmniBook 5 16 Zoll",
-      "link": "https://www.mydealz.de/deals/laptop-hp-omnibook-5-16-zoll-2884979",
-      "source": "MyDealz Elektronik",
-      "merchant": "Böttcher AG",
-      "category": "RAM",
-      "price": 753.84,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Böttcher AG",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 20:50:53 +0100",
-      "pub_ts": 1795895453,
-      "seen_at": "2026-11-28 22:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-macbook-air-136-2025-m4-16-gb-ram-256-gb-ssd-polarstern-mediamarkt-2884948",
-      "title": "Apple MacBook Air 13,6″ (2025) – M4, 16 GB RAM, 256 GB SSD, Polarstern (MediaMarkt)",
-      "link": "https://www.mydealz.de/deals/apple-macbook-air-136-2025-m4-16-gb-ram-256-gb-ssd-polarstern-mediamarkt-2884948",
-      "source": "MyDealz Elektronik",
-      "merchant": "MediaMarkt",
-      "category": "SSD",
-      "price": 769.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MediaMarkt"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 28 Nov 2026 19:31:19 +0100",
-      "pub_ts": 1795890679,
-      "seen_at": "2026-11-28 22:12 UTC"
     }
   ]
 }
