@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-06 11:51 UTC",
+  "last_scan": "2026-12-06 19:41 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,106 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hp-prodesk-400-g6-mini-tower-core-i5-9500-300-ghz-8gb-256gb-dvd-r-2890318",
+      "title": "HP ProDesk 400 G6 Mini Tower | Core i5-9500 3.00 GHz | 8GB | 256GB | DVD-R | Windows 11 Home (refurbished)",
+      "link": "https://www.mydealz.de/deals/hp-prodesk-400-g6-mini-tower-core-i5-9500-300-ghz-8gb-256gb-dvd-r-2890318",
+      "source": "MyDealz Elektronik",
+      "merchant": "eBay",
+      "category": "RAM",
+      "price": 139.93,
+      "unit_metric": "0.55 €/GB (256 GB)",
+      "specs": [
+        "🏪 eBay",
+        "🧠 256 GB",
+        "⚡ DDR4"
+      ],
+      "is_insane": 1,
+      "reason": "DDR4 <= 3.5 €/GB",
+      "published": "Sun, 06 Dec 2026 16:24:19 +0100",
+      "pub_ts": 1796570659,
+      "seen_at": "2026-12-06 19:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/amd-radeon-asus-9060-xt-16gb-prime-2890292",
+      "title": "AMD Radeon ASUS 9060 XT 16GB Prime Grafikkarte",
+      "link": "https://www.mydealz.de/deals/amd-radeon-asus-9060-xt-16gb-prime-2890292",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 582.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 06 Dec 2026 15:18:30 +0100",
+      "pub_ts": 1796566710,
+      "seen_at": "2026-12-06 19:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-dual-radeon-rx-9060-xt-16-gb-schwarz-2890280",
+      "title": "Asus Dual Radeon RX 9060 XT 16 GB Schwarz",
+      "link": "https://www.mydealz.de/deals/asus-dual-radeon-rx-9060-xt-16-gb-schwarz-2890280",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 602.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 06 Dec 2026 14:39:29 +0100",
+      "pub_ts": 1796564369,
+      "seen_at": "2026-12-06 19:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-oc-edition-gddr6-gaming-grafikkarte-2890269",
+      "title": "12GB ASUS Prime Radeon RX 9070 GRE OC Edition, 192bit GDDR6, PCIe 5.0 x16, Gaming Grafikkarte",
+      "link": "https://www.mydealz.de/deals/12gb-asus-prime-radeon-rx-9070-gre-oc-edition-gddr6-gaming-grafikkarte-2890269",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 664.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 12 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 06 Dec 2026 14:02:29 +0100",
+      "pub_ts": 1796562149,
+      "seen_at": "2026-12-06 19:41 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-prime-radeon-rx-9070-oc-edition-2890258",
+      "title": "ASUS Prime Radeon RX 9070 OC Edition 16GB",
+      "link": "https://www.mydealz.de/deals/asus-prime-radeon-rx-9070-oc-edition-2890258",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "ASUS",
+      "category": "GPU",
+      "price": 785.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 06 Dec 2026 13:44:24 +0100",
+      "pub_ts": 1796561064,
+      "seen_at": "2026-12-06 19:41 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/megaport-high-gaming-pc-mit-amd-ryzen-7-7800x3d-prozessor-32-gb-ram-2000-gb-ssd-nvidia-geforce-rtx-5080-windows-11-pro-2890220",
       "title": "MEGAPORT High, Gaming PC mit AMD Ryzen 7 7800X3D Prozessor, 32 GB RAM, 2000 GB SSD, NVIDIA GeForce RTX 5080, Windows 11 Pro",
@@ -773,104 +873,6 @@
       "published": "Sun, 29 Nov 2026 21:22:46 +0100",
       "pub_ts": 1795983766,
       "seen_at": "2026-11-30 01:38 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
-      "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil MHFH4D/A (Finanzierung)",
-      "link": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2885592",
-      "source": "MyDealz Elektronik",
-      "merchant": "MacTrade",
-      "category": "SSD",
-      "price": 646.95,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MacTrade"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 29 Nov 2026 20:40:34 +0100",
-      "pub_ts": 1795981234,
-      "seen_at": "2026-11-29 19:42 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/acer-extensa-15-exo15-41-r87p-156-fhd-ryzen-7-7730u-32gb-ram-512gb-ssd-win-11-pro-fur-669eur-2885562",
-      "title": "119° - Acer Extensa 15 (EXO15-41-R87P) 15,6\" FHD | Ryzen 7 7730U | 32GB RAM | 512GB SSD | Win 11 Pro für 669€",
-      "link": "https://www.mydealz.de/deals/acer-extensa-15-exo15-41-r87p-156-fhd-ryzen-7-7730u-32gb-ram-512gb-ssd-win-11-pro-fur-669eur-2885562",
-      "source": "MyDealz Hot",
-      "merchant": "ONE.de",
-      "category": "SSD",
-      "price": 669.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 ONE.de"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 29 Nov 2026 20:32:32 +0100",
-      "pub_ts": 1795980752,
-      "seen_at": "2026-11-29 19:42 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/tulpar-t6-v38-rtx-5070-ti-mit-140-w-i9-14900hx-16-gb-ram-500-gb-ssd-und-windows-11-guteschein-bf26-2885572",
-      "title": "123° - Tulpar Gaming-Laptop T6 V3.8: RTX 5070 Ti mit 140 W, i9-14900HX, 16 GB RAM, 500 GB SSD und Windows 11 | Gutschein: BF26",
-      "link": "https://www.mydealz.de/deals/tulpar-t6-v38-rtx-5070-ti-mit-140-w-i9-14900hx-16-gb-ram-500-gb-ssd-und-windows-11-guteschein-bf26-2885572",
-      "source": "MyDealz Hot",
-      "merchant": "Tulpar Notebook",
-      "category": "GPU",
-      "price": 1610.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Tulpar Notebook",
-        "🎮 16 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 29 Nov 2026 20:32:00 +0100",
-      "pub_ts": 1795980720,
-      "seen_at": "2026-11-29 19:42 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gaming-pc-ryzen-7800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-1tb-nvme-ssd-b850m-240mm-rgb-waku-850w-gold-2885574",
-      "title": "238° - Gaming PC - Ryzen 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5-6000, 1TB NVMe SSD, B850M, 240mm RGB WaKü, 850W Gold",
-      "link": "https://www.mydealz.de/deals/gaming-pc-ryzen-7800x3d-rtx-5070-ti-16gb-32gb-ddr5-6000-1tb-nvme-ssd-b850m-240mm-rgb-waku-850w-gold-2885574",
-      "source": "MyDealz Hot",
-      "merchant": "x-kom",
-      "category": "PREBUILT",
-      "price": 2349.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 x-kom",
-        "🧠 7800X3D",
-        "🎮 RTX 5070 TI",
-        "⚡ 32 GB RAM",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 29 Nov 2026 20:16:09 +0100",
-      "pub_ts": 1795979769,
-      "seen_at": "2026-11-29 19:42 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/minisforum-um760-slim-mini-pc-fur-539eur-ryzen-5-7640hs-6c12t-16gb-ddr5-1tb-ssd-oder-um870-slim-ryzen-7-8745h-8c16t-als-barebone-289eur-2885402",
-      "title": "Minisforum UM760 Slim Mini-PC für 539€ (Ryzen 5 7640HS 6C12T, 16GB DDR5, 1TB SSD) oder UM870 Slim (Ryzen 7 8745H 8C16T) als Barebone 289€",
-      "link": "https://www.mydealz.de/deals/minisforum-um760-slim-mini-pc-fur-539eur-ryzen-5-7640hs-6c12t-16gb-ddr5-1tb-ssd-oder-um870-slim-ryzen-7-8745h-8c16t-als-barebone-289eur-2885402",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Minisforum EU",
-      "category": "MINI-PC",
-      "price": 539.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Minisforum EU",
-        "🧠 RYZEN 5 7640HS",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 29 Nov 2026 15:02:27 +0100",
-      "pub_ts": 1795960947,
-      "seen_at": "2026-11-29 19:42 UTC"
     }
   ]
 }
