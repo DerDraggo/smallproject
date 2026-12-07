@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-07 10:21 UTC",
+  "last_scan": "2026-12-07 23:55 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,85 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/grafikkarte-amd-xfx-mercury-radeon-rx-9070-xt-oc-gaming-edition-16gb-schwarz-2891213",
+      "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz)",
+      "link": "https://www.mydealz.de/deals/grafikkarte-amd-xfx-mercury-radeon-rx-9070-xt-oc-gaming-edition-16gb-schwarz-2891213",
+      "source": "MyDealz Neu",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 869.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 08 Dec 2026 00:27:03 +0100",
+      "pub_ts": 1796686023,
+      "seen_at": "2026-12-07 23:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070gre-triple-fan-gaming-edition-mit-12-gb-gddr6-hdmi-3xdp-amd-rdna-4-rx-97gre29ba-2891188",
+      "title": "121° - XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB GDDR6, HDMI 3xDP, AMD RDNA 4 (RX-97GRE29BA)",
+      "link": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070gre-triple-fan-gaming-edition-mit-12-gb-gddr6-hdmi-3xdp-amd-rdna-4-rx-97gre29ba-2891188",
+      "source": "MyDealz Hot",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 639.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🎮 12 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 08 Dec 2026 00:22:31 +0100",
+      "pub_ts": 1796685751,
+      "seen_at": "2026-12-07 23:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-gaming-oc-16g-2891102",
+      "title": "GIGABYTE Radeon RX 9070 GAMING OC 16G",
+      "link": "https://www.mydealz.de/deals/gigabyte-radeon-rx-9070-gaming-oc-16g-2891102",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Alza",
+      "category": "GPU",
+      "price": 768.88,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 19:24:34 +0100",
+      "pub_ts": 1796667874,
+      "seen_at": "2026-12-07 23:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16gb-ram-512gb-ssd-win-11-pro-triple-4k-fur-20522eur-inkl-versand-at-aliexpress-2890831",
+      "title": "SOYO M5 Mini-PC (AMD Ryzen 3 4300U, 16GB RAM, 512GB SSD, Win 11 Pro, Triple-4K) für 199,94€ inkl. Versand @ AliExpress",
+      "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16gb-ram-512gb-ssd-win-11-pro-triple-4k-fur-20522eur-inkl-versand-at-aliexpress-2890831",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 199.94,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "🧠 N100",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 13:01:58 +0100",
+      "pub_ts": 1796644918,
+      "seen_at": "2026-12-07 23:55 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/ecovacs-x12s-omnicyclone-care-kit-saugroboter-mit-wischfunktion-53aw-blast-2890732",
       "title": "ECOVACS X12S OMNICYCLONE Care kit Saugroboter mit Wischfunktion, 53AW BLAST",
@@ -873,43 +952,6 @@
       "published": "Tue, 01 Dec 2026 09:57:12 +0100",
       "pub_ts": 1796115432,
       "seen_at": "2026-12-01 12:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/philips-27e1n1500l00-27-qhd-monitor-2560x1440-75hz-ips-1ms-mprt-adaptive-sync-hdr10-schwarz-prime-2886437",
-      "title": "Philips 27E1N1500L/00 27\" QHD Monitor (2560x1440, 75Hz, IPS, 1ms MPRT, Adaptive Sync, HDR10, Schwarz) (Prime)",
-      "link": "https://www.mydealz.de/deals/philips-27e1n1500l00-27-qhd-monitor-2560x1440-75hz-ips-1ms-mprt-adaptive-sync-hdr10-schwarz-prime-2886437",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "MINI-PC",
-      "price": 97.5,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Mon, 30 Nov 2026 21:38:38 +0100",
-      "pub_ts": 1796071118,
-      "seen_at": "2026-11-30 23:41 UTC"
-    },
-    {
-      "id": "https://www.china-gadgets.de/?p=433261",
-      "title": "Cyber-Monday-Deal: NVIDIA RTX 3060 12GB für 307,01€ – Warum der AliExpress-Grafikkarten-Deal 2026 einfach top ist",
-      "link": "https://www.china-gadgets.de/soyo-nvidia-geforce-rtx-3060-12gb-deal/",
-      "source": "China-Gadgets",
-      "merchant": "",
-      "category": "GPU",
-      "price": 307.01,
-      "unit_metric": "",
-      "specs": [
-        "🎮 12 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "pub_ts": 1796036400,
-      "seen_at": "2026-11-30 23:41 UTC"
     }
   ]
 }
