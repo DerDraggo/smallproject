@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-07 01:29 UTC",
+  "last_scan": "2026-12-07 10:21 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,100 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/ecovacs-x12s-omnicyclone-care-kit-saugroboter-mit-wischfunktion-53aw-blast-2890732",
+      "title": "ECOVACS X12S OMNICYCLONE Care kit Saugroboter mit Wischfunktion, 53AW BLAST",
+      "link": "https://www.mydealz.de/deals/ecovacs-x12s-omnicyclone-care-kit-saugroboter-mit-wischfunktion-53aw-blast-2890732",
+      "source": "MyDealz Neu",
+      "merchant": "Amazon",
+      "category": "SSD",
+      "price": 799.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 11:02:18 +0100",
+      "pub_ts": 1796637738,
+      "seen_at": "2026-12-07 10:21 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/msi-pro-z890-a-wifi-msi-mag-coreliquid-a13-360-gratis-fur-27711-eur-inkl-versand-lga1851-ddr5-mindfactory-2890724",
+      "title": "MSI PRO Z890-A WIFI + MSI MAG CoreLiquid A13 360 gratis für 277,11 € inkl. Versand (LGA1851, DDR5, Mindfactory)",
+      "link": "https://www.mydealz.de/deals/msi-pro-z890-a-wifi-msi-mag-coreliquid-a13-360-gratis-fur-27711-eur-inkl-versand-lga1851-ddr5-mindfactory-2890724",
+      "source": "MyDealz Neu",
+      "merchant": "Mindfactory",
+      "category": "RAM",
+      "price": 277.11,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Mindfactory",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 10:53:04 +0100",
+      "pub_ts": 1796637184,
+      "seen_at": "2026-12-07 10:21 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-omnibook-3-16-bu0056ngx-fur-499-eur-inkl-versand-16-zoll-ips-core-ultra-5-225u-8-gb-ram-512-gb-ssd-windows-11-2890719",
+      "title": "HP OmniBook 3 16-bu0056ngx für 499 € inkl. Versand (16 Zoll IPS, Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Windows 11)",
+      "link": "https://www.mydealz.de/deals/hp-omnibook-3-16-bu0056ngx-fur-499-eur-inkl-versand-16-zoll-ips-core-ultra-5-225u-8-gb-ram-512-gb-ssd-windows-11-2890719",
+      "source": "MyDealz Elektronik",
+      "merchant": "Coolblue",
+      "category": "SSD",
+      "price": 499.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Coolblue",
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 10:46:19 +0100",
+      "pub_ts": 1796636779,
+      "seen_at": "2026-12-07 10:21 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/zustand-sehr-gut-hp-prodesk-600-g6-mini-pc-i5-10gen-10600t-16gb-ram-500gb-ssd-win11-prof-computer-2890658",
+      "title": "220° - [Zustand: Sehr gut] | HP ProDesk 600 G6 Mini PC | I5 10.Gen 10600T | 16GB RAM | 500GB SSD | Win11 Prof. | Computer",
+      "link": "https://www.mydealz.de/deals/zustand-sehr-gut-hp-prodesk-600-g6-mini-pc-i5-10gen-10600t-16gb-ram-500gb-ssd-win11-prof-computer-2890658",
+      "source": "MyDealz Hot",
+      "merchant": "eBay",
+      "category": "MINI-PC",
+      "price": 269.1,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 10:33:45 +0100",
+      "pub_ts": 1796636025,
+      "seen_at": "2026-12-07 10:21 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-10500t-wlan-bluetooth-16gb-ram-aufrustbar-m2-ssd-usb-c-2x-displayport-refurbished-office-pc-2890604",
+      "title": "HP ProDesk 600 G6 Mini PC - Intel i5 10500T, 16GB RAM aufrüstbar, 2x M.2 SSD Slots, USB-C, 2x DisplayPort - refurbished Office PC",
+      "link": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-10500t-wlan-bluetooth-16gb-ram-aufrustbar-m2-ssd-usb-c-2x-displayport-refurbished-office-pc-2890604",
+      "source": "MyDealz Mini-PC",
+      "merchant": "Interzero",
+      "category": "MINI-PC",
+      "price": 269.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Interzero",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 07 Dec 2026 08:52:35 +0100",
+      "pub_ts": 1796629955,
+      "seen_at": "2026-12-07 10:21 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/msi-rtx3090-gaming-x-trio-24gb-gddr6x-hdmi-3xdp-2890457",
       "title": "MSI RTX3090 GAMING X TRIO 24GB GDDR6X HDMI 3xDP",
@@ -816,44 +910,6 @@
       "published": "Mon, 30 Nov 2026 11:00:00 +0000",
       "pub_ts": 1796036400,
       "seen_at": "2026-11-30 23:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lenovo-thinkpad-l15-gen-3-156-laptop-mit-numpad-ab-349eur-300-nits-amd-ryzen-5-5675u-16gb-ram-512-gb-m2-ssd-2x-usb-c-refurbished-2885843",
-      "title": "Lenovo ThinkPad L15 Gen 3, 15,6\" Laptop mit Numpad ab 349€ - AMD Ryzen 5 5675u, 16GB RAM, 512 GB M.2 SSD, 2x USB-C, HDMI 2.0 - refurbished",
-      "link": "https://www.mydealz.de/deals/lenovo-thinkpad-l15-gen-3-156-laptop-mit-numpad-ab-349eur-300-nits-amd-ryzen-5-5675u-16gb-ram-512-gb-m2-ssd-2x-usb-c-refurbished-2885843",
-      "source": "MyDealz Elektronik",
-      "merchant": "Interzero",
-      "category": "SSD",
-      "price": 379.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Interzero",
-        "📦 Extern USB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Mon, 30 Nov 2026 08:53:43 +0100",
-      "pub_ts": 1796025223,
-      "seen_at": "2026-11-30 10:35 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
-      "title": "HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC",
-      "link": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
-      "source": "MyDealz Mini-PC",
-      "merchant": "RAM-König",
-      "category": "MINI-PC",
-      "price": 189.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 RAM-König",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Mon, 30 Nov 2026 08:53:19 +0100",
-      "pub_ts": 1796025199,
-      "seen_at": "2026-11-30 10:35 UTC"
     }
   ]
 }
