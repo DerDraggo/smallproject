@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-08 09:08 UTC",
+  "last_scan": "2026-12-08 21:19 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,85 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/raspberry-pi-5-1-gb-2891762",
+      "title": "Raspberry PI 5 - 1 GB",
+      "link": "https://www.mydealz.de/deals/raspberry-pi-5-1-gb-2891762",
+      "source": "MyDealz Elektronik",
+      "merchant": "Welectron",
+      "category": "MINI-PC",
+      "price": 51.85,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Welectron",
+        "🧠 RASPBERRY PI 5",
+        "⚡ 4 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Tue, 08 Dec 2026 20:41:42 +0100",
+      "pub_ts": 1796758902,
+      "seen_at": "2026-12-08 21:19 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/wd-elements-externe-festplatte-6-tb-hdd-25-zoll-wdbnef0060bbk-eesn-2891699",
+      "title": "WD Elements externe Festplatte - 6 TB HDD, 2,5 Zoll (WDBNEF0060BBK-EESN)",
+      "link": "https://www.mydealz.de/deals/wd-elements-externe-festplatte-6-tb-hdd-25-zoll-wdbnef0060bbk-eesn-2891699",
+      "source": "MyDealz Festplatten",
+      "merchant": "MediaMarkt",
+      "category": "HDD",
+      "price": 189.99,
+      "unit_metric": "31.67 €/TB (6 TB)",
+      "specs": [
+        "🏪 MediaMarkt",
+        "💾 6 TB",
+        "📦 Extern"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: bestpreis",
+      "published": "Tue, 08 Dec 2026 18:13:50 +0100",
+      "pub_ts": 1796750030,
+      "seen_at": "2026-12-08 21:19 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/16gb-gigabyte-radeon-rx-9070-gaming-oc-16g-256bit-gddr6-2x-hdmi-2x-dp-pcie-50-x16-grafikkarte-2891682",
+      "title": "16GB GIGABYTE Radeon RX 9070 Gaming OC, 256bit GDDR6, 2x HDMI, 2x DP, PCIe 5.0 x16, Grafikkarte",
+      "link": "https://www.mydealz.de/deals/16gb-gigabyte-radeon-rx-9070-gaming-oc-16g-256bit-gddr6-2x-hdmi-2x-dp-pcie-50-x16-grafikkarte-2891682",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 811.25,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 08 Dec 2026 17:44:29 +0100",
+      "pub_ts": 1796748269,
+      "seen_at": "2026-12-08 21:19 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/lexar-ddr5-so-dimm-24gb-1x24gb-5600mhz-cl46-notebook-arbeitsspeicher-ld5s24g56c46st-bgs-2891464",
+      "title": "Lexar DDR5 SO-DIMM 24GB (1x24GB) 5600MHz CL46 Notebook-Arbeitsspeicher (LD5S24G56C46ST-BGS) (eff. 299,24€ mit Prime Junge Erwachsene)",
+      "link": "https://www.mydealz.de/deals/lexar-ddr5-so-dimm-24gb-1x24gb-5600mhz-cl46-notebook-arbeitsspeicher-ld5s24g56c46st-bgs-2891464",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Amazon",
+      "category": "MINI-PC",
+      "price": 314.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 08 Dec 2026 12:24:55 +0100",
+      "pub_ts": 1796729095,
+      "seen_at": "2026-12-08 21:19 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b850-pro-wifi7-w-neo-mainboard-am5-atx-wifi-7-3x-m2-pcie-50-fur-189-eur-vergleich-232-eur-amazon-2891300",
       "title": "ASUS TUF Gaming B850-PRO WIFI7 W NEO Mainboard (AM5, ATX, WiFi 7, 3x M.2, PCIe 5.0) für 189 € (Vergleich 232 €) – Amazon",
@@ -929,47 +1008,6 @@
       "published": "Wed, 02 Dec 2026 09:43:26 +0100",
       "pub_ts": 1796201006,
       "seen_at": "2026-12-02 10:51 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/alza-xfx-swift-amd-radeon-rx-9060-xt-oc-white-16g-triple-fan-2886932",
-      "title": "[alza] XFX Swift AMD Radeon RX 9060 XT OC White 16G Triple Fan (DHL Paketshop)",
-      "link": "https://www.mydealz.de/deals/alza-xfx-swift-amd-radeon-rx-9060-xt-oc-white-16g-triple-fan-2886932",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Alza",
-      "category": "GPU",
-      "price": 598.88,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Alza",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 01 Dec 2026 13:34:52 +0100",
-      "pub_ts": 1796128492,
-      "seen_at": "2026-12-02 10:51 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/thinkpad-e16-gen-3-notebook-16-wuxga-ips-touch-ryzen-7-249-amd-780m-16256gb-wi-fi-7-fingerprint-64wh-alu-fur-84710eur-lenovo-2886783",
-      "title": "ThinkPad E16 Gen 3 Notebook: 16\", WUXGA, IPS, Touch, Ryzen 7 249, AMD 780M, 16/256GB, Wi-Fi 7, Fingerprint, 64Wh, Alu für 847,10€ (Lenovo)",
-      "link": "https://www.mydealz.de/deals/thinkpad-e16-gen-3-notebook-16-wuxga-ips-touch-ryzen-7-249-amd-780m-16256gb-wi-fi-7-fingerprint-64wh-alu-fur-84710eur-lenovo-2886783",
-      "source": "MyDealz Elektronik",
-      "merchant": "Lenovo",
-      "category": "RAM",
-      "price": 847.1,
-      "unit_metric": "3.31 €/GB (256 GB)",
-      "specs": [
-        "🏪 Lenovo",
-        "🧠 256 GB",
-        "⚡ DDR5",
-        "⏱️ 5600 MHz"
-      ],
-      "is_insane": 1,
-      "reason": "DDR5 <= 6.5 €/GB",
-      "published": "Tue, 01 Dec 2026 10:54:08 +0100",
-      "pub_ts": 1796118848,
-      "seen_at": "2026-12-01 12:12 UTC"
     }
   ]
 }
