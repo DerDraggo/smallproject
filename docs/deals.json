@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-07 23:55 UTC",
+  "last_scan": "2026-12-08 09:08 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,43 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b850-pro-wifi7-w-neo-mainboard-am5-atx-wifi-7-3x-m2-pcie-50-fur-189-eur-vergleich-232-eur-amazon-2891300",
+      "title": "ASUS TUF Gaming B850-PRO WIFI7 W NEO Mainboard (AM5, ATX, WiFi 7, 3x M.2, PCIe 5.0) für 189 € (Vergleich 232 €) – Amazon",
+      "link": "https://www.mydealz.de/deals/asus-tuf-gaming-b850-pro-wifi7-w-neo-mainboard-am5-atx-wifi-7-3x-m2-pcie-50-fur-189-eur-vergleich-232-eur-amazon-2891300",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 189.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: tiefstpreis",
+      "published": "Tue, 08 Dec 2026 08:42:29 +0100",
+      "pub_ts": 1796715749,
+      "seen_at": "2026-12-08 09:08 UTC"
+    },
+    {
+      "id": "https://www.dealdoktor.de/?p=2159627",
+      "title": "15,3″ Gaming-Notebook Lenovo LOQ 15AHP11 (AMD Ryzen 7, 16GB RAM/1TB SSD, RTX 5070) für 1.449€ (statt 2.007€)",
+      "link": "https://www.dealdoktor.de/lenovo-loq-15ahp11/",
+      "source": "DealDoktor",
+      "merchant": "",
+      "category": "GPU",
+      "price": 1449.0,
+      "unit_metric": "",
+      "specs": [
+        "🎮 16 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 08 Dec 2026 07:30:00 +0000",
+      "pub_ts": 1796715000,
+      "seen_at": "2026-12-08 09:08 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/grafikkarte-amd-xfx-mercury-radeon-rx-9070-xt-oc-gaming-edition-16gb-schwarz-2891213",
       "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz)",
@@ -932,25 +969,6 @@
       "reason": "DDR5 <= 6.5 €/GB",
       "published": "Tue, 01 Dec 2026 10:54:08 +0100",
       "pub_ts": 1796118848,
-      "seen_at": "2026-12-01 12:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-und-256-gb-ssd-2886734",
-      "title": "Apple Mac Mini M6 16 GB Ram und 256 GB SSD",
-      "link": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-und-256-gb-ssd-2886734",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Joybuy",
-      "category": "MINI-PC",
-      "price": 799.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 01 Dec 2026 09:57:12 +0100",
-      "pub_ts": 1796115432,
       "seen_at": "2026-12-01 12:12 UTC"
     }
   ]
