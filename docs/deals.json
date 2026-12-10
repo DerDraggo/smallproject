@@ -1,12 +1,108 @@
 {
-  "last_scan": "2026-12-09 20:00 UTC",
+  "last_scan": "2026-12-10 08:49 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitebook-830-g8-13-laptop-1000-nits-sv-intel-i5-1135g7-16gb-ram-erweiterbar-m2-ssd-2x-usb-c-thunderbolt-4-refurbished-2867366",
+      "title": "HP EliteBook 830 G8 13\" Laptop ab 269€ - 1000 Nits - Intel i5 1135G7, 16GB RAM (erweiterbar), M.2 SSD, 2x USB-C Thunderbolt 4 - refurbished",
+      "link": "https://www.mydealz.de/deals/hp-elitebook-830-g8-13-laptop-1000-nits-sv-intel-i5-1135g7-16gb-ram-erweiterbar-m2-ssd-2x-usb-c-thunderbolt-4-refurbished-2867366?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-elitebook-830-g8-13-laptop-1000-nits-sv-intel-i5-1135g7-16gb-ram-erweiterbar-m2-ssd-2x-usb-c-thunderbolt-4-refurbished-2867366",
+      "source": "MyDealz Elektronik",
+      "merchant": "",
+      "category": "SSD",
+      "price": 319.0,
+      "unit_metric": "",
+      "specs": [
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 08:06:44 +0100",
+      "pub_ts": 1796886404,
+      "seen_at": "2026-12-10 08:49 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670",
+      "title": "RAM Memory Technology\tDDR5 Memory Speed\t6000 MHz Voltage\t1.35 Volts Column Address Strobe Latency\tCL38 Transfer Rate\t6000 MHz DDR5",
+      "link": "https://www.mydealz.de/deals/ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 485.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR5",
+        "⏱️ 6000 MHz",
+        "CL38"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 07:08:43 +0100",
+      "pub_ts": 1796882923,
+      "seen_at": "2026-12-10 08:49 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658",
+      "title": "HP EliteDesk 800 G8 Mini PC - Intel i5 11500, 16GB RAM aufrüstbar, 2x M.2 SSD, USB-C, HDMI, 2x DisplayPort - refurbished Office PC sehr gut",
+      "link": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658",
+      "source": "MyDealz Mini-PC",
+      "merchant": "",
+      "category": "MINI-PC",
+      "price": 349.0,
+      "unit_metric": "",
+      "specs": [
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 06:28:13 +0100",
+      "pub_ts": 1796880493,
+      "seen_at": "2026-12-10 08:49 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618",
+      "title": "Microsoft Surface Laptop 7 (13,8\" Touch, Snapdragon X Elite, 16GB, 512GB, ohne Netzteil) [Prime] für 949 € / Studenten 854,10 €",
+      "link": "https://www.mydealz.de/deals/microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "SSD",
+      "price": 949.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: bestpreis",
+      "published": "Thu, 10 Dec 2026 01:41:53 +0100",
+      "pub_ts": 1796863313,
+      "seen_at": "2026-12-10 08:49 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526",
+      "title": "Crucial T710 2TB NVMe SSD | PCIe 5.0 x4 | 14.500/13.800 MB/s | TLC | 2GB DRAM | 5 Jahre Garantie",
+      "link": "https://www.mydealz.de/deals/crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526",
+      "source": "MyDealz SSD",
+      "merchant": "notebooksbilliger",
+      "category": "SSD",
+      "price": 347.99,
+      "unit_metric": "174.00 €/TB (2 TB)",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "💾 2 TB",
+        "📦 Extern USB",
+        "⚡ PCIe 5.0"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 09 Dec 2026 21:25:04 +0100",
+      "pub_ts": 1796847904,
+      "seen_at": "2026-12-10 08:49 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/verbatim-vi5000-2tb-ssd-m2-2280-tlc-pcie-40-50004300-mbs-3d-nand-2500-tbw-2-jahre-garantie-oder-vi3000-pcie-30-fur-18499eur-2892459",
       "title": "Verbatim Vi5000 2TB SSD | M.2 2280, TLC, PCIe 4.0, 2500 TBW, 5.000/4.300 MB/s, 3D-NAND, 2J Garantie | Oder Vi3000 PCIe 3.0 für 184,99€",
@@ -1009,43 +1105,6 @@
       "reason": "Aktueller Treffer",
       "published": "Thu, 03 Dec 2026 10:13:25 +0100",
       "pub_ts": 1796289205,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
-      "title": "Dell Optiplex 7060 Micro Mini PC - Intel i5 8500, 8GB DDR4 RAM (upgradebar), USB C - refurbished Office-PC, DiY Proxmox Server - Klasse A",
-      "link": "https://www.mydealz.de/deals/dell-optiplex-7060-micro-mini-pc-intel-i5-8500-8gb-ddr4-ram-upgradebar-usb-c-refurbished-office-pc-diy-proxmox-server-klasse-a-2888106",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AMSO",
-      "category": "MINI-PC",
-      "price": 139.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AMSO",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 03 Dec 2026 06:27:48 +0100",
-      "pub_ts": 1796275668,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ugreen-mac-mini-m4-dock-mit-m2-nvme-ssd-gehause-40gbit-s-5x10gbits-usb-8k-hdmi-2887988",
-      "title": "UGREEN Mac Mini M4 Dock mit M.2-NVMe-SSD-Gehäuse (40Gbit/ s, 5x10Gbit/s USB, 8K HDMI)",
-      "link": "https://www.mydealz.de/deals/ugreen-mac-mini-m4-dock-mit-m2-nvme-ssd-gehause-40gbit-s-5x10gbits-usb-8k-hdmi-2887988",
-      "source": "MyDealz Mini-PC",
-      "merchant": "UGREEN",
-      "category": "MINI-PC",
-      "price": 75.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 UGREEN"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Wed, 02 Dec 2026 21:44:12 +0100",
-      "pub_ts": 1796244252,
       "seen_at": "2026-12-03 13:02 UTC"
     }
   ]
