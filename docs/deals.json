@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-10 08:49 UTC",
+  "last_scan": "2026-12-11 02:11 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,102 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143",
+      "title": "[Alza] Kingston A400 SSD 480 GB | 2,5 Zoll SATA III | 500 MB/s Lesen, 450 MB/s Schreiben",
+      "link": "https://www.mydealz.de/deals/alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143",
+      "source": "MyDealz SSD",
+      "merchant": "Alza",
+      "category": "HDD",
+      "price": 73.88,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🔧 Intern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 20:40:08 +0100",
+      "pub_ts": 1796931608,
+      "seen_at": "2026-12-11 02:11 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/gutscheine/lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045",
+      "title": "[Lieferando x MediaMarkt] 25€ Rabatt ab 50€ MBW – bis zu 50% Ersparnis | Gutschein MMSAVE25 (ggf. personalisiert)",
+      "link": "https://www.mydealz.de/gutscheine/lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045",
+      "source": "MyDealz Elektronik",
+      "merchant": "Lieferando x MediaMarkt",
+      "category": "SSD",
+      "price": 25.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Lieferando x MediaMarkt"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 17:29:17 +0100",
+      "pub_ts": 1796920157,
+      "seen_at": "2026-12-11 02:11 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gaming-pc-rx-9060-xt-16gb-r5-5500-16gb-ddr4-250gb-ssd-4tb-hdd-a520m-550w-rgb-gehause-win11-home-64bit-rgb-luku-2892932",
+      "title": "Gaming PC - RX9060XT 16GB/ R5 5500/ 16GB DDR4 / 250GB SSD/ 4TB HDD/ A520M/ 550W/ RGB Gehäuse/ Win11 Home/ RGB LuKü (effektiv ca. 1170€)",
+      "link": "https://www.mydealz.de/deals/gaming-pc-rx-9060-xt-16gb-r5-5500-16gb-ddr4-250gb-ssd-4tb-hdd-a520m-550w-rgb-gehause-win11-home-64bit-rgb-luku-2892932?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=gaming-pc-rx-9060-xt-16gb-r5-5500-16gb-ddr4-250gb-ssd-4tb-hdd-a520m-550w-rgb-gehause-win11-home-64bit-rgb-luku-2892932",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "BAUR",
+      "category": "PREBUILT",
+      "price": 1280.73,
+      "unit_metric": "",
+      "specs": [
+        "🏪 BAUR",
+        "⚡ 16 GB RAM",
+        "💾 4 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 14:21:34 +0100",
+      "pub_ts": 1796908894,
+      "seen_at": "2026-12-11 02:11 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gaming-pc-rx-9060-xt-16gb-r5-9600x-16gb-ddr5-1tb-ssd-b650m-r-550w-rgb-gehause-6-rgb-lufter-win11-home-luku-3-j-garantie-2892921",
+      "title": "Gaming PC - RX 9060 XT 16GB - R5 9600X - 16GB DDR5 - 1TB SSD - B650M-R - 550W - RGB Gehäuse 6 RGB Lüfter - Win11 Home - LuKu - 3 J Garantie",
+      "link": "https://www.mydealz.de/deals/gaming-pc-rx-9060-xt-16gb-r5-9600x-16gb-ddr5-1tb-ssd-b650m-r-550w-rgb-gehause-6-rgb-lufter-win11-home-luku-3-j-garantie-2892921?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=gaming-pc-rx-9060-xt-16gb-r5-9600x-16gb-ddr5-1tb-ssd-b650m-r-550w-rgb-gehause-6-rgb-lufter-win11-home-luku-3-j-garantie-2892921",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Proshop",
+      "category": "PREBUILT",
+      "price": 1529.89,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Proshop",
+        "⚡ 16 GB RAM",
+        "💾 1 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 14:03:36 +0100",
+      "pub_ts": 1796907816,
+      "seen_at": "2026-12-11 02:11 UTC"
+    },
+    {
+      "id": "https://www.china-gadgets.de/?p=433261",
+      "title": "Weihnachtsgeschenk: NVIDIA RTX 3060 12GB für 327,27€ – Warum der AliExpress-Grafikkarten-Deal 2026 einfach top ist",
+      "link": "https://www.china-gadgets.de/soyo-nvidia-geforce-rtx-3060-12gb-deal/",
+      "source": "China-Gadgets",
+      "merchant": "",
+      "category": "GPU",
+      "price": 327.27,
+      "unit_metric": "",
+      "specs": [
+        "🎮 12 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "pub_ts": 1796900400,
+      "seen_at": "2026-12-11 02:11 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/hp-elitebook-830-g8-13-laptop-1000-nits-sv-intel-i5-1135g7-16gb-ram-erweiterbar-m2-ssd-2x-usb-c-thunderbolt-4-refurbished-2867366",
       "title": "HP EliteBook 830 G8 13\" Laptop ab 269€ - 1000 Nits - Intel i5 1135G7, 16GB RAM (erweiterbar), M.2 SSD, 2x USB-C Thunderbolt 4 - refurbished",
@@ -992,120 +1088,6 @@
       "published": "Fri, 04 Dec 2026 07:44:08 +0100",
       "pub_ts": 1796366648,
       "seen_at": "2026-12-04 08:17 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-14-zoll-intel-core-5-8-gb-ram-512gb-ssd-699eur-statt-849eur-18-2888612",
-      "title": "Samsung Galaxy Book6 14 Zoll Intel Core 5 8 GB RAM 512GB SSD 699€ statt 849€ -18%",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-14-zoll-intel-core-5-8-gb-ram-512gb-ssd-699eur-statt-849eur-18-2888612",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "SSD",
-      "price": 699.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 03 Dec 2026 19:13:12 +0100",
-      "pub_ts": 1796321592,
-      "seen_at": "2026-12-04 08:17 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/nintendo-sandisk-microsd-express-card-256-gb-switch-2-2888358",
-      "title": "Nintendo SanDisk microSD EXPRESS Card 256 GB (Switch 2)",
-      "link": "https://www.mydealz.de/deals/nintendo-sandisk-microsd-express-card-256-gb-switch-2-2888358",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "SSD",
-      "price": 48.42,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🔌 Intern M.2 NVMe"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 03 Dec 2026 12:48:06 +0100",
-      "pub_ts": 1796298486,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
-      "title": "(168,10€ möglich) SOYO M5 Mini-PC AMD Ryzen 3 4300U LPDDR4 16GB RAM 512GB ROM M.2 SSD WiFi5 Windows 11 Pro",
-      "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-lpddr4-16gb-ram-512gb-rom-m2-ssd-wifi5-windows-11-pro-2888327",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 201.6,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 03 Dec 2026 12:09:39 +0100",
-      "pub_ts": 1796296179,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/verfugbarkeitsdeal-asus-dual-radeon-rx-9060-xt-16gb-gddr6-white-edition-gaming-grafikkarte-2888289",
-      "title": "[Verfügbarkeitsdeal] ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition Gaming Grafikkarte",
-      "link": "https://www.mydealz.de/deals/verfugbarkeitsdeal-asus-dual-radeon-rx-9060-xt-16gb-gddr6-white-edition-gaming-grafikkarte-2888289",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "ASUS",
-      "category": "GPU",
-      "price": 588.97,
-      "unit_metric": "",
-      "specs": [
-        "🏪 ASUS",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 03 Dec 2026 11:20:55 +0100",
-      "pub_ts": 1796293255,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/minisforum-oculink-gpu-dock-deg1-ref-2888279",
-      "title": "Minisforum Oculink GPU Dock DEG1-REF (certified refurbished)",
-      "link": "https://www.mydealz.de/deals/minisforum-oculink-gpu-dock-deg1-ref-2888279",
-      "source": "MyDealz Elektronik",
-      "merchant": "Minisforum EU",
-      "category": "MINI-PC",
-      "price": 69.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Minisforum EU"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 03 Dec 2026 11:01:17 +0100",
-      "pub_ts": 1796292077,
-      "seen_at": "2026-12-03 13:02 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/firebat-mini-pc-f1-p-amd-ryzen-7-h255-16gb-ddr5-512gb-ssd-windows-11-pro-2888237",
-      "title": "Firebat Mini-PC F1 P AMD Ryzen 7 H255 16GB DDR5 512GB SSD Windows 11 Pro",
-      "link": "https://www.mydealz.de/deals/firebat-mini-pc-f1-p-amd-ryzen-7-h255-16gb-ddr5-512gb-ssd-windows-11-pro-2888237",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 301.18,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "🧠 RYZEN 7 H255",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 03 Dec 2026 10:13:25 +0100",
-      "pub_ts": 1796289205,
-      "seen_at": "2026-12-03 13:02 UTC"
     }
   ]
 }
