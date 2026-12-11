@@ -1,12 +1,108 @@
 {
-  "last_scan": "2026-12-11 02:11 UTC",
+  "last_scan": "2026-12-11 18:07 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/corsair-galleon100-sd-2893645",
+      "title": "Corsair Galleon100 SD (Mechanische gaming Tastatur)",
+      "link": "https://www.mydealz.de/deals/corsair-galleon100-sd-2893645?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=corsair-galleon100-sd-2893645",
+      "source": "MyDealz Elektronik",
+      "merchant": "MediaMarkt",
+      "category": "MINI-PC",
+      "price": 279.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 15:46:54 +0100",
+      "pub_ts": 1797000414,
+      "seen_at": "2026-12-11 18:07 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
+      "title": "SanDisk Western Digital PC SN5000S NVMe M.2 2280 SSD 512 GB für 67,19 € inkl. Versand (Neu: Sonstige / OEM)",
+      "link": "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
+      "source": "MyDealz SSD",
+      "merchant": "eBay",
+      "category": "SSD",
+      "price": 67.19,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "🔌 Intern M.2 NVMe"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 14:29:18 +0100",
+      "pub_ts": 1796995758,
+      "seen_at": "2026-12-11 18:07 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582",
+      "title": "HP ProDesk 600 G5 Desktop PC Intel Core i3 9100 3.6 GHZ 16GB 500GB SSD Windows 11 Pro Computer",
+      "link": "https://www.mydealz.de/deals/hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582",
+      "source": "MyDealz Elektronik",
+      "merchant": "eBay",
+      "category": "RAM",
+      "price": 224.1,
+      "unit_metric": "14.01 €/GB (16 GB)",
+      "specs": [
+        "🏪 eBay",
+        "🧠 16 GB",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 14:09:55 +0100",
+      "pub_ts": 1796994595,
+      "seen_at": "2026-12-11 18:07 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577",
+      "title": "HP EliteBook 840 G6 Notebook 14 Zoll i5 8.Gen 8GB 250GB SSD FHD Windows 11 Pro Laptop",
+      "link": "https://www.mydealz.de/deals/hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577",
+      "source": "MyDealz Elektronik",
+      "merchant": "eBay",
+      "category": "RAM",
+      "price": 197.1,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 14:07:09 +0100",
+      "pub_ts": 1796994429,
+      "seen_at": "2026-12-11 18:07 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339",
+      "title": "Samsung 870 EVO SATA III 2,5 Zoll SSD, 500 GB, MZ-77E500B/EU interne SSD-Festplatte",
+      "link": "https://www.mydealz.de/deals/samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339",
+      "source": "MyDealz SSD",
+      "merchant": "Amazon",
+      "category": "HDD",
+      "price": 115.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🔧 Intern",
+        "🏭 NAS/Enterprise"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 08:52:23 +0100",
+      "pub_ts": 1796975543,
+      "seen_at": "2026-12-11 18:07 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143",
       "title": "[Alza] Kingston A400 SSD 480 GB | 2,5 Zoll SATA III | 500 MB/s Lesen, 450 MB/s Schreiben",
@@ -991,103 +1087,6 @@
       "published": "Sat, 05 Dec 2026 07:54:10 +0100",
       "pub_ts": 1796453650,
       "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/amazon-samsung-9100-pro-1-tb-fur-20160-eur-inkl-versand-pcie-50-ssd-mit-bis-zu-14700-mbs-2889246",
-      "title": "[Amazon] Samsung 9100 PRO 1 TB für 201,60 € inkl. Versand | PCIe-5.0-SSD mit bis zu 14.700 MB/s",
-      "link": "https://www.mydealz.de/deals/amazon-samsung-9100-pro-1-tb-fur-20160-eur-inkl-versand-pcie-50-ssd-mit-bis-zu-14700-mbs-2889246",
-      "source": "MyDealz SSD",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 201.6,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 04 Dec 2026 18:45:06 +0100",
-      "pub_ts": 1796406306,
-      "seen_at": "2026-12-04 23:55 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/msi-gaming-bundle-draco-epic-2889180",
-      "title": "MSI Gaming Bundle DRACO Epic",
-      "link": "https://www.mydealz.de/deals/msi-gaming-bundle-draco-epic-2889180",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "MSi",
-      "category": "GPU",
-      "price": 5999.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MSi",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 04 Dec 2026 17:10:09 +0100",
-      "pub_ts": 1796400609,
-      "seen_at": "2026-12-04 17:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ab-712-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-aliexpress-weihnachts-sale-2889088",
-      "title": "Ab 7.12. | GMKtec G10 Mini-PC Barebone, AMD Ryzen 5 3500U, Triple 4K, 2,5 GbE LAN, WiFi 5 (ohne RAM/SSD) | AliExpress Weihnachts-Sale",
-      "link": "https://www.mydealz.de/deals/ab-712-gmktec-g10-mini-pc-barebone-amd-ryzen-5-3500u-triple-4k-25-gbe-lan-wifi-5-ohne-ramssd-aliexpress-weihnachts-sale-2889088",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 104.72,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "🧠 RYZEN 5 3500U"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Fri, 04 Dec 2026 14:18:49 +0100",
-      "pub_ts": 1796390329,
-      "seen_at": "2026-12-04 17:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/captiva-gaming-pc-ryzen-8400f-rtx-5070-12gb-32gb-ddr5-ram-1tb-ssd-b840-850w-win11-2-cashback-2889061",
-      "title": "Captiva Gaming PC - Ryzen 8400F, RTX 5070 12GB, 32GB DDR5 RAM, 1TB SSD, B840, 850W, Win11 (2% Cashback) (mit RTX 5060 für 999€)",
-      "link": "https://www.mydealz.de/deals/captiva-gaming-pc-ryzen-8400f-rtx-5070-12gb-32gb-ddr5-ram-1tb-ssd-b840-850w-win11-2-cashback-2889061",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "MediaMarkt",
-      "category": "PREBUILT",
-      "price": 1299.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 MediaMarkt",
-        "🎮 RTX 5070",
-        "⚡ 32 GB RAM",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 04 Dec 2026 13:30:06 +0100",
-      "pub_ts": 1796387406,
-      "seen_at": "2026-12-04 17:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/computer-bild-checkdrive-plus-kostenlose-vollversion-festplatten-und-ssds-uberprufen-und-fehler-fruhzeitig-erkennen-2888814",
-      "title": "COMPUTER BILD: CheckDrive Plus kostenlose Vollversion – Festplatten und SSDs überprüfen und Fehler frühzeitig erkennen",
-      "link": "https://www.mydealz.de/deals/computer-bild-checkdrive-plus-kostenlose-vollversion-festplatten-und-ssds-uberprufen-und-fehler-fruhzeitig-erkennen-2888814",
-      "source": "MyDealz Elektronik",
-      "merchant": "COMPUTER BILD",
-      "category": "HDD",
-      "price": null,
-      "unit_metric": "",
-      "specs": [
-        "🏪 COMPUTER BILD",
-        "📦 Extern"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 04 Dec 2026 07:44:08 +0100",
-      "pub_ts": 1796366648,
-      "seen_at": "2026-12-04 08:17 UTC"
     }
   ]
 }
