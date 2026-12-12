@@ -1,12 +1,88 @@
 {
-  "last_scan": "2026-12-11 18:07 UTC",
+  "last_scan": "2026-12-12 09:29 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
+      "title": "136° - Alza.de: ARKN Intel Arc Pro B50 Workstation-Grafikkarte (16GB GDDR6, 4x Mini-DP, Low Profile, 70W) Grafikkarte",
+      "link": "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
+      "source": "MyDealz Hot",
+      "merchant": "Alza",
+      "category": "GPU",
+      "price": 486.89,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🎮 16 GB VRAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 12 Dec 2026 09:52:18 +0100",
+      "pub_ts": 1797065538,
+      "seen_at": "2026-12-12 09:29 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/galaxus-x-shoop-6-cashback-auf-fast-alles-auch-apple-produkte-inkl-iphone-nur-2-tage-2861780",
+      "title": "Galaxus x Shoop: 6% Cashback auf (fast) alles | auch Apple Produkte inkl. iPhone | nur 2 Tage",
+      "link": "https://www.mydealz.de/deals/galaxus-x-shoop-6-cashback-auf-fast-alles-auch-apple-produkte-inkl-iphone-nur-2-tage-2861780?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=galaxus-x-shoop-6-cashback-auf-fast-alles-auch-apple-produkte-inkl-iphone-nur-2-tage-2861780",
+      "source": "MyDealz Elektronik",
+      "merchant": "Galaxus",
+      "category": "GPU",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Galaxus"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 12 Dec 2026 00:01:18 +0100",
+      "pub_ts": 1797030078,
+      "seen_at": "2026-12-12 09:29 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864",
+      "title": "ASUS TUF Gaming B850M-E WiFi Mainboard Sockel AMD AM5",
+      "link": "https://www.mydealz.de/deals/asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 133.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: bestpreis",
+      "published": "Fri, 11 Dec 2026 22:46:26 +0100",
+      "pub_ts": 1797025586,
+      "seen_at": "2026-12-12 09:29 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830",
+      "title": "Microsoft Surface Laptop, 13\" | Snapdragon X Plus | 16GB RAM, 512GB SSD",
+      "link": "https://www.mydealz.de/deals/microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 849.0,
+      "unit_metric": "53.06 €/GB (16 GB)",
+      "specs": [
+        "🏪 Amazon",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 11 Dec 2026 21:25:07 +0100",
+      "pub_ts": 1797020707,
+      "seen_at": "2026-12-12 09:29 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/corsair-galleon100-sd-2893645",
       "title": "Corsair Galleon100 SD (Mechanische gaming Tastatur)",
@@ -1064,28 +1140,6 @@
       "reason": "Aktueller Treffer",
       "published": "Sat, 05 Dec 2026 11:38:20 +0100",
       "pub_ts": 1796467100,
-      "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gskill-f4-3200c16d-32gis-aegis-ddr4-32gb-pc-3200-cl16-kit-2x16gb-2889477",
-      "title": "G.SKILL F4-3200C16D-32GIS Aegis DDR4 32GB PC 3200 CL16 KIT (2x16GB)",
-      "link": "https://www.mydealz.de/deals/gskill-f4-3200c16d-32gis-aegis-ddr4-32gb-pc-3200-cl16-kit-2x16gb-2889477",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 203.78,
-      "unit_metric": "6.37 €/GB (32 GB)",
-      "specs": [
-        "🏪 Amazon",
-        "🧠 32 GB",
-        "⚡ DDR4",
-        "⏱️ 3200 MHz",
-        "CL16"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 07:54:10 +0100",
-      "pub_ts": 1796453650,
       "seen_at": "2026-12-05 14:41 UTC"
     }
   ]
