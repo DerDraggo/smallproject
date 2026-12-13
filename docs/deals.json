@@ -1,12 +1,51 @@
 {
-  "last_scan": "2026-12-12 09:29 UTC",
+  "last_scan": "2026-12-13 01:26 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285",
+      "title": "AMD Ryzen 9 9900X3D Tray Prozessor | 12C/24T, 4.4-5.5 GHz, AM5, 128MB L3-Cache (3D V-Cache), 120W TDP, Zen 5, iGPU, DDR5, CPU, PCIe 5.0",
+      "link": "https://www.mydealz.de/deals/amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 389.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 12 Dec 2026 19:22:11 +0100",
+      "pub_ts": 1797099731,
+      "seen_at": "2026-12-13 01:26 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098",
+      "title": "[Marke+] FIREBAT R3 Mini-PC (AMD Ryzen 5 7430U, 16GB RAM, 512GB SSD, Wi-Fi 6, Windows 11, HDMI 2.0 + DP 1.4)",
+      "link": "https://www.mydealz.de/deals/marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 215.01,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "🧠 RYZEN 5 7430U",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 12 Dec 2026 11:55:53 +0100",
+      "pub_ts": 1797072953,
+      "seen_at": "2026-12-13 01:26 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
       "title": "136° - Alza.de: ARKN Intel Arc Pro B50 Workstation-Grafikkarte (16GB GDDR6, 4x Mini-DP, Low Profile, 70W) Grafikkarte",
@@ -971,176 +1010,6 @@
       "published": "Sun, 06 Dec 2026 03:09:33 +0100",
       "pub_ts": 1796522973,
       "seen_at": "2026-12-06 03:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-24gb-ram-4tb-ssd-silber-fur-292900-eur-edu-284113-eur-2889987",
-      "title": "Apple MacBook Pro 14\" M5 (24GB RAM, 4TB SSD) Silber für 2.929,00 € (EDU: 2.841,13 €)",
-      "link": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-24gb-ram-4tb-ssd-silber-fur-292900-eur-edu-284113-eur-2889987",
-      "source": "MyDealz Neu",
-      "merchant": "MacTrade",
-      "category": "SSD",
-      "price": 2929.0,
-      "unit_metric": "732.25 €/TB (4 TB)",
-      "specs": [
-        "🏪 MacTrade",
-        "💾 4 TB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 06 Dec 2026 01:14:21 +0100",
-      "pub_ts": 1796516061,
-      "seen_at": "2026-12-06 03:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-16gb-ram-4tb-ssd-space-schwarz-fur-271900-eur-edu-263743-eur-2889985",
-      "title": "Apple MacBook Pro 14\" M5 (16GB RAM, 4TB SSD) Space Schwarz für 2.719,00 € (EDU: 2.637,43 €)",
-      "link": "https://www.mydealz.de/deals/apple-macbook-pro-14-m5-16gb-ram-4tb-ssd-space-schwarz-fur-271900-eur-edu-263743-eur-2889985",
-      "source": "MyDealz Neu",
-      "merchant": "MacTrade",
-      "category": "SSD",
-      "price": 2719.0,
-      "unit_metric": "679.75 €/TB (4 TB)",
-      "specs": [
-        "🏪 MacTrade",
-        "💾 4 TB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 06 Dec 2026 01:12:33 +0100",
-      "pub_ts": 1796515953,
-      "seen_at": "2026-12-06 03:12 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
-      "title": "HyperX OMEN 15-ga0179ng, Gaming-Notebook schwarz, Intel Core Ultra 7 245H, NVIDIA GeForce RTX 5060, 16 GB DDR5, (512 GB SSD)",
-      "link": "https://www.mydealz.de/deals/omen-hyperx-omen-15-ga0179ng-gaming-notebook-schwarz-intel-core-ultra-7-245h-nvidia-geforce-rtx-5060-16-gb-ddr5-512-gb-ssd-2889890",
-      "source": "MyDealz Elektronik",
-      "merchant": "Alternate",
-      "category": "RAM",
-      "price": 1106.99,
-      "unit_metric": "69.19 €/GB (16 GB)",
-      "specs": [
-        "🏪 Alternate",
-        "🧠 16 GB",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 20:52:28 +0100",
-      "pub_ts": 1796500348,
-      "seen_at": "2026-12-05 22:00 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ipad-pro-m4-11-256gb-schwarz-exzellent-3-jahre-garantie-2889845",
-      "title": "iPad Pro M4 11“ (256GB, schwarz, exzellent) + 3 Jahre Garantie (mit Cellular +8€)",
-      "link": "https://www.mydealz.de/deals/ipad-pro-m4-11-256gb-schwarz-exzellent-3-jahre-garantie-2889845",
-      "source": "MyDealz Elektronik",
-      "merchant": "reBuy",
-      "category": "RAM",
-      "price": 841.47,
-      "unit_metric": "3.29 €/GB (256 GB)",
-      "specs": [
-        "🏪 reBuy",
-        "🧠 256 GB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 19:06:18 +0100",
-      "pub_ts": 1796493978,
-      "seen_at": "2026-12-05 22:00 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693",
-      "title": "Lenovo ThinkPad X390 Yoga (refurbished) – i5-8365U, 16 GB RAM, 256 GB SSD, 13,3\" FHD Touch + Stift, Win 11 Pro für 236,72 €",
-      "link": "https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693",
-      "source": "MyDealz Elektronik",
-      "merchant": "",
-      "category": "SSD",
-      "price": 236.72,
-      "unit_metric": "",
-      "specs": [],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 13:12:18 +0100",
-      "pub_ts": 1796472738,
-      "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/rtx-5090-teuer-aber-aktueller-bestpreis-2889676",
-      "title": "MSI GeForce RTX 5090 32G SUPRIM SOC",
-      "link": "https://www.mydealz.de/deals/rtx-5090-teuer-aber-aktueller-bestpreis-2889676",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Amazon.es",
-      "category": "GPU",
-      "price": 6731.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon.es",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 12:48:29 +0100",
-      "pub_ts": 1796471309,
-      "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/amazon-memory-storage-offer-10-rabatt-ua-corsair-vengance-samsung-9100-pro-2889654",
-      "title": "[Amazon] Memory & Storage Offer -10% Rabatt - u.a. Corsair Vengeance, Samsung 9100 Pro",
-      "link": "https://www.mydealz.de/deals/amazon-memory-storage-offer-10-rabatt-ua-corsair-vengance-samsung-9100-pro-2889654",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 485.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 12:16:50 +0100",
-      "pub_ts": 1796469410,
-      "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/esm-hp-elitebook-865-g9-16-ryzen-7-pro-6850u-16-gb-ddr5-500-gb-nvme-win-11-pro-refurbished-gut-fur-50310-eur-mit-code-geschenk10-2889627",
-      "title": "[ESM] HP EliteBook 865 G9 (16\" Ryzen 7 Pro 6850U, 16 GB DDR5, 500 GB NVMe, Win 11 Pro) refurbished „Gut“ für 503,10 € mit Code GESCHENK10",
-      "link": "https://www.mydealz.de/deals/esm-hp-elitebook-865-g9-16-ryzen-7-pro-6850u-16-gb-ddr5-500-gb-nvme-win-11-pro-refurbished-gut-fur-50310-eur-mit-code-geschenk10-2889627",
-      "source": "MyDealz Elektronik",
-      "merchant": "ESM-Computer",
-      "category": "RAM",
-      "price": 503.1,
-      "unit_metric": "31.44 €/GB (16 GB)",
-      "specs": [
-        "🏪 ESM-Computer",
-        "🧠 16 GB",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 11:39:28 +0100",
-      "pub_ts": 1796467168,
-      "seen_at": "2026-12-05 14:41 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/sapphire-pulse-amd-radeon-rx-9070-xt-gaming-16gb-dual-hdmidual-dp-2889626",
-      "title": "Sapphire Pulse AMD Radeon RX 9070 XT Gaming 16GB DUAL HDMI/DUAL DP",
-      "link": "https://www.mydealz.de/deals/sapphire-pulse-amd-radeon-rx-9070-xt-gaming-16gb-dual-hdmidual-dp-2889626",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 912.8,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 05 Dec 2026 11:38:20 +0100",
-      "pub_ts": 1796467100,
-      "seen_at": "2026-12-05 14:41 UTC"
     }
   ]
 }
