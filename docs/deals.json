@@ -1,12 +1,89 @@
 {
-  "last_scan": "2026-12-13 14:42 UTC",
+  "last_scan": "2026-12-14 05:20 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/notebooksbilliger-paypal-samsung-galaxy-book6-14-intel-core-5-315-8gb-ram-256gb-ssd-wuxga-ips-windows-11-fur-35799eur-pvg-419eur-2895033",
+      "title": "[notebooksbilliger / PayPal] Samsung Galaxy Book6 14\", Intel Core 5 315, 8GB RAM, 256GB SSD, WUXGA IPS, Windows 11 für 357,99€ (PVG: 419€)",
+      "link": "https://www.mydealz.de/deals/notebooksbilliger-paypal-samsung-galaxy-book6-14-intel-core-5-315-8gb-ram-256gb-ssd-wuxga-ips-windows-11-fur-35799eur-pvg-419eur-2895033?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=notebooksbilliger-paypal-samsung-galaxy-book6-14-intel-core-5-315-8gb-ram-256gb-ssd-wuxga-ips-windows-11-fur-35799eur-pvg-419eur-2895033",
+      "source": "MyDealz Neu",
+      "merchant": "notebooksbilliger",
+      "category": "RAM",
+      "price": 349.0,
+      "unit_metric": "1.36 €/GB (256 GB)",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "🧠 256 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 1,
+      "reason": "DDR5 <= 6.5 €/GB",
+      "published": "Mon, 14 Dec 2026 05:54:18 +0100",
+      "pub_ts": 1797224058,
+      "seen_at": "2026-12-14 05:20 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849",
+      "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil - MHFH4D/A (Finanzierung)",
+      "link": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849",
+      "source": "MyDealz Elektronik",
+      "merchant": "MacTrade",
+      "category": "RAM",
+      "price": 646.95,
+      "unit_metric": "2.53 €/GB (256 GB)",
+      "specs": [
+        "🏪 MacTrade",
+        "🧠 256 GB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 13 Dec 2026 19:21:49 +0100",
+      "pub_ts": 1797186109,
+      "seen_at": "2026-12-14 05:20 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-chromebook-flip-cm1-2894846",
+      "title": "Asus Chromebook Flip CM1",
+      "link": "https://www.mydealz.de/deals/asus-chromebook-flip-cm1-2894846?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=asus-chromebook-flip-cm1-2894846",
+      "source": "MyDealz Elektronik",
+      "merchant": "ASUS",
+      "category": "RAM",
+      "price": 319.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ASUS",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 13 Dec 2026 19:15:54 +0100",
+      "pub_ts": 1797185754,
+      "seen_at": "2026-12-14 05:20 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
+      "title": "[4.430,74€ eff.] AMD Ryzen Threadripper PRO 7985WX Boxed (64C/128T, 3.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
+      "link": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 4666.68,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 13 Dec 2026 16:40:49 +0100",
+      "pub_ts": 1797176449,
+      "seen_at": "2026-12-14 05:20 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/hibrew-h13-siebtragermaschine-mit-dual-heizsystem-58-mm-siebtrager-ca-139-eur-inkl-versand-2894646",
       "title": "HiBREW H13 Siebträgermaschine mit Dual-Heizsystem, 58 mm Siebträger – ca. 139 € inkl. Versand",
@@ -847,46 +924,6 @@
       "published": "Mon, 07 Dec 2026 08:52:35 +0100",
       "pub_ts": 1796629955,
       "seen_at": "2026-12-07 10:21 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/msi-rtx3090-gaming-x-trio-24gb-gddr6x-hdmi-3xdp-2890457",
-      "title": "MSI RTX3090 GAMING X TRIO 24GB GDDR6X HDMI 3xDP",
-      "link": "https://www.mydealz.de/deals/msi-rtx3090-gaming-x-trio-24gb-gddr6x-hdmi-3xdp-2890457",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Bora Computer",
-      "category": "GPU",
-      "price": 1615.9,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Bora Computer",
-        "🎮 24 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 06 Dec 2026 23:29:17 +0100",
-      "pub_ts": 1796596157,
-      "seen_at": "2026-12-07 01:29 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-prodesk-400-g6-mini-tower-core-i5-9500-300-ghz-8gb-256gb-dvd-r-2890318",
-      "title": "HP ProDesk 400 G6 Mini Tower | Core i5-9500 3.00 GHz | 8GB | 256GB | DVD-R | Windows 11 Home (refurbished)",
-      "link": "https://www.mydealz.de/deals/hp-prodesk-400-g6-mini-tower-core-i5-9500-300-ghz-8gb-256gb-dvd-r-2890318",
-      "source": "MyDealz Elektronik",
-      "merchant": "eBay",
-      "category": "RAM",
-      "price": 139.93,
-      "unit_metric": "0.55 €/GB (256 GB)",
-      "specs": [
-        "🏪 eBay",
-        "🧠 256 GB",
-        "⚡ DDR4"
-      ],
-      "is_insane": 1,
-      "reason": "DDR4 <= 3.5 €/GB",
-      "published": "Sun, 06 Dec 2026 16:24:19 +0100",
-      "pub_ts": 1796570659,
-      "seen_at": "2026-12-06 19:41 UTC"
     }
   ]
 }
