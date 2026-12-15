@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-14 23:04 UTC",
+  "last_scan": "2026-12-15 16:45 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,106 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/captiva-highend-gaming-pc-r89-085-ryzen-7-9800x3d-64gb2tb-ssd-rtx-5080-win11-2896011",
+      "title": "115° - Captiva Highend Gaming PC (R89-085) Ryzen 7 9800X3D 64GB/2TB SSD RTX 5080 Win11",
+      "link": "https://www.mydealz.de/deals/captiva-highend-gaming-pc-r89-085-ryzen-7-9800x3d-64gb2tb-ssd-rtx-5080-win11-2896011?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=captiva-highend-gaming-pc-r89-085-ryzen-7-9800x3d-64gb2tb-ssd-rtx-5080-win11-2896011",
+      "source": "MyDealz Hot",
+      "merchant": "Cyberport",
+      "category": "PREBUILT",
+      "price": 3405.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Cyberport",
+        "🧠 9800X3D",
+        "🎮 RTX 5080",
+        "💾 2 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 15 Dec 2026 17:26:28 +0100",
+      "pub_ts": 1797351988,
+      "seen_at": "2026-12-15 16:45 UTC"
+    },
+    {
+      "id": "https://www.mein-deal.com/?p=2215621",
+      "title": "💾 Sandisk Extreme Portable SSD mit 2 TB für 339,99€ (statt 409€)",
+      "link": "https://www.mein-deal.com/sandisk-extreme-portable-ssd-2tb-2/",
+      "source": "Mein-Deal",
+      "merchant": "",
+      "category": "SSD",
+      "price": 339.99,
+      "unit_metric": "170.00 €/TB (2 TB)",
+      "specs": [
+        "💾 2 TB",
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 15 Dec 2026 15:54:53 +0000",
+      "pub_ts": 1797350093,
+      "seen_at": "2026-12-15 16:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cb-raspberry-pi-essentials-kit-raspberry-pi-5-b-8-gb-inkl-netzteil-inkl-gehause-bei-conrad-fur-18697-eur-mit-cb-20097-eur-ohne-cb-2896053",
+      "title": "[CB] Raspberry Pi Essentials Kit Raspberry Pi 5 B 8 GB inkl. Netzteil, inkl. Gehäuse bei Conrad für 186,97 EUR mit CB 200,97 EUR ohne CB",
+      "link": "https://www.mydealz.de/deals/cb-raspberry-pi-essentials-kit-raspberry-pi-5-b-8-gb-inkl-netzteil-inkl-gehause-bei-conrad-fur-18697-eur-mit-cb-20097-eur-ohne-cb-2896053?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cb-raspberry-pi-essentials-kit-raspberry-pi-5-b-8-gb-inkl-netzteil-inkl-gehause-bei-conrad-fur-18697-eur-mit-cb-20097-eur-ohne-cb-2896053",
+      "source": "MyDealz Neu",
+      "merchant": "Conrad",
+      "category": "MINI-PC",
+      "price": 186.97,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Conrad",
+        "🧠 RASPBERRY PI 5",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Tue, 15 Dec 2026 16:51:57 +0100",
+      "pub_ts": 1797349917,
+      "seen_at": "2026-12-15 16:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/esm-computer-apple-macbook-air-13-m2-2022-8-gb-500-gb-ssd-zustand-sehr-gut-fur-68909-eur-inkl-versand-mit-code-geschenk10-2895860",
+      "title": "[ESM Computer] Apple MacBook Air 13\" M2 (2022), 8 GB / 500 GB SSD, Zustand \"sehr gut\" für 689,09 € inkl. Versand (mit Code GESCHENK10)",
+      "link": "https://www.mydealz.de/deals/esm-computer-apple-macbook-air-13-m2-2022-8-gb-500-gb-ssd-zustand-sehr-gut-fur-68909-eur-inkl-versand-mit-code-geschenk10-2895860?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=esm-computer-apple-macbook-air-13-m2-2022-8-gb-500-gb-ssd-zustand-sehr-gut-fur-68909-eur-inkl-versand-mit-code-geschenk10-2895860",
+      "source": "MyDealz Elektronik",
+      "merchant": "ESM-Computer",
+      "category": "SSD",
+      "price": 764.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ESM-Computer"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 15 Dec 2026 11:00:21 +0100",
+      "pub_ts": 1797328821,
+      "seen_at": "2026-12-15 16:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656",
+      "title": "Express Gaming PC Deal RTX 5070 | R7 7800X3D | 32GB | 1TB",
+      "link": "https://www.mydealz.de/deals/express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Nykta GmbH",
+      "category": "PREBUILT",
+      "price": 2158.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Nykta GmbH",
+        "🧠 7800X3D",
+        "🎮 RTX 5070",
+        "⚡ 32 GB RAM",
+        "💾 1 TB SSD"
+      ],
+      "is_insane": 1,
+      "reason": "Starker Fertig-PC <= 2200€",
+      "published": "Tue, 15 Dec 2026 00:26:49 +0100",
+      "pub_ts": 1797290809,
+      "seen_at": "2026-12-15 16:45 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/csl-computer-gaming-pc-sprint-5877-ryzen-7-7800x3d-rx-9070-xt-16gb-32gb-ddr5-b650e-1tb-ssd-100eur-gutschein-fur-2399eur-2895604",
       "title": "[CSL Computer] Gaming-PC Sprint 5877 (Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, B650E, 1TB SSD) + 100€ Gutschein für 2.399€",
@@ -776,122 +876,6 @@
       "published": "Tue, 08 Dec 2026 18:13:50 +0100",
       "pub_ts": 1796750030,
       "seen_at": "2026-12-08 21:19 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/16gb-gigabyte-radeon-rx-9070-gaming-oc-16g-256bit-gddr6-2x-hdmi-2x-dp-pcie-50-x16-grafikkarte-2891682",
-      "title": "16GB GIGABYTE Radeon RX 9070 Gaming OC, 256bit GDDR6, 2x HDMI, 2x DP, PCIe 5.0 x16, Grafikkarte",
-      "link": "https://www.mydealz.de/deals/16gb-gigabyte-radeon-rx-9070-gaming-oc-16g-256bit-gddr6-2x-hdmi-2x-dp-pcie-50-x16-grafikkarte-2891682",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 811.25,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 08 Dec 2026 17:44:29 +0100",
-      "pub_ts": 1796748269,
-      "seen_at": "2026-12-08 21:19 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lexar-ddr5-so-dimm-24gb-1x24gb-5600mhz-cl46-notebook-arbeitsspeicher-ld5s24g56c46st-bgs-2891464",
-      "title": "Lexar DDR5 SO-DIMM 24GB (1x24GB) 5600MHz CL46 Notebook-Arbeitsspeicher (LD5S24G56C46ST-BGS) (eff. 299,24€ mit Prime Junge Erwachsene)",
-      "link": "https://www.mydealz.de/deals/lexar-ddr5-so-dimm-24gb-1x24gb-5600mhz-cl46-notebook-arbeitsspeicher-ld5s24g56c46st-bgs-2891464",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Amazon",
-      "category": "MINI-PC",
-      "price": 314.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 08 Dec 2026 12:24:55 +0100",
-      "pub_ts": 1796729095,
-      "seen_at": "2026-12-08 21:19 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b850-pro-wifi7-w-neo-mainboard-am5-atx-wifi-7-3x-m2-pcie-50-fur-189-eur-vergleich-232-eur-amazon-2891300",
-      "title": "ASUS TUF Gaming B850-PRO WIFI7 W NEO Mainboard (AM5, ATX, WiFi 7, 3x M.2, PCIe 5.0) für 189 € (Vergleich 232 €) – Amazon",
-      "link": "https://www.mydealz.de/deals/asus-tuf-gaming-b850-pro-wifi7-w-neo-mainboard-am5-atx-wifi-7-3x-m2-pcie-50-fur-189-eur-vergleich-232-eur-amazon-2891300",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 189.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 1,
-      "reason": "Keyword: tiefstpreis",
-      "published": "Tue, 08 Dec 2026 08:42:29 +0100",
-      "pub_ts": 1796715749,
-      "seen_at": "2026-12-08 09:08 UTC"
-    },
-    {
-      "id": "https://www.dealdoktor.de/?p=2159627",
-      "title": "15,3″ Gaming-Notebook Lenovo LOQ 15AHP11 (AMD Ryzen 7, 16GB RAM/1TB SSD, RTX 5070) für 1.449€ (statt 2.007€)",
-      "link": "https://www.dealdoktor.de/lenovo-loq-15ahp11/",
-      "source": "DealDoktor",
-      "merchant": "",
-      "category": "GPU",
-      "price": 1449.0,
-      "unit_metric": "",
-      "specs": [
-        "🎮 16 GB VRAM",
-        "🟢 NVIDIA CUDA"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 08 Dec 2026 07:30:00 +0000",
-      "pub_ts": 1796715000,
-      "seen_at": "2026-12-08 09:08 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/grafikkarte-amd-xfx-mercury-radeon-rx-9070-xt-oc-gaming-edition-16gb-schwarz-2891213",
-      "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB (schwarz)",
-      "link": "https://www.mydealz.de/deals/grafikkarte-amd-xfx-mercury-radeon-rx-9070-xt-oc-gaming-edition-16gb-schwarz-2891213",
-      "source": "MyDealz Neu",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 869.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 08 Dec 2026 00:27:03 +0100",
-      "pub_ts": 1796686023,
-      "seen_at": "2026-12-07 23:55 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070gre-triple-fan-gaming-edition-mit-12-gb-gddr6-hdmi-3xdp-amd-rdna-4-rx-97gre29ba-2891188",
-      "title": "121° - XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB GDDR6, HDMI 3xDP, AMD RDNA 4 (RX-97GRE29BA)",
-      "link": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070gre-triple-fan-gaming-edition-mit-12-gb-gddr6-hdmi-3xdp-amd-rdna-4-rx-97gre29ba-2891188",
-      "source": "MyDealz Hot",
-      "merchant": "Amazon",
-      "category": "GPU",
-      "price": 639.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🎮 12 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 08 Dec 2026 00:22:31 +0100",
-      "pub_ts": 1796685751,
-      "seen_at": "2026-12-07 23:55 UTC"
     }
   ]
 }
