@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-15 16:45 UTC",
+  "last_scan": "2026-12-16 07:50 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,107 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351",
+      "title": "PNY Performance 8GB DDR4 3200MHz Desktop-Speicher RAM PC4-25600, CL22, 1,2 V, 288-polig, RAM, kompatibel: 3000/2933/2800/2666/2400/2133MHz",
+      "link": "https://www.mydealz.de/deals/pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351",
+      "source": "MyDealz Neu",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 59.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR4",
+        "⏱️ 3200 MHz",
+        "CL22"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 16 Dec 2026 08:31:51 +0100",
+      "pub_ts": 1797406311,
+      "seen_at": "2026-12-16 07:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
+      "title": "HP OMEN 35L GT16-0973nd Gaming-PC (Intel Core Ultra 7 265F, RTX 5070 Ti 16 GB, 32 GB DDR5, 2 TB NVMe SSD, Wi-Fi 7, Win 11)",
+      "link": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Coolblue",
+      "category": "PREBUILT",
+      "price": 2699.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Coolblue",
+        "🧠 ULTRA 7 265F",
+        "🎮 RTX 5070 TI",
+        "⚡ 32 GB RAM",
+        "💾 2 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 16 Dec 2026 06:36:50 +0100",
+      "pub_ts": 1797399410,
+      "seen_at": "2026-12-16 07:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
+      "title": "[Play Store Smartwatch Watchface] h1205 Statement Hybrid Face Wear OS Hybrid Zifferblatt kostenlos (statt 4,79€)",
+      "link": "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
+      "source": "MyDealz Elektronik",
+      "merchant": "Google Play",
+      "category": "SSD",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Google Play"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 16 Dec 2026 05:54:41 +0100",
+      "pub_ts": 1797396881,
+      "seen_at": "2026-12-16 07:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ascomp-pc-internals-professional-vollversion-kostenlos-2896255",
+      "title": "ASCOMP PC Internals Professional Vollversion kostenlos",
+      "link": "https://www.mydealz.de/deals/ascomp-pc-internals-professional-vollversion-kostenlos-2896255?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=ascomp-pc-internals-professional-vollversion-kostenlos-2896255",
+      "source": "MyDealz Elektronik",
+      "merchant": "CHIP",
+      "category": "GPU",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 CHIP"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 16 Dec 2026 02:00:01 +0100",
+      "pub_ts": 1797382801,
+      "seen_at": "2026-12-16 07:50 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-hyperx-omen-max-45l-gt24-0770ng-2896163",
+      "title": "[UniDays & Corperate Benefits] HP HyperX OMEN MAX 45L Gaming-PC (Core Ultra 7 270K, RTX 5080, 32 GB DDR5-6000, 2 TB SSD, 360mm AiO, 1000W)",
+      "link": "https://www.mydealz.de/deals/hp-hyperx-omen-max-45l-gt24-0770ng-2896163?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=hp-hyperx-omen-max-45l-gt24-0770ng-2896163",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "HP",
+      "category": "PREBUILT",
+      "price": 3149.3,
+      "unit_metric": "",
+      "specs": [
+        "🏪 HP",
+        "🧠 ULTRA 7 270K",
+        "🎮 RTX 5080",
+        "⚡ 32 GB RAM",
+        "💾 2 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 15 Dec 2026 20:49:02 +0100",
+      "pub_ts": 1797364142,
+      "seen_at": "2026-12-16 07:50 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/captiva-highend-gaming-pc-r89-085-ryzen-7-9800x3d-64gb2tb-ssd-rtx-5080-win11-2896011",
       "title": "115° - Captiva Highend Gaming PC (R89-085) Ryzen 7 9800X3D 64GB/2TB SSD RTX 5080 Win11",
@@ -820,62 +921,6 @@
       "published": "Wed, 09 Dec 2026 09:40:27 +0100",
       "pub_ts": 1796805627,
       "seen_at": "2026-12-09 20:00 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitebook-840-g7-14-laptop-ir-kamera-lte-1000-nits-display-intel-i5-10210u-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2841990",
-      "title": "3291° - HP EliteBook 840 G7 14\" Laptop - IR-Kamera, LTE, 1000 Nits Display - Intel i5 10210u, 16GB RAM aufrüstbar, 256GB SSD - Notebook refurbished",
-      "link": "https://www.mydealz.de/deals/hp-elitebook-840-g7-14-laptop-ir-kamera-lte-1000-nits-display-intel-i5-10210u-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2841990",
-      "source": "MyDealz Hot",
-      "merchant": "",
-      "category": "SSD",
-      "price": 249.0,
-      "unit_metric": "",
-      "specs": [],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 09 Dec 2026 06:23:48 +0100",
-      "pub_ts": 1796793828,
-      "seen_at": "2026-12-09 05:58 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/raspberry-pi-5-1-gb-2891762",
-      "title": "Raspberry PI 5 - 1 GB",
-      "link": "https://www.mydealz.de/deals/raspberry-pi-5-1-gb-2891762",
-      "source": "MyDealz Elektronik",
-      "merchant": "Welectron",
-      "category": "MINI-PC",
-      "price": 51.85,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Welectron",
-        "🧠 RASPBERRY PI 5",
-        "⚡ 4 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Tue, 08 Dec 2026 20:41:42 +0100",
-      "pub_ts": 1796758902,
-      "seen_at": "2026-12-08 21:19 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/wd-elements-externe-festplatte-6-tb-hdd-25-zoll-wdbnef0060bbk-eesn-2891699",
-      "title": "WD Elements externe Festplatte - 6 TB HDD, 2,5 Zoll (WDBNEF0060BBK-EESN)",
-      "link": "https://www.mydealz.de/deals/wd-elements-externe-festplatte-6-tb-hdd-25-zoll-wdbnef0060bbk-eesn-2891699",
-      "source": "MyDealz Festplatten",
-      "merchant": "MediaMarkt",
-      "category": "HDD",
-      "price": 189.99,
-      "unit_metric": "31.67 €/TB (6 TB)",
-      "specs": [
-        "🏪 MediaMarkt",
-        "💾 6 TB",
-        "📦 Extern"
-      ],
-      "is_insane": 0,
-      "reason": "Keyword: bestpreis",
-      "published": "Tue, 08 Dec 2026 18:13:50 +0100",
-      "pub_ts": 1796750030,
-      "seen_at": "2026-12-08 21:19 UTC"
     }
   ]
 }
