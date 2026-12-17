@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-17 13:45 UTC",
+  "last_scan": "2026-12-17 18:45 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,142 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/captiva-highend-gaming-r99-687-1000-gb-32-gb-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-2897278",
+      "title": "Captiva Highend Gaming PC R99-687 1000 GB, 32 GB, AMD Ryzen 7 9800X3D, Radeon RX 9070 XT + 3% (80 €) Cashback",
+      "link": "https://www.mydealz.de/deals/captiva-highend-gaming-r99-687-1000-gb-32-gb-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-2897278?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=captiva-highend-gaming-r99-687-1000-gb-32-gb-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-2897278",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Galaxus",
+      "category": "PREBUILT",
+      "price": 2686.64,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Galaxus",
+        "🧠 9800X3D",
+        "🎮 RX 9070 XT",
+        "⚡ 32 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 17:35:40 +0100",
+      "pub_ts": 1797525340,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-latitude-7455-14-zoll-touchdisplay-16-gb-ram-512-gb-ssd-laptopnotebook-2897245",
+      "title": "Dell Latitude 7455 14 Zoll Touchdisplay / 16 GB RAM / 512 GB SSD / Snapdragon; Laptop/Notebook",
+      "link": "https://www.mydealz.de/deals/dell-latitude-7455-14-zoll-touchdisplay-16-gb-ram-512-gb-ssd-laptopnotebook-2897245?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=dell-latitude-7455-14-zoll-touchdisplay-16-gb-ram-512-gb-ssd-laptopnotebook-2897245",
+      "source": "MyDealz Elektronik",
+      "merchant": "ZOXS",
+      "category": "HDD",
+      "price": 890.3,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ZOXS"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 17:00:05 +0100",
+      "pub_ts": 1797523205,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/ki-grafikkarte-mit-32gb-intel-arc-b70-nieschendeal-2897226",
+      "title": "KI Grafikkarte mit 32GB Intel ARC B70 Nieschendeal",
+      "link": "https://www.mydealz.de/deals/ki-grafikkarte-mit-32gb-intel-arc-b70-nieschendeal-2897226?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=ki-grafikkarte-mit-32gb-intel-arc-b70-nieschendeal-2897226",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Alza",
+      "category": "GPU",
+      "price": 1559.97,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🎮 32 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 16:40:07 +0100",
+      "pub_ts": 1797522007,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225",
+      "title": "HP OmniBook 3 17-dp0158ng Laptop 17,3\" FHD IPS, Ryzen 5 7520U, 8GB RAM, 512GB SSD, Windows 11",
+      "link": "https://www.mydealz.de/deals/hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225",
+      "source": "MyDealz Elektronik",
+      "merchant": "notebooksbilliger",
+      "category": "HDD",
+      "price": 413.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "📦 Extern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 16:39:18 +0100",
+      "pub_ts": 1797521958,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224",
+      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
+      "link": "https://www.mydealz.de/deals/minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224",
+      "source": "MyDealz Mini-PC",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 639.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU",
+        "⚡ 32 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 16:35:20 +0100",
+      "pub_ts": 1797521720,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192",
+      "title": "SAMSUNG Galaxy Book6 Pro 16 Zoll// AMOLED// Intel Core Ultra 5 325// 16GB// 512GB// W11// Gray// Touchscreen",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192",
+      "source": "MyDealz Elektronik",
+      "merchant": "notebooksbilliger",
+      "category": "RAM",
+      "price": 1299.0,
+      "unit_metric": "81.19 €/GB (16 GB)",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 15:40:17 +0100",
+      "pub_ts": 1797518417,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/gutscheine/10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172",
+      "title": "10% auf alles bei ESM-Computer (Refurbished-Geräte wie Laptops, Mini-PCs, Apple-Geräte, Ersatzakkus)",
+      "link": "https://www.mydealz.de/gutscheine/10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172",
+      "source": "MyDealz Mini-PC",
+      "merchant": "ESM-Computer",
+      "category": "MINI-PC",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 ESM-Computer",
+        "⚡ 32 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 15:10:23 +0100",
+      "pub_ts": 1797516623,
+      "seen_at": "2026-12-17 18:45 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/gigabyte-rx-9070-oc-16gb-2896940",
       "title": "Gigabyte RX 9070 OC 16Gb Grafikkarte",
@@ -803,24 +939,6 @@
       "reason": "Aktueller Treffer",
       "published": "Thu, 10 Dec 2026 20:40:08 +0100",
       "pub_ts": 1796931608,
-      "seen_at": "2026-12-11 02:11 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/gutscheine/lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045",
-      "title": "[Lieferando x MediaMarkt] 25€ Rabatt ab 50€ MBW – bis zu 50% Ersparnis | Gutschein MMSAVE25 (ggf. personalisiert)",
-      "link": "https://www.mydealz.de/gutscheine/lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=lieferando-x-mediamarkt-25eur-rabatt-ab-50eur-mbw-bis-zu-50-ersparnis-gutschein-mmsave25-ggf-personalisiert-2893045",
-      "source": "MyDealz Elektronik",
-      "merchant": "Lieferando x MediaMarkt",
-      "category": "SSD",
-      "price": 25.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Lieferando x MediaMarkt"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 10 Dec 2026 17:29:17 +0100",
-      "pub_ts": 1796920157,
       "seen_at": "2026-12-11 02:11 UTC"
     }
   ]
