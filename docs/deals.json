@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-16 18:32 UTC",
+  "last_scan": "2026-12-17 00:36 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,26 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/gaming-pc-ryzen-8700f-rtx-5060-8gb-16gb-ddr5-ram-1tb-ssd-a620m-wlan-500w-bronze-win11-27-fhd-ips-monitor-5-cashback-2896723",
+      "title": "Gaming PC - Ryzen 8700F, RTX 5060 8GB, 16GB DDR5 RAM, 1TB SSD, A620M, WLAN, 500W Bronze, Win11, 27\" FHD IPS Monitor (5% Cashback)",
+      "link": "https://www.mydealz.de/deals/gaming-pc-ryzen-8700f-rtx-5060-8gb-16gb-ddr5-ram-1tb-ssd-a620m-wlan-500w-bronze-win11-27-fhd-ips-monitor-5-cashback-2896723?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=gaming-pc-ryzen-8700f-rtx-5060-8gb-16gb-ddr5-ram-1tb-ssd-a620m-wlan-500w-bronze-win11-27-fhd-ips-monitor-5-cashback-2896723",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "BAUR",
+      "category": "PREBUILT",
+      "price": 1153.88,
+      "unit_metric": "",
+      "specs": [
+        "🏪 BAUR",
+        "⚡ 16 GB RAM",
+        "💾 1 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 16 Dec 2026 19:53:05 +0100",
+      "pub_ts": 1797447185,
+      "seen_at": "2026-12-17 00:36 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/apple-mac-mini-m6-32gb1tb-komplettsystem-12-core-cpugpu-25-gbe-lan-75eur-rabatt-mit-code-0-finanzierung-2896670",
       "title": "Apple Mac mini M6 32GB/1TB Komplettsystem | 12-Core CPU/GPU, 2,5-GbE-LAN | 75€ Rabatt mit Code (0% Finanzierung)",
@@ -877,27 +897,6 @@
       "reason": "Keyword: bestpreis",
       "published": "Thu, 10 Dec 2026 01:41:53 +0100",
       "pub_ts": 1796863313,
-      "seen_at": "2026-12-10 08:49 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526",
-      "title": "Crucial T710 2TB NVMe SSD | PCIe 5.0 x4 | 14.500/13.800 MB/s | TLC | 2GB DRAM | 5 Jahre Garantie",
-      "link": "https://www.mydealz.de/deals/crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=crucial-t710-2tb-nvme-ssd-pcie-50-x4-1450013800-mbs-tlc-2gb-dram-5-jahre-garantie-2892526",
-      "source": "MyDealz SSD",
-      "merchant": "notebooksbilliger",
-      "category": "SSD",
-      "price": 347.99,
-      "unit_metric": "174.00 €/TB (2 TB)",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "💾 2 TB",
-        "📦 Extern USB",
-        "⚡ PCIe 5.0"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 09 Dec 2026 21:25:04 +0100",
-      "pub_ts": 1796847904,
       "seen_at": "2026-12-10 08:49 UTC"
     }
   ]
