@@ -1,12 +1,30 @@
 {
-  "last_scan": "2026-12-17 00:36 UTC",
+  "last_scan": "2026-12-17 06:36 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163",
+      "title": "698° - HP EliteBook 830 G7 13\" Laptop - IR-Kamera, Fingerprint - Intel i5 10210u, 1x 16GB RAM aufrüstbar, 256GB SSD - Notebook refurbished",
+      "link": "https://www.mydealz.de/deals/hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163",
+      "source": "MyDealz Hot",
+      "merchant": "Hardware Online Shop",
+      "category": "SSD",
+      "price": 249.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Hardware Online Shop"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 07:07:55 +0100",
+      "pub_ts": 1797487675,
+      "seen_at": "2026-12-17 06:36 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/gaming-pc-ryzen-8700f-rtx-5060-8gb-16gb-ddr5-ram-1tb-ssd-a620m-wlan-500w-bronze-win11-27-fhd-ips-monitor-5-cashback-2896723",
       "title": "Gaming PC - Ryzen 8700F, RTX 5060 8GB, 16GB DDR5 RAM, 1TB SSD, A620M, WLAN, 500W Bronze, Win11, 27\" FHD IPS Monitor (5% Cashback)",
@@ -840,63 +858,6 @@
       "reason": "Aktueller Treffer",
       "published": "Thu, 10 Dec 2026 08:06:44 +0100",
       "pub_ts": 1796886404,
-      "seen_at": "2026-12-10 08:49 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670",
-      "title": "RAM Memory Technology\tDDR5 Memory Speed\t6000 MHz Voltage\t1.35 Volts Column Address Strobe Latency\tCL38 Transfer Rate\t6000 MHz DDR5",
-      "link": "https://www.mydealz.de/deals/ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=ram-memory-technology-ddr5-memory-speed-6000-mhz-voltage-135-volts-column-address-strobe-latency-cl38-transfer-rate-6000-mhz-ddr5-2892670",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 485.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ DDR5",
-        "⏱️ 6000 MHz",
-        "CL38"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 10 Dec 2026 07:08:43 +0100",
-      "pub_ts": 1796882923,
-      "seen_at": "2026-12-10 08:49 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658",
-      "title": "HP EliteDesk 800 G8 Mini PC - Intel i5 11500, 16GB RAM aufrüstbar, 2x M.2 SSD, USB-C, HDMI, 2x DisplayPort - refurbished Office PC sehr gut",
-      "link": "https://www.mydealz.de/deals/hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=hp-elitedesk-800-g6-mini-pc-intel-i5-11500-16gb-ram-aufrustbar-2x-m2-ssd-usb-c-hdmi-2x-displayport-refurbished-office-pc-sehr-gut-2892658",
-      "source": "MyDealz Mini-PC",
-      "merchant": "",
-      "category": "MINI-PC",
-      "price": 349.0,
-      "unit_metric": "",
-      "specs": [
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 10 Dec 2026 06:28:13 +0100",
-      "pub_ts": 1796880493,
-      "seen_at": "2026-12-10 08:49 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618",
-      "title": "Microsoft Surface Laptop 7 (13,8\" Touch, Snapdragon X Elite, 16GB, 512GB, ohne Netzteil) [Prime] für 949 € / Studenten 854,10 €",
-      "link": "https://www.mydealz.de/deals/microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-laptop-7-138-touch-snapdragon-x-elite-16gb-512gb-ohne-netzteil-prime-fur-949-eur-studenten-85410-eur-2892618",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "SSD",
-      "price": 949.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 0,
-      "reason": "Keyword: bestpreis",
-      "published": "Thu, 10 Dec 2026 01:41:53 +0100",
-      "pub_ts": 1796863313,
       "seen_at": "2026-12-10 08:49 UTC"
     }
   ]
