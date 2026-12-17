@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-17 18:45 UTC",
+  "last_scan": "2026-12-17 22:37 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,58 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/steam-a-way-out-fur-299-euro-2897449",
+      "title": "(Steam) A Way Out für 2,99 Euro",
+      "link": "https://www.mydealz.de/deals/steam-a-way-out-fur-299-euro-2897449?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-a-way-out-fur-299-euro-2897449",
+      "source": "MyDealz Neu",
+      "merchant": "Steam",
+      "category": "RAM",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Steam"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 23:06:26 +0100",
+      "pub_ts": 1797545186,
+      "seen_at": "2026-12-17 22:37 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-16-amoled-touch-snapdragon-x-elite-16gb-ram-512gb-ssd-fur-799eur-inkl-versand-bei-cyberport-2895785",
+      "title": "119° - Samsung Galaxy Book4 Edge 16\" AMOLED Touch, Snapdragon X Elite, 16GB RAM, 512GB SSD für 799€ inkl. Versand bei Cyberport",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-16-amoled-touch-snapdragon-x-elite-16gb-ram-512gb-ssd-fur-799eur-inkl-versand-bei-cyberport-2895785?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=samsung-galaxy-book4-edge-16-amoled-touch-snapdragon-x-elite-16gb-ram-512gb-ssd-fur-799eur-inkl-versand-bei-cyberport-2895785",
+      "source": "MyDealz Hot",
+      "merchant": "Cyberport",
+      "category": "SSD",
+      "price": 799.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Cyberport"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 22:52:44 +0100",
+      "pub_ts": 1797544364,
+      "seen_at": "2026-12-17 22:37 UTC"
+    },
+    {
+      "id": "https://www.mein-deal.com/?p=1912399",
+      "title": "💻 Microsoft Surface 7 mit 16GB RAM & 512GB SSD für 949€ 💥 (statt 1.099€)",
+      "link": "https://www.mein-deal.com/microsoft-surface-laptop-7-mit-16gb-ram-512gb-ssd/",
+      "source": "Mein-Deal",
+      "merchant": "",
+      "category": "SSD",
+      "price": 1099.0,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 17 Dec 2026 20:50:04 +0000",
+      "pub_ts": 1797540604,
+      "seen_at": "2026-12-17 22:37 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/captiva-highend-gaming-r99-687-1000-gb-32-gb-amd-ryzen-7-9800x3d-radeon-rx-9070-xt-2897278",
       "title": "Captiva Highend Gaming PC R99-687 1000 GB, 32 GB, AMD Ryzen 7 9800X3D, Radeon RX 9070 XT + 3% (80 €) Cashback",
@@ -921,25 +973,6 @@
       "published": "Fri, 11 Dec 2026 08:52:23 +0100",
       "pub_ts": 1796975543,
       "seen_at": "2026-12-11 18:07 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143",
-      "title": "[Alza] Kingston A400 SSD 480 GB | 2,5 Zoll SATA III | 500 MB/s Lesen, 450 MB/s Schreiben",
-      "link": "https://www.mydealz.de/deals/alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=alza-kingston-a400-ssd-480-gb-25-zoll-sata-iii-500-mbs-lesen-450-mbs-schreiben-2893143",
-      "source": "MyDealz SSD",
-      "merchant": "Alza",
-      "category": "HDD",
-      "price": 73.88,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Alza",
-        "🔧 Intern"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 10 Dec 2026 20:40:08 +0100",
-      "pub_ts": 1796931608,
-      "seen_at": "2026-12-11 02:11 UTC"
     }
   ]
 }
