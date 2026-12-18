@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-18 07:32 UTC",
+  "last_scan": "2026-12-18 14:23 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,104 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
+      "title": "148° - Hypershell X Pro S AI-Powered Exoskelett mit 800W, 17.5 km Reichweite, 10 Modi für 756,05€ (Joybuy Plus)",
+      "link": "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
+      "source": "MyDealz Hot",
+      "merchant": "Joybuy",
+      "category": "HDD",
+      "price": 756.05,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "🔧 Intern",
+        "🏭 NAS/Enterprise"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 14:19:55 +0100",
+      "pub_ts": 1797599995,
+      "seen_at": "2026-12-18 14:23 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786",
+      "title": "[1.355,60€ eff.] AMD Ryzen Threadripper 7980X [Boxed] (64C/128T, 3.20-5.10 GHz, sTR5, 4x Channel DDR5, 48x PCIe5 Lanes) + 6% Cashback",
+      "link": "https://www.mydealz.de/deals/135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786",
+      "source": "MyDealz Elektronik",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 1427.58,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 13:26:14 +0100",
+      "pub_ts": 1797596774,
+      "seen_at": "2026-12-18 14:23 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
+      "title": "[2.679,71€ eff.] AMD Ryzen Threadripper PRO 7975WX Boxed (32C/64T, 4.00-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
+      "link": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
+      "source": "MyDealz Elektronik",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 2822.36,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 11:39:56 +0100",
+      "pub_ts": 1797590396,
+      "seen_at": "2026-12-18 14:23 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/wd-red-6tb-wd60efpx-r-2897718",
+      "title": "WD Red 6TB WD60EFPX-R - HDD für NAS",
+      "link": "https://www.mydealz.de/deals/wd-red-6tb-wd60efpx-r-2897718?utm_source=rss&utm_medium=rss&utm_campaign=group-festplatten&utm_content=wd-red-6tb-wd60efpx-r-2897718",
+      "source": "MyDealz Festplatten",
+      "merchant": "MediaMarkt",
+      "category": "HDD",
+      "price": 219.99,
+      "unit_metric": "36.66 €/TB (6 TB)",
+      "specs": [
+        "🏪 MediaMarkt",
+        "💾 6 TB",
+        "🔧 Intern",
+        "🏭 NAS/Enterprise"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 11:29:39 +0100",
+      "pub_ts": 1797589779,
+      "seen_at": "2026-12-18 14:23 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690",
+      "title": "MacBook Pro 14\" (2021) - Apple M1 Max mit 10‑Core CPU und 32-core GPU - 64GB RAM - SSD 2000GB - Standard-Display - QWERTZ - Deutsch",
+      "link": "https://www.mydealz.de/deals/macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690",
+      "source": "MyDealz Elektronik",
+      "merchant": "Back Market",
+      "category": "RAM",
+      "price": 1908.14,
+      "unit_metric": "29.81 €/GB (64 GB)",
+      "specs": [
+        "🏪 Back Market",
+        "🧠 64 GB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 10:46:19 +0100",
+      "pub_ts": 1797587179,
+      "seen_at": "2026-12-18 14:23 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
       "title": "Macbook Air 13'' M5 - Silber - 2026 - M5 - 32GB - 1TB SSD",
@@ -932,84 +1030,6 @@
       "reason": "Aktueller Treffer",
       "published": "Fri, 11 Dec 2026 15:46:54 +0100",
       "pub_ts": 1797000414,
-      "seen_at": "2026-12-11 18:07 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
-      "title": "SanDisk Western Digital PC SN5000S NVMe M.2 2280 SSD 512 GB für 67,19 € inkl. Versand (Neu: Sonstige / OEM)",
-      "link": "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
-      "source": "MyDealz SSD",
-      "merchant": "eBay",
-      "category": "SSD",
-      "price": 67.19,
-      "unit_metric": "",
-      "specs": [
-        "🏪 eBay",
-        "🔌 Intern M.2 NVMe"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 11 Dec 2026 14:29:18 +0100",
-      "pub_ts": 1796995758,
-      "seen_at": "2026-12-11 18:07 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582",
-      "title": "HP ProDesk 600 G5 Desktop PC Intel Core i3 9100 3.6 GHZ 16GB 500GB SSD Windows 11 Pro Computer",
-      "link": "https://www.mydealz.de/deals/hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-prodesk-600-g5-desktop-pc-i3-9gen-16gb-500gb-ssd-windows-11-pro-computer-2893582",
-      "source": "MyDealz Elektronik",
-      "merchant": "eBay",
-      "category": "RAM",
-      "price": 224.1,
-      "unit_metric": "14.01 €/GB (16 GB)",
-      "specs": [
-        "🏪 eBay",
-        "🧠 16 GB",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 11 Dec 2026 14:09:55 +0100",
-      "pub_ts": 1796994595,
-      "seen_at": "2026-12-11 18:07 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577",
-      "title": "HP EliteBook 840 G6 Notebook 14 Zoll i5 8.Gen 8GB 250GB SSD FHD Windows 11 Pro Laptop",
-      "link": "https://www.mydealz.de/deals/hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-elitebook-840-g6-notebook-14-zoll-i5-8gen-8gb-250gb-ssd-fhd-windows-11-pro-laptop-2893577",
-      "source": "MyDealz Elektronik",
-      "merchant": "eBay",
-      "category": "RAM",
-      "price": 197.1,
-      "unit_metric": "",
-      "specs": [
-        "🏪 eBay",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 11 Dec 2026 14:07:09 +0100",
-      "pub_ts": 1796994429,
-      "seen_at": "2026-12-11 18:07 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339",
-      "title": "Samsung 870 EVO SATA III 2,5 Zoll SSD, 500 GB, MZ-77E500B/EU interne SSD-Festplatte",
-      "link": "https://www.mydealz.de/deals/samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=samsung-870-evo-sata-iii-25-zoll-ssd-500-gb-mz-77e500beu-interne-ssd-festplatte-2893339",
-      "source": "MyDealz SSD",
-      "merchant": "Amazon",
-      "category": "HDD",
-      "price": 115.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "🔧 Intern",
-        "🏭 NAS/Enterprise"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 11 Dec 2026 08:52:23 +0100",
-      "pub_ts": 1796975543,
       "seen_at": "2026-12-11 18:07 UTC"
     }
   ]
