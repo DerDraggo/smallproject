@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-18 19:07 UTC",
+  "last_scan": "2026-12-18 22:44 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,27 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/ram-geil-dimm-32-gb-ddr5-6000-2x-16-gb-2898034",
+      "title": "RAM Kit GeIL DIMM 32 GB DDR5-6000 (2x 16 GB)",
+      "link": "https://www.mydealz.de/deals/ram-geil-dimm-32-gb-ddr5-6000-2x-16-gb-2898034?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=ram-geil-dimm-32-gb-ddr5-6000-2x-16-gb-2898034",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Alternate",
+      "category": "RAM",
+      "price": 451.99,
+      "unit_metric": "14.12 €/GB (32 GB)",
+      "specs": [
+        "🏪 Alternate",
+        "🧠 32 GB",
+        "⚡ DDR5",
+        "⏱️ 6000 MHz"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 21:16:18 +0100",
+      "pub_ts": 1797624978,
+      "seen_at": "2026-12-18 22:44 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
       "title": "148° - Hypershell X Pro S AI-Powered Exoskelett mit 800W, 17.5 km Reichweite, 10 Modi für 756,05€ (Joybuy Plus)",
@@ -973,45 +994,6 @@
       "reason": "Aktueller Treffer",
       "published": "Sat, 12 Dec 2026 00:01:18 +0100",
       "pub_ts": 1797030078,
-      "seen_at": "2026-12-12 09:29 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864",
-      "title": "ASUS TUF Gaming B850M-E WiFi Mainboard Sockel AMD AM5",
-      "link": "https://www.mydealz.de/deals/asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=asus-tuf-gaming-b850m-e-wifi-mainboard-sockel-amd-am5-2893864",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 133.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Keyword: bestpreis",
-      "published": "Fri, 11 Dec 2026 22:46:26 +0100",
-      "pub_ts": 1797025586,
-      "seen_at": "2026-12-12 09:29 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830",
-      "title": "Microsoft Surface Laptop, 13\" | Snapdragon X Plus | 16GB RAM, 512GB SSD",
-      "link": "https://www.mydealz.de/deals/microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-laptop-13-snapdragon-x-plus-16gb-ram-512gb-ssd-2893830",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 849.0,
-      "unit_metric": "53.06 €/GB (16 GB)",
-      "specs": [
-        "🏪 Amazon",
-        "🧠 16 GB",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 11 Dec 2026 21:25:07 +0100",
-      "pub_ts": 1797020707,
       "seen_at": "2026-12-12 09:29 UTC"
     }
   ]
