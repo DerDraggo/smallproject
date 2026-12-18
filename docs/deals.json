@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-18 01:45 UTC",
+  "last_scan": "2026-12-18 07:32 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,25 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
+      "title": "Macbook Air 13'' M5 - Silber - 2026 - M5 - 32GB - 1TB SSD",
+      "link": "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
+      "source": "MyDealz Elektronik",
+      "merchant": "MacTrade",
+      "category": "RAM",
+      "price": 1717.87,
+      "unit_metric": "53.68 €/GB (32 GB)",
+      "specs": [
+        "🏪 MacTrade",
+        "🧠 32 GB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 18 Dec 2026 06:36:13 +0100",
+      "pub_ts": 1797572173,
+      "seen_at": "2026-12-18 07:32 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/sandisk-express-micro-sd-karte-256-gb-joybuy-plus-2897489",
       "title": "SanDisk Express micro SD-Karte 256 GB - Joybuy Plus | bspw. für Nintendo Switch 2",
