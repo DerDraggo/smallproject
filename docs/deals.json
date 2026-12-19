@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-19 17:27 UTC",
+  "last_scan": "2026-12-19 20:25 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -958,25 +958,6 @@
       "published": "Sun, 13 Dec 2026 08:32:38 +0100",
       "pub_ts": 1797147158,
       "seen_at": "2026-12-13 14:42 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285",
-      "title": "AMD Ryzen 9 9900X3D Tray Prozessor | 12C/24T, 4.4-5.5 GHz, AM5, 128MB L3-Cache (3D V-Cache), 120W TDP, Zen 5, iGPU, DDR5, CPU, PCIe 5.0",
-      "link": "https://www.mydealz.de/deals/amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=amd-ryzen-9-9900x3d-tray-prozessor-12c24t-44-55-ghz-am5-128mb-l3-cache-3d-v-cache-120w-tdp-zen-5-igpu-ddr5-cpu-pcie-50-2894285",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 389.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 12 Dec 2026 19:22:11 +0100",
-      "pub_ts": 1797099731,
-      "seen_at": "2026-12-13 01:26 UTC"
     }
   ]
 }
