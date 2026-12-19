@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-19 20:25 UTC",
+  "last_scan": "2026-12-19 23:14 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,42 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679",
+      "title": "MSI MAG Infinite S3 14NVL5-2860EU Gaming PC / Tower",
+      "link": "https://www.mydealz.de/deals/msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679",
+      "source": "MyDealz Neu",
+      "merchant": "Alza",
+      "category": "PREBUILT",
+      "price": 1483.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 20 Dec 2026 00:07:28 +0100",
+      "pub_ts": 1797721648,
+      "seen_at": "2026-12-19 23:14 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658",
+      "title": "Grand Theft Auto VI (GTA 6) | inkl. Vorbesteller-Bonus | PS5",
+      "link": "https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658",
+      "source": "MyDealz Neu",
+      "merchant": "eBay",
+      "category": "SSD",
+      "price": 77.59,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 19 Dec 2026 23:18:41 +0100",
+      "pub_ts": 1797718721,
+      "seen_at": "2026-12-19 23:14 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403",
       "title": "Corsair Vengeance RGB DDR5 CUDIMM 48GB (2x24GB) 8000MHz CL38 Silber CMHC48GX5M2X8000C38",
