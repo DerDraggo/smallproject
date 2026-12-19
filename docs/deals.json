@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-19 06:58 UTC",
+  "last_scan": "2026-12-19 12:57 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403",
+      "title": "Corsair Vengeance RGB DDR5 CUDIMM 48GB (2x24GB) 8000MHz CL38 Silber CMHC48GX5M2X8000C38",
+      "link": "https://www.mydealz.de/deals/corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403",
+      "source": "MyDealz Neu",
+      "merchant": "Outlet PC",
+      "category": "RAM",
+      "price": 707.99,
+      "unit_metric": "14.75 €/GB (48 GB)",
+      "specs": [
+        "🏪 Outlet PC",
+        "🧠 48 GB",
+        "⚡ DDR5",
+        "CL38"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 19 Dec 2026 13:19:47 +0100",
+      "pub_ts": 1797682787,
+      "seen_at": "2026-12-19 12:57 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261",
+      "title": "[Jacob] HP EliteBook 8 G1a 13, Ryzen 5 230, 16GB RAM, 512GB SSD, 5G, bel. DE, W11 Pro",
+      "link": "https://www.mydealz.de/deals/jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261",
+      "source": "MyDealz Elektronik",
+      "merchant": "JACOB Elektronik",
+      "category": "SSD",
+      "price": 830.2,
+      "unit_metric": "",
+      "specs": [
+        "🏪 JACOB Elektronik"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: tiefstpreis",
+      "published": "Sat, 19 Dec 2026 09:40:53 +0100",
+      "pub_ts": 1797669653,
+      "seen_at": "2026-12-19 12:57 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/ram-geil-dimm-32-gb-ddr5-6000-2x-16-gb-2898034",
       "title": "RAM Kit GeIL DIMM 32 GB DDR5-6000 (2x 16 GB)",
@@ -938,45 +977,6 @@
       "published": "Sat, 12 Dec 2026 19:22:11 +0100",
       "pub_ts": 1797099731,
       "seen_at": "2026-12-13 01:26 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098",
-      "title": "[Marke+] FIREBAT R3 Mini-PC (AMD Ryzen 5 7430U, 16GB RAM, 512GB SSD, Wi-Fi 6, Windows 11, HDMI 2.0 + DP 1.4)",
-      "link": "https://www.mydealz.de/deals/marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=marke-firebat-r3-mini-pc-amd-ryzen-5-7430u-16gb-ram-512gb-ssd-wi-fi-6-windows-11-hdmi-20-dp-14-2894098",
-      "source": "MyDealz Mini-PC",
-      "merchant": "AliExpress",
-      "category": "MINI-PC",
-      "price": 215.01,
-      "unit_metric": "",
-      "specs": [
-        "🏪 AliExpress",
-        "🧠 RYZEN 5 7430U",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 12 Dec 2026 11:55:53 +0100",
-      "pub_ts": 1797072953,
-      "seen_at": "2026-12-13 01:26 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
-      "title": "136° - Alza.de: ARKN Intel Arc Pro B50 Workstation-Grafikkarte (16GB GDDR6, 4x Mini-DP, Low Profile, 70W) Grafikkarte",
-      "link": "https://www.mydealz.de/deals/alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alzade-arkn-intel-arc-pro-b50-workstation-grafikkarte-16gb-gddr6-4x-mini-dp-low-profile-70w-grafikkarte-2893988",
-      "source": "MyDealz Hot",
-      "merchant": "Alza",
-      "category": "GPU",
-      "price": 486.89,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Alza",
-        "🎮 16 GB VRAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 12 Dec 2026 09:52:18 +0100",
-      "pub_ts": 1797065538,
-      "seen_at": "2026-12-12 09:29 UTC"
     }
   ]
 }
