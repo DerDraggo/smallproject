@@ -1,12 +1,46 @@
 {
-  "last_scan": "2026-12-20 13:39 UTC",
+  "last_scan": "2026-12-20 17:56 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
     "Schnaeppchenfuchs: HTTP Error 404: Not Found",
-    "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
+    "Reddit r/buildapcsalesDE: HTTP Error 429: Too Many Requests"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/adata-legend-710-512-gb-2899059",
+      "title": "118° - ADATA LEGEND 710 512 GB SSD-Festplatte",
+      "link": "https://www.mydealz.de/deals/adata-legend-710-512-gb-2899059?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=adata-legend-710-512-gb-2899059",
+      "source": "MyDealz Hot",
+      "merchant": "",
+      "category": "HDD",
+      "price": 59.9,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 20 Dec 2026 18:49:13 +0100",
+      "pub_ts": 1797788953,
+      "seen_at": "2026-12-20 17:56 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023",
+      "title": "135° - Fujitsu Celsius H7510 Workstation für 309 € | i7-10850H, Quadro T1000, 32GB, 512GB SSD, Win11 Pro, QWERTZ | refurb. „Fair“, Displayspuren",
+      "link": "https://www.mydealz.de/deals/fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023",
+      "source": "MyDealz Hot",
+      "merchant": "Interzero",
+      "category": "SSD",
+      "price": 309.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Interzero"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 20 Dec 2026 17:41:24 +0100",
+      "pub_ts": 1797784884,
+      "seen_at": "2026-12-20 17:56 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/152816eur-eff-amd-ryzen-threadripper-pro-7965wx-boxed-24c48t-420-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2898936",
       "title": "[1.528,16€ eff.] AMD Ryzen Threadripper PRO 7965WX Boxed (24C/48T, 4.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
@@ -993,25 +1027,6 @@
       "reason": "Aktueller Treffer",
       "published": "Sun, 13 Dec 2026 19:15:54 +0100",
       "pub_ts": 1797185754,
-      "seen_at": "2026-12-14 05:20 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
-      "title": "[4.430,74€ eff.] AMD Ryzen Threadripper PRO 7985WX Boxed (64C/128T, 3.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
-      "link": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
-      "source": "MyDealz Arbeitsspeicher",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 4666.68,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 13 Dec 2026 16:40:49 +0100",
-      "pub_ts": 1797176449,
       "seen_at": "2026-12-14 05:20 UTC"
     }
   ]
