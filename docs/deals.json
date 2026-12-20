@@ -1,12 +1,31 @@
 {
-  "last_scan": "2026-12-20 17:56 UTC",
+  "last_scan": "2026-12-20 20:58 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
     "Schnaeppchenfuchs: HTTP Error 404: Not Found",
-    "Reddit r/buildapcsalesDE: HTTP Error 429: Too Many Requests"
+    "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
+      "title": "HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC",
+      "link": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
+      "source": "MyDealz Mini-PC",
+      "merchant": "RAM-König",
+      "category": "MINI-PC",
+      "price": 189.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 RAM-König",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Sun, 20 Dec 2026 19:55:44 +0100",
+      "pub_ts": 1797792944,
+      "seen_at": "2026-12-20 20:58 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/adata-legend-710-512-gb-2899059",
       "title": "118° - ADATA LEGEND 710 512 GB SSD-Festplatte",
@@ -989,44 +1008,6 @@
       "reason": "DDR5 <= 6.5 €/GB",
       "published": "Mon, 14 Dec 2026 05:54:18 +0100",
       "pub_ts": 1797224058,
-      "seen_at": "2026-12-14 05:20 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849",
-      "title": "Macbook Neo 13'' A18 6-Core CPU 5-Core GPU - 8 GB - 256 GB SSD - Rosa - 2026 - Kein Netzteil - MHFH4D/A (Finanzierung)",
-      "link": "https://www.mydealz.de/deals/macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-neo-13-a18-6-core-cpu-5-core-gpu-8-gb-256-gb-ssd-rosa-2026-kein-netzteil-mhfh4da-finanzierung-2894849",
-      "source": "MyDealz Elektronik",
-      "merchant": "MacTrade",
-      "category": "RAM",
-      "price": 646.95,
-      "unit_metric": "2.53 €/GB (256 GB)",
-      "specs": [
-        "🏪 MacTrade",
-        "🧠 256 GB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 13 Dec 2026 19:21:49 +0100",
-      "pub_ts": 1797186109,
-      "seen_at": "2026-12-14 05:20 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/asus-chromebook-flip-cm1-2894846",
-      "title": "Asus Chromebook Flip CM1",
-      "link": "https://www.mydealz.de/deals/asus-chromebook-flip-cm1-2894846?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=asus-chromebook-flip-cm1-2894846",
-      "source": "MyDealz Elektronik",
-      "merchant": "ASUS",
-      "category": "RAM",
-      "price": 319.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 ASUS",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 13 Dec 2026 19:15:54 +0100",
-      "pub_ts": 1797185754,
       "seen_at": "2026-12-14 05:20 UTC"
     }
   ]
