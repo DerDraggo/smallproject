@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-21 05:39 UTC",
+  "last_scan": "2026-12-21 13:31 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-ultra-5-325-16-gb-512-gb-windows-11-home-bestpreis-2899523",
+      "title": "SAMSUNG Galaxy Book6 Pro - 16 Zoll - Ultra 5 325 - 16 GB - 512 GB Windows 11 Home",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-ultra-5-325-16-gb-512-gb-windows-11-home-bestpreis-2899523?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book6-pro-16-zoll-ultra-5-325-16-gb-512-gb-windows-11-home-bestpreis-2899523",
+      "source": "MyDealz Elektronik",
+      "merchant": "MediaMarkt",
+      "category": "RAM",
+      "price": 1111.0,
+      "unit_metric": "69.44 €/GB (16 GB)",
+      "specs": [
+        "🏪 MediaMarkt",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 21 Dec 2026 12:18:22 +0100",
+      "pub_ts": 1797851902,
+      "seen_at": "2026-12-21 13:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070-xt-16g-grafikkarte-2899312",
+      "title": "XFX Swift AMD Radeon RX 9070 XT 16G Grafikkarte",
+      "link": "https://www.mydealz.de/deals/xfx-swift-amd-radeon-rx-9070-xt-16g-grafikkarte-2899312?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=xfx-swift-amd-radeon-rx-9070-xt-16g-grafikkarte-2899312",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Alza",
+      "category": "GPU",
+      "price": 974.89,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Alza",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 21 Dec 2026 07:21:19 +0100",
+      "pub_ts": 1797834079,
+      "seen_at": "2026-12-21 13:31 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
       "title": "HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC",
