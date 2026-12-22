@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-21 21:50 UTC",
+  "last_scan": "2026-12-22 02:57 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,64 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849",
+      "title": "(CB+Labdoo) HP Omen 45 L 64GB RTX 5090 5099,31",
+      "link": "https://www.mydealz.de/deals/cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849",
+      "source": "MyDealz Neu",
+      "merchant": "HP",
+      "category": "GPU",
+      "price": 5099.31,
+      "unit_metric": "",
+      "specs": [
+        "🏪 HP",
+        "🎮 32 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 22 Dec 2026 00:01:51 +0100",
+      "pub_ts": 1797894111,
+      "seen_at": "2026-12-22 02:57 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-np750xqb-ka5de-156-zoll-laptop-snapdragon-x-x1-26-100-8-gb-ram-512-gb-ssd-2899831",
+      "title": "SAMSUNG Galaxy Book4 Edge NP750XQB-KA5DE 15.6 Zoll Laptop Snapdragon X X1-26-100 8 GB RAM 512 GB SSD",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-np750xqb-ka5de-156-zoll-laptop-snapdragon-x-x1-26-100-8-gb-ram-512-gb-ssd-2899831?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book4-edge-np750xqb-ka5de-156-zoll-laptop-snapdragon-x-x1-26-100-8-gb-ram-512-gb-ssd-2899831",
+      "source": "MyDealz Elektronik",
+      "merchant": "computeruniverse",
+      "category": "SSD",
+      "price": 405.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 computeruniverse"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 21 Dec 2026 23:06:54 +0100",
+      "pub_ts": 1797890814,
+      "seen_at": "2026-12-22 02:57 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-b2b-pv15265-156-zoll-amd-ryzen-5-130-16-gb-512-gb-amd-radeon-660m-2899824",
+      "title": "DELL - B2B PV15265 - 15,6 Zoll - AMD Ryzen 5 130 - 16 GB - 512 GB - AMD Radeon 660M",
+      "link": "https://www.mydealz.de/deals/dell-b2b-pv15265-156-zoll-amd-ryzen-5-130-16-gb-512-gb-amd-radeon-660m-2899824?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=dell-b2b-pv15265-156-zoll-amd-ryzen-5-130-16-gb-512-gb-amd-radeon-660m-2899824",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Saturn",
+      "category": "GPU",
+      "price": 509.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Saturn",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 21 Dec 2026 23:01:41 +0100",
+      "pub_ts": 1797890501,
+      "seen_at": "2026-12-22 02:57 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/apple-macbook-air-13-2026-m5-16-gb-512-gb-fur-effektiv-1091-eur-6-shoop-2899627",
       "title": "Apple MacBook Air 13\" (2026), M5, 16 GB, 512 GB für effektiv 1.091 € (6 % Shoop)",
@@ -922,28 +980,6 @@
       "reason": "Aktueller Treffer",
       "published": "Tue, 15 Dec 2026 11:00:21 +0100",
       "pub_ts": 1797328821,
-      "seen_at": "2026-12-15 16:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656",
-      "title": "Express Gaming PC Deal RTX 5070 | R7 7800X3D | 32GB | 1TB",
-      "link": "https://www.mydealz.de/deals/express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=express-gaming-pc-deal-rtx-5070-r7-7800x3d-32gb-1tb-2895656",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "Nykta GmbH",
-      "category": "PREBUILT",
-      "price": 2158.9,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Nykta GmbH",
-        "🧠 7800X3D",
-        "🎮 RTX 5070",
-        "⚡ 32 GB RAM",
-        "💾 1 TB SSD"
-      ],
-      "is_insane": 1,
-      "reason": "Starker Fertig-PC <= 2200€",
-      "published": "Tue, 15 Dec 2026 00:26:49 +0100",
-      "pub_ts": 1797290809,
       "seen_at": "2026-12-15 16:45 UTC"
     }
   ]
