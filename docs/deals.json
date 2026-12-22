@@ -1,12 +1,52 @@
 {
-  "last_scan": "2026-12-22 02:57 UTC",
+  "last_scan": "2026-12-22 09:48 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-um760-plus-amd-ryzen5-7640hs-um760-plus-16-gb-ram-512-gb-ssd-2900040",
+      "title": "MINISFORUM UM760 Plus AMD Ryzen5 7640HS (UM760 Plus) / 16 GB RAM + 512 GB SSD",
+      "link": "https://www.mydealz.de/deals/minisforum-um760-plus-amd-ryzen5-7640hs-um760-plus-16-gb-ram-512-gb-ssd-2900040?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=minisforum-um760-plus-amd-ryzen5-7640hs-um760-plus-16-gb-ram-512-gb-ssd-2900040",
+      "source": "MyDealz Neu",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 489.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU",
+        "🧠 RYZEN 5 7640HS",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 22 Dec 2026 10:45:10 +0100",
+      "pub_ts": 1797932710,
+      "seen_at": "2026-12-22 09:48 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/intel-i9-rtx-5080-16gb-32gb-ram-gaming-pc-2900006",
+      "title": "Intel I9 • RTX 5080 16GB • 32GB Ram • Gaming-PC",
+      "link": "https://www.mydealz.de/deals/intel-i9-rtx-5080-16gb-32gb-ram-gaming-pc-2900006?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=intel-i9-rtx-5080-16gb-32gb-ram-gaming-pc-2900006",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "OTTO",
+      "category": "PREBUILT",
+      "price": 3299.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 OTTO",
+        "🎮 RTX 5080",
+        "⚡ 32 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 22 Dec 2026 09:45:51 +0100",
+      "pub_ts": 1797929151,
+      "seen_at": "2026-12-22 09:48 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/cblabdoo-hp-omen-45-l-64gb-rtx-5090-509931-2899849",
       "title": "(CB+Labdoo) HP Omen 45 L 64GB RTX 5090 5099,31",
