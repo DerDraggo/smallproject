@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-22 22:15 UTC",
+  "last_scan": "2026-12-23 02:40 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -979,24 +979,6 @@
       "reason": "Aktueller Treffer",
       "published": "Wed, 16 Dec 2026 05:54:41 +0100",
       "pub_ts": 1797396881,
-      "seen_at": "2026-12-16 07:50 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ascomp-pc-internals-professional-vollversion-kostenlos-2896255",
-      "title": "ASCOMP PC Internals Professional Vollversion kostenlos",
-      "link": "https://www.mydealz.de/deals/ascomp-pc-internals-professional-vollversion-kostenlos-2896255?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=ascomp-pc-internals-professional-vollversion-kostenlos-2896255",
-      "source": "MyDealz Elektronik",
-      "merchant": "CHIP",
-      "category": "GPU",
-      "price": null,
-      "unit_metric": "",
-      "specs": [
-        "🏪 CHIP"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 02:00:01 +0100",
-      "pub_ts": 1797382801,
       "seen_at": "2026-12-16 07:50 UTC"
     }
   ]
