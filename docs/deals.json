@@ -1,12 +1,132 @@
 {
-  "last_scan": "2026-12-23 09:05 UTC",
+  "last_scan": "2026-12-23 16:33 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
     "Schnaeppchenfuchs: HTTP Error 404: Not Found",
-    "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
+    "Reddit r/buildapcsalesDE: HTTP Error 429: Too Many Requests"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/tulpar-s8-v12-gaming-notebook-rtx-5090-24-gb-175-w-ultra-9-275hx-18-uhd-240-hz-32-gb-ddr5-1-tb-ssd-windows-11-pro-2900739",
+      "title": "Tulpar S8 V1.2 Gaming-Notebook | RTX 5090 24 GB (175 W) | Ultra 9 275HX | 18\" UHD+ 240 Hz | 32 GB DDR5 | 1 TB SSD | Windows 11 Pro",
+      "link": "https://www.mydealz.de/deals/tulpar-s8-v12-gaming-notebook-rtx-5090-24-gb-175-w-ultra-9-275hx-18-uhd-240-hz-32-gb-ddr5-1-tb-ssd-windows-11-pro-2900739?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=tulpar-s8-v12-gaming-notebook-rtx-5090-24-gb-175-w-ultra-9-275hx-18-uhd-240-hz-32-gb-ddr5-1-tb-ssd-windows-11-pro-2900739",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Tulpar Notebook",
+      "category": "GPU",
+      "price": 4639.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Tulpar Notebook",
+        "🎮 24 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 14:44:48 +0100",
+      "pub_ts": 1798033488,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/sammeldeal-notebooksbilligerde-30-eur-extra-rabatt-auf-ausgewahlte-apple-produkte-mit-code-paypal30-paypal-zahlung-2900721",
+      "title": "[Sammeldeal] notebooksbilliger.de – 30 € Extra-Rabatt auf ausgewählte Apple-Produkte mit Code PAYPAL30 (PayPal-Zahlung)",
+      "link": "https://www.mydealz.de/deals/sammeldeal-notebooksbilligerde-30-eur-extra-rabatt-auf-ausgewahlte-apple-produkte-mit-code-paypal30-paypal-zahlung-2900721?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=sammeldeal-notebooksbilligerde-30-eur-extra-rabatt-auf-ausgewahlte-apple-produkte-mit-code-paypal30-paypal-zahlung-2900721",
+      "source": "MyDealz Elektronik",
+      "merchant": "notebooksbilliger",
+      "category": "SSD",
+      "price": 834.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 14:25:21 +0100",
+      "pub_ts": 1798032321,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/mediamarkt-gigabyte-eagle-16-ryzen-5-7533hs-rtx-4050-16512-gb-xbox-controller-fur-899-eur-2900713",
+      "title": "[MediaMarkt] Gigabyte Eagle 16\" (Ryzen 5 7533HS, RTX 4050, 16/512 GB) + Xbox Controller für 899 €",
+      "link": "https://www.mydealz.de/deals/mediamarkt-gigabyte-eagle-16-ryzen-5-7533hs-rtx-4050-16512-gb-xbox-controller-fur-899-eur-2900713?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=mediamarkt-gigabyte-eagle-16-ryzen-5-7533hs-rtx-4050-16512-gb-xbox-controller-fur-899-eur-2900713",
+      "source": "MyDealz Elektronik",
+      "merchant": "MediaMarkt",
+      "category": "RAM",
+      "price": 899.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 14:07:23 +0100",
+      "pub_ts": 1798031243,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683",
+      "title": "[CB/Labdoo] (eff. 2451,96€) HyperX Omen Max 16-ah1790ng Gaming Laptop | WQHD+ OLED 240Hz | RTX 5090 175W | Ultra 9 290HX | 32GB/2TB | Win11",
+      "link": "https://www.mydealz.de/deals/cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683",
+      "source": "MyDealz Elektronik",
+      "merchant": "HP",
+      "category": "GPU",
+      "price": 2676.86,
+      "unit_metric": "",
+      "specs": [
+        "🏪 HP",
+        "🎮 32 GB VRAM",
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: preisfehler",
+      "published": "Wed, 23 Dec 2026 13:10:46 +0100",
+      "pub_ts": 1798027846,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/price-drop-bei-alternate-seagate-exos-7e10-6-tb-hdd-2900619",
+      "title": "Alternate Seagate Exos 7E10 6 TB HDD (refurbished)",
+      "link": "https://www.mydealz.de/deals/price-drop-bei-alternate-seagate-exos-7e10-6-tb-hdd-2900619?utm_source=rss&utm_medium=rss&utm_campaign=group-festplatten&utm_content=price-drop-bei-alternate-seagate-exos-7e10-6-tb-hdd-2900619",
+      "source": "MyDealz Festplatten",
+      "merchant": "Alternate",
+      "category": "HDD",
+      "price": 237.89,
+      "unit_metric": "39.65 €/TB (6 TB)",
+      "specs": [
+        "🏪 Alternate",
+        "💾 6 TB",
+        "🔧 Intern",
+        "🏭 NAS/Enterprise",
+        "♻️ Refurbished"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 11:39:11 +0100",
+      "pub_ts": 1798022351,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cb-hp-omen-45l-gaming-pc-rtx-5080-16-gb-ultra-7-265k-32-gb-ddr5-6000-2-tb-ssd-360-mm-waku-2699-eur-ggf-256405-eur-2900580",
+      "title": "[CB] HP OMEN 45L Gaming-PC | RTX 5080 16 GB | Ultra 7 265K | 32 GB DDR5-6000 | 2 TB SSD | 360-mm-WaKü | 2.699 € (ggf. 2.564,05 €)",
+      "link": "https://www.mydealz.de/deals/cb-hp-omen-45l-gaming-pc-rtx-5080-16-gb-ultra-7-265k-32-gb-ddr5-6000-2-tb-ssd-360-mm-waku-2699-eur-ggf-256405-eur-2900580?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=cb-hp-omen-45l-gaming-pc-rtx-5080-16-gb-ultra-7-265k-32-gb-ddr5-6000-2-tb-ssd-360-mm-waku-2699-eur-ggf-256405-eur-2900580",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "HP",
+      "category": "PREBUILT",
+      "price": 2699.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 HP",
+        "🧠 ULTRA 7 265K",
+        "🎮 RTX 5080",
+        "⚡ 32 GB RAM",
+        "💾 2 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 10:56:07 +0100",
+      "pub_ts": 1798019767,
+      "seen_at": "2026-12-23 16:33 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/ugreen-nasync-dxp2800-gt-2-bay-nas-inkl-2x-200w-usb-kabel-ryzen-r2514-8gb-ddr4-10g-lan-2x-m2-nvme-hdmi-21-docker-2900473",
       "title": "135° - UGREEN NASync DXP2800 GT 2-Bay NAS inkl. 2x 200W USB-Kabel (Ryzen R2514, 8GB DDR4, 10G LAN, 2x M.2 NVMe, HDMI 2.1, Docker)",
@@ -938,24 +1058,6 @@
       "reason": "Aktueller Treffer",
       "published": "Wed, 16 Dec 2026 17:57:26 +0100",
       "pub_ts": 1797440246,
-      "seen_at": "2026-12-16 18:32 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-np750xqb-ka5de-sapphire-blue-vergleichsangebot-2896619",
-      "title": "SAMSUNG Galaxy Book4 Edge NP750XQB-KA5DE Sapphire Blue Laptop",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-np750xqb-ka5de-sapphire-blue-vergleichsangebot-2896619?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book4-edge-np750xqb-ka5de-sapphire-blue-vergleichsangebot-2896619",
-      "source": "MyDealz Elektronik",
-      "merchant": "computeruniverse",
-      "category": "RAM",
-      "price": 405.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 computeruniverse"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 16:07:27 +0100",
-      "pub_ts": 1797433647,
       "seen_at": "2026-12-16 18:32 UTC"
     }
   ]
