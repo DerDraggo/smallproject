@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-23 02:40 UTC",
+  "last_scan": "2026-12-23 09:05 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,63 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/ugreen-nasync-dxp2800-gt-2-bay-nas-inkl-2x-200w-usb-kabel-ryzen-r2514-8gb-ddr4-10g-lan-2x-m2-nvme-hdmi-21-docker-2900473",
+      "title": "135° - UGREEN NASync DXP2800 GT 2-Bay NAS inkl. 2x 200W USB-Kabel (Ryzen R2514, 8GB DDR4, 10G LAN, 2x M.2 NVMe, HDMI 2.1, Docker)",
+      "link": "https://www.mydealz.de/deals/ugreen-nasync-dxp2800-gt-2-bay-nas-inkl-2x-200w-usb-kabel-ryzen-r2514-8gb-ddr4-10g-lan-2x-m2-nvme-hdmi-21-docker-2900473?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ugreen-nasync-dxp2800-gt-2-bay-nas-inkl-2x-200w-usb-kabel-ryzen-r2514-8gb-ddr4-10g-lan-2x-m2-nvme-hdmi-21-docker-2900473",
+      "source": "MyDealz Hot",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 398.22,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 09:25:17 +0100",
+      "pub_ts": 1798014317,
+      "seen_at": "2026-12-23 09:05 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
+      "title": "HP OMEN 35L GT16-0973nd Gaming-PC (Intel Core Ultra 7 265F, RTX 5070 Ti 16 GB, 32 GB DDR5, 2 TB NVMe SSD, Wi-Fi 7, Win 11)",
+      "link": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Coolblue",
+      "category": "PREBUILT",
+      "price": 2699.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Coolblue",
+        "🧠 ULTRA 7 265F",
+        "🎮 RTX 5070 TI",
+        "⚡ 32 GB RAM",
+        "💾 2 TB SSD"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 07:27:27 +0100",
+      "pub_ts": 1798007247,
+      "seen_at": "2026-12-23 09:05 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435",
+      "title": "Abelssoft bietet noch immer einige Programme im Winter Sale an (3 Produkte für 10 Euro)",
+      "link": "https://www.mydealz.de/deals/abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435",
+      "source": "MyDealz Elektronik",
+      "merchant": "",
+      "category": "HDD",
+      "price": 10.0,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 23 Dec 2026 05:59:20 +0100",
+      "pub_ts": 1798001960,
+      "seen_at": "2026-12-23 09:05 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/lokal-gigabyte-b850-eagle-ice-am5-motherboard-822-phasen-digital-vrm-8200-mhz-ddr5-1xpcie52xpcie4-m2-25-gbe-lan-usb-32-gen-2-2900273",
       "title": "121° - [Lokal] GIGABYTE B850 Eagle Ice AM5 Motherboard (8+2+2 Phasen Digital VRM, 8200 MHz DDR5, 1xPCIe5/2xPCIe4 m.2, 2.5 GbE LAN, USB 3.2 Gen 2)",
@@ -900,86 +957,6 @@
       "published": "Wed, 16 Dec 2026 16:07:27 +0100",
       "pub_ts": 1797433647,
       "seen_at": "2026-12-16 18:32 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/dell-optiplex-7080-micro-mini-pc-intel-i5-10500t-16gb-ddr4-ram-256-gb-ssd-usb-c-refurbished-office-pc-diy-proxmox-server-sehr-gut-2879196",
-      "title": "Dell Optiplex 7080 Micro Mini PC - Intel i5 10500T, 16GB DDR4 RAM, 2x M.2 SSD Slots - refurbished Office-PC, DiY Proxmox Server - sehr gut",
-      "link": "https://www.mydealz.de/deals/dell-optiplex-7080-micro-mini-pc-intel-i5-10500t-16gb-ddr4-ram-256-gb-ssd-usb-c-refurbished-office-pc-diy-proxmox-server-sehr-gut-2879196?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=dell-optiplex-7080-micro-mini-pc-intel-i5-10500t-16gb-ddr4-ram-256-gb-ssd-usb-c-refurbished-office-pc-diy-proxmox-server-sehr-gut-2879196",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Interzero",
-      "category": "MINI-PC",
-      "price": 289.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Interzero",
-        "⚡ 16 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 09:16:41 +0100",
-      "pub_ts": 1797409001,
-      "seen_at": "2026-12-16 18:32 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351",
-      "title": "PNY Performance 8GB DDR4 3200MHz Desktop-Speicher RAM PC4-25600, CL22, 1,2 V, 288-polig, RAM, kompatibel: 3000/2933/2800/2666/2400/2133MHz",
-      "link": "https://www.mydealz.de/deals/pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pny-performance-8gb-ddr4-3200mhz-desktop-speicher-ram-pc4-25600-cl22-12-v-288-polig-ram-kompatibel-300029332800266624002133mhz-2896351",
-      "source": "MyDealz Neu",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 59.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon",
-        "⚡ DDR4",
-        "⏱️ 3200 MHz",
-        "CL22"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 08:31:51 +0100",
-      "pub_ts": 1797406311,
-      "seen_at": "2026-12-16 07:50 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
-      "title": "HP OMEN 35L GT16-0973nd Gaming-PC (Intel Core Ultra 7 265F, RTX 5070 Ti 16 GB, 32 GB DDR5, 2 TB NVMe SSD, Wi-Fi 7, Win 11)",
-      "link": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
-      "source": "MyDealz Gaming-PC",
-      "merchant": "Coolblue",
-      "category": "PREBUILT",
-      "price": 2699.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Coolblue",
-        "🧠 ULTRA 7 265F",
-        "🎮 RTX 5070 TI",
-        "⚡ 32 GB RAM",
-        "💾 2 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 06:36:50 +0100",
-      "pub_ts": 1797399410,
-      "seen_at": "2026-12-16 07:50 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
-      "title": "[Play Store Smartwatch Watchface] h1205 Statement Hybrid Face Wear OS Hybrid Zifferblatt kostenlos (statt 4,79€)",
-      "link": "https://www.mydealz.de/deals/play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=play-store-smartwatch-watchface-h1205-statement-hybrid-face-wear-os-hybrid-zifferblatt-kostenlos-statt-479eur-2896290",
-      "source": "MyDealz Elektronik",
-      "merchant": "Google Play",
-      "category": "SSD",
-      "price": null,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Google Play"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 16 Dec 2026 05:54:41 +0100",
-      "pub_ts": 1797396881,
-      "seen_at": "2026-12-16 07:50 UTC"
     }
   ]
 }
