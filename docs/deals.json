@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-24 08:03 UTC",
+  "last_scan": "2026-12-24 15:39 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,76 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/apple-imac-m6-grun-mh084da-2901223",
+      "title": "111° - Apple iMac M6 grün MH084D/A",
+      "link": "https://www.mydealz.de/deals/apple-imac-m6-grun-mh084da-2901223?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=apple-imac-m6-grun-mh084da-2901223",
+      "source": "MyDealz Hot",
+      "merchant": "notebooksbilliger",
+      "category": "SSD",
+      "price": 1399.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 16:20:04 +0100",
+      "pub_ts": 1798125604,
+      "seen_at": "2026-12-24 15:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246",
+      "title": "Microsoft Surface 13-Zoll | Snapdragon X Plus | 16GB RAM | 512GB SSD | Windows 11",
+      "link": "https://www.mydealz.de/deals/microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "SSD",
+      "price": 849.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 14:58:47 +0100",
+      "pub_ts": 1798120727,
+      "seen_at": "2026-12-24 15:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204",
+      "title": "Shining3D Einstar Vega 3D-Scanner (0,05 mm Auflösung, 48 MP, Standalone mit 32 GB RAM und 512 GB SSD, 535 g)",
+      "link": "https://www.mydealz.de/deals/shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204",
+      "source": "MyDealz Elektronik",
+      "merchant": "voelkner",
+      "category": "SSD",
+      "price": 1558.33,
+      "unit_metric": "",
+      "specs": [
+        "🏪 voelkner"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 13:19:12 +0100",
+      "pub_ts": 1798114752,
+      "seen_at": "2026-12-24 15:39 UTC"
+    },
+    {
+      "id": "https://www.china-gadgets.de/?p=444842",
+      "title": "Mein Weihnachts-Wunschzettel 2026: Warum der Mini-PC ACEMAGIC F9A (Ryzen 395+, 128 GB) darauf landet",
+      "link": "https://www.china-gadgets.de/acemagic-f9a-ryzen-ai-max-395-128gb-wunschzettel/",
+      "source": "China-Gadgets",
+      "merchant": "",
+      "category": "MINI-PC",
+      "price": null,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 12:00:27 +0000",
+      "pub_ts": 1798113627,
+      "seen_at": "2026-12-24 15:39 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047",
       "title": "276° - Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware",
@@ -1051,83 +1121,6 @@
       "reason": "Aktueller Treffer",
       "published": "Thu, 17 Dec 2026 16:40:07 +0100",
       "pub_ts": 1797522007,
-      "seen_at": "2026-12-17 18:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225",
-      "title": "HP OmniBook 3 17-dp0158ng Laptop 17,3\" FHD IPS, Ryzen 5 7520U, 8GB RAM, 512GB SSD, Windows 11",
-      "link": "https://www.mydealz.de/deals/hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hp-omnibook-3-17-dp0158ng-173-fhd-ips-ryzen-5-7520u-8gb-ram-512gb-ssd-windows-11-2897225",
-      "source": "MyDealz Elektronik",
-      "merchant": "notebooksbilliger",
-      "category": "HDD",
-      "price": 413.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "📦 Extern"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 16:39:18 +0100",
-      "pub_ts": 1797521958,
-      "seen_at": "2026-12-17 18:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224",
-      "title": "Minisforum AI X1-470 Mini-PC - Barebone 639€ mit Ryzen AI 9 HX 470, Radeon 890M OCuLink, weitere Varianten auch bestückt z.B. 32GB+1TB 1199€",
-      "link": "https://www.mydealz.de/deals/minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=minisforum-ai-x1-470-mini-pc-barebone-639eur-mit-ryzen-ai-9-hx-470-radeon-890m-oculink-weitere-varianten-auch-bestuckt-zb-32gb1tb-1199eur-2897224",
-      "source": "MyDealz Mini-PC",
-      "merchant": "Minisforum EU",
-      "category": "MINI-PC",
-      "price": 639.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Minisforum EU",
-        "⚡ 32 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 16:35:20 +0100",
-      "pub_ts": 1797521720,
-      "seen_at": "2026-12-17 18:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192",
-      "title": "SAMSUNG Galaxy Book6 Pro 16 Zoll// AMOLED// Intel Core Ultra 5 325// 16GB// 512GB// W11// Gray// Touchscreen",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book6-pro-16-zoll-amoled-intel-core-ultra-5-325-16gb-512gb-w11-gray-touchscreen-2897192",
-      "source": "MyDealz Elektronik",
-      "merchant": "notebooksbilliger",
-      "category": "RAM",
-      "price": 1299.0,
-      "unit_metric": "81.19 €/GB (16 GB)",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "🧠 16 GB",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 15:40:17 +0100",
-      "pub_ts": 1797518417,
-      "seen_at": "2026-12-17 18:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/gutscheine/10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172",
-      "title": "10% auf alles bei ESM-Computer (Refurbished-Geräte wie Laptops, Mini-PCs, Apple-Geräte, Ersatzakkus)",
-      "link": "https://www.mydealz.de/gutscheine/10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=10-auf-alles-bei-esm-computer-refurbished-gerate-wie-laptops-mini-pcs-apple-gerate-2897172",
-      "source": "MyDealz Mini-PC",
-      "merchant": "ESM-Computer",
-      "category": "MINI-PC",
-      "price": null,
-      "unit_metric": "",
-      "specs": [
-        "🏪 ESM-Computer",
-        "⚡ 32 GB RAM"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 15:10:23 +0100",
-      "pub_ts": 1797516623,
       "seen_at": "2026-12-17 18:45 UTC"
     }
   ]
