@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-23 21:34 UTC",
+  "last_scan": "2026-12-24 01:53 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,79 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974",
+      "title": "SAMSUNG Galaxy Book6 Pro EE 16 Zoll Touch Laptop Intel Core Ultra 5 325 16 GB RAM 512 GB SSD",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974",
+      "source": "MyDealz Neu",
+      "merchant": "computeruniverse",
+      "category": "SSD",
+      "price": 1349.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 computeruniverse"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 00:21:32 +0100",
+      "pub_ts": 1798068092,
+      "seen_at": "2026-12-24 01:53 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971",
+      "title": "Acer Aspire Lite 15 (AL15-53P-57PT) 15,6\" Full-HD, IPS, Intel i5-120U, 8GB RAM, 512GB SS",
+      "link": "https://www.mydealz.de/deals/acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971",
+      "source": "MyDealz Neu",
+      "merchant": "notebooksbilliger",
+      "category": "RAM",
+      "price": 457.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 00:15:36 +0100",
+      "pub_ts": 1798067736,
+      "seen_at": "2026-12-24 01:53 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969",
+      "title": "SAMSUNG Galaxy Book6 16 Zoll Laptop Intel Core Ultra 5 325 16 GB RAM 512 GB SSD",
+      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969",
+      "source": "MyDealz Elektronik",
+      "merchant": "computeruniverse",
+      "category": "SSD",
+      "price": 805.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 computeruniverse"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 00:10:49 +0100",
+      "pub_ts": 1798067449,
+      "seen_at": "2026-12-24 01:53 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967",
+      "title": "Dell Pro Essential 15 PV15265 AMD Ryzen 5 220 Notebook 39,6 cm (15,6\") 16GB RAM, 512GB SSD, Full HD",
+      "link": "https://www.mydealz.de/deals/dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967",
+      "source": "MyDealz Elektronik",
+      "merchant": "Playox",
+      "category": "SSD",
+      "price": 704.98,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Playox"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 00:06:47 +0100",
+      "pub_ts": 1798067207,
+      "seen_at": "2026-12-24 01:53 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/nbb-paypal-150-eur-sofortrabatt-auf-24-notebooks-samsung-galaxy-book6-349-eur-acer-swift-lite-16-30799-eur-hp-acer-lenovo-uvm-2900943",
       "title": "[NBB / PayPal] 150 € Sofortrabatt auf 24 Notebooks | Samsung Galaxy Book6 349 € | Acer Swift Lite 16 307,99 € | HP, Acer, Lenovo uvm.",
@@ -452,6 +525,24 @@
       "published": "Mon, 21 Dec 2026 07:21:19 +0100",
       "pub_ts": 1797834079,
       "seen_at": "2026-12-21 13:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/galaxus-asus-rog-swift-oled-pg27ucwm-265-zoll-4k240-hz-oder-full-hd480-hz-2899300",
+      "title": "[Galaxus] Gaming / PC - Monitor ASUS ROG Swift OLED PG27UCWM, 26,5 Zoll, 4K/240 Hz oder Full HD/480 Hz",
+      "link": "https://www.mydealz.de/deals/galaxus-asus-rog-swift-oled-pg27ucwm-265-zoll-4k240-hz-oder-full-hd480-hz-2899300?utm_source=rss&utm_medium=rss&utm_campaign=group-gaming-pc&utm_content=galaxus-asus-rog-swift-oled-pg27ucwm-265-zoll-4k240-hz-oder-full-hd480-hz-2899300",
+      "source": "MyDealz Gaming-PC",
+      "merchant": "Galaxus",
+      "category": "PREBUILT",
+      "price": 929.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Galaxus"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Mon, 21 Dec 2026 07:03:31 +0100",
+      "pub_ts": 1797833011,
+      "seen_at": "2026-12-24 01:53 UTC"
     },
     {
       "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
