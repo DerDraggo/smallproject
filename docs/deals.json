@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-24 01:53 UTC",
+  "last_scan": "2026-12-24 08:03 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047",
+      "title": "276° - Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware",
+      "link": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047",
+      "source": "MyDealz Hot",
+      "merchant": "Hardware Online Shop",
+      "category": "MINI-PC",
+      "price": 119.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Hardware Online Shop",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Thu, 24 Dec 2026 08:16:56 +0100",
+      "pub_ts": 1798096616,
+      "seen_at": "2026-12-24 08:03 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046",
+      "title": "Corsair Vengeance LPX DDR4 RAM 32GB (2x16GB)",
+      "link": "https://www.mydealz.de/deals/corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046",
+      "source": "MyDealz Neu",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 259.99,
+      "unit_metric": "8.12 €/GB (32 GB)",
+      "specs": [
+        "🏪 Amazon",
+        "🧠 32 GB",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 24 Dec 2026 07:52:23 +0100",
+      "pub_ts": 1798095143,
+      "seen_at": "2026-12-24 08:03 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974",
       "title": "SAMSUNG Galaxy Book6 Pro EE 16 Zoll Touch Laptop Intel Core Ultra 5 325 16 GB RAM 512 GB SSD",
@@ -1090,64 +1129,6 @@
       "published": "Thu, 17 Dec 2026 15:10:23 +0100",
       "pub_ts": 1797516623,
       "seen_at": "2026-12-17 18:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-rx-9070-oc-16gb-2896940",
-      "title": "Gigabyte RX 9070 OC 16Gb Grafikkarte",
-      "link": "https://www.mydealz.de/deals/gigabyte-rx-9070-oc-16gb-2896940?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=gigabyte-rx-9070-oc-16gb-2896940",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "OTTO",
-      "category": "GPU",
-      "price": 816.2,
-      "unit_metric": "",
-      "specs": [
-        "🏪 OTTO",
-        "🎮 16 GB VRAM",
-        "🔴 AMD Radeon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 08:41:37 +0100",
-      "pub_ts": 1797493297,
-      "seen_at": "2026-12-17 13:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/lincplus-lincstation-n1-6-bay-ssd-nas-16gb-ram128g-rom-storage-6x8tb-ssd-festplattenlos-2896907",
-      "title": "LincPlus LincStation N1 6-Bay SSD NAS | 16GB RAM+128G ROM | Storage 6x8TB SSD (festplattenlos)",
-      "link": "https://www.mydealz.de/deals/lincplus-lincstation-n1-6-bay-ssd-nas-16gb-ram128g-rom-storage-6x8tb-ssd-festplattenlos-2896907?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=lincplus-lincstation-n1-6-bay-ssd-nas-16gb-ram128g-rom-storage-6x8tb-ssd-festplattenlos-2896907",
-      "source": "MyDealz SSD",
-      "merchant": "",
-      "category": "HDD",
-      "price": 237.0,
-      "unit_metric": "29.62 €/TB (8 TB)",
-      "specs": [
-        "💾 8 TB",
-        "📦 Extern",
-        "🏭 NAS/Enterprise"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 07:44:03 +0100",
-      "pub_ts": 1797489843,
-      "seen_at": "2026-12-17 13:45 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163",
-      "title": "698° - HP EliteBook 830 G7 13\" Laptop - IR-Kamera, Fingerprint - Intel i5 10210u, 1x 16GB RAM aufrüstbar, 256GB SSD - Notebook refurbished",
-      "link": "https://www.mydealz.de/deals/hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163",
-      "source": "MyDealz Hot",
-      "merchant": "Hardware Online Shop",
-      "category": "SSD",
-      "price": 249.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Hardware Online Shop"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 17 Dec 2026 07:07:55 +0100",
-      "pub_ts": 1797487675,
-      "seen_at": "2026-12-17 06:36 UTC"
     }
   ]
 }
