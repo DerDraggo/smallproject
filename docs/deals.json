@@ -1,12 +1,70 @@
 {
-  "last_scan": "2026-12-25 07:28 UTC",
+  "last_scan": "2026-12-25 15:00 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/ebay-hp-prodesk-400-g6-mini-pc-refurbished-sehr-gut-intel-i5-10500t-16-gb-ram-256-gb-nvme-wlan-usb-c-windows-11-pro-2901508",
+      "title": "[eBay] HP ProDesk 400 G6 Mini-PC (refurbished, Sehr gut) | Intel i5-10500T | 16 GB RAM | 256 GB NVMe | WLAN | USB-C | Windows 11 Pro",
+      "link": "https://www.mydealz.de/deals/ebay-hp-prodesk-400-g6-mini-pc-refurbished-sehr-gut-intel-i5-10500t-16-gb-ram-256-gb-nvme-wlan-usb-c-windows-11-pro-2901508?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=ebay-hp-prodesk-400-g6-mini-pc-refurbished-sehr-gut-intel-i5-10500t-16-gb-ram-256-gb-nvme-wlan-usb-c-windows-11-pro-2901508",
+      "source": "MyDealz Mini-PC",
+      "merchant": "eBay",
+      "category": "MINI-PC",
+      "price": 225.6,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "🧠 I5-10500T",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 25 Dec 2026 10:44:37 +0100",
+      "pub_ts": 1798191877,
+      "seen_at": "2026-12-25 15:00 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384",
+      "title": "Dell Optiplex 7000 Micro, Mini PC - Intel i5 12500T, 16GB DDR4 RAM, 2x M.2 SSD Slot, USB-C - refurbished Office-PC, DiY Proxmox Server",
+      "link": "https://www.mydealz.de/deals/dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384",
+      "source": "MyDealz Mini-PC",
+      "merchant": "",
+      "category": "MINI-PC",
+      "price": 379.0,
+      "unit_metric": "",
+      "specs": [
+        "🧠 I5-12500T",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 25 Dec 2026 10:23:41 +0100",
+      "pub_ts": 1798190621,
+      "seen_at": "2026-12-25 15:00 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-1000-gb-ssd-10-gigabit-ethernet-2901483",
+      "title": "Apple Mac Mini M6, 16 GB RAM, 1000 GB SSD, 10 Gigabit Ethernet",
+      "link": "https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-1000-gb-ssd-10-gigabit-ethernet-2901483?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=apple-mac-mini-m6-16-gb-ram-1000-gb-ssd-10-gigabit-ethernet-2901483",
+      "source": "MyDealz Mini-PC",
+      "merchant": "notebooksbilliger",
+      "category": "MINI-PC",
+      "price": 1299.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 25 Dec 2026 09:58:16 +0100",
+      "pub_ts": 1798189096,
+      "seen_at": "2026-12-25 15:00 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/steam-ark-survival-ascended-pc-fur-1124-eur-75-rabatt-dino-survival-early-access-180-gb-ssd-2901423",
       "title": "[Steam] ARK: Survival Ascended (PC) für 11,24 € – 75 % Rabatt, Dino-Survival, Early Access, 180 GB SSD",
@@ -989,104 +1047,6 @@
       "published": "Fri, 18 Dec 2026 21:16:18 +0100",
       "pub_ts": 1797624978,
       "seen_at": "2026-12-18 22:44 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
-      "title": "148° - Hypershell X Pro S AI-Powered Exoskelett mit 800W, 17.5 km Reichweite, 10 Modi für 756,05€ (Joybuy Plus)",
-      "link": "https://www.mydealz.de/deals/hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hypershell-x-pro-s-ai-powered-exoskelett-mit-800w-175-km-reichweite-10-modi-fur-75605eur-joybuy-plus-2897770",
-      "source": "MyDealz Hot",
-      "merchant": "Joybuy",
-      "category": "HDD",
-      "price": 756.05,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "🔧 Intern",
-        "🏭 NAS/Enterprise"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 14:19:55 +0100",
-      "pub_ts": 1797599995,
-      "seen_at": "2026-12-18 14:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786",
-      "title": "[1.355,60€ eff.] AMD Ryzen Threadripper 7980X [Boxed] (64C/128T, 3.20-5.10 GHz, sTR5, 4x Channel DDR5, 48x PCIe5 Lanes) + 6% Cashback",
-      "link": "https://www.mydealz.de/deals/135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=135560eur-eff-amd-ryzen-threadripper-7980x-boxed-64c128t-320-510-ghz-str5-4x-channel-ddr5-48x-pcie5-lanes-6-cashback-2897786",
-      "source": "MyDealz Elektronik",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 1427.58,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 13:26:14 +0100",
-      "pub_ts": 1797596774,
-      "seen_at": "2026-12-18 14:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
-      "title": "[2.679,71€ eff.] AMD Ryzen Threadripper PRO 7975WX Boxed (32C/64T, 4.00-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
-      "link": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
-      "source": "MyDealz Elektronik",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 2822.36,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR5"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 11:39:56 +0100",
-      "pub_ts": 1797590396,
-      "seen_at": "2026-12-18 14:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/wd-red-6tb-wd60efpx-r-2897718",
-      "title": "WD Red 6TB WD60EFPX-R - HDD für NAS",
-      "link": "https://www.mydealz.de/deals/wd-red-6tb-wd60efpx-r-2897718?utm_source=rss&utm_medium=rss&utm_campaign=group-festplatten&utm_content=wd-red-6tb-wd60efpx-r-2897718",
-      "source": "MyDealz Festplatten",
-      "merchant": "MediaMarkt",
-      "category": "HDD",
-      "price": 219.99,
-      "unit_metric": "36.66 €/TB (6 TB)",
-      "specs": [
-        "🏪 MediaMarkt",
-        "💾 6 TB",
-        "🔧 Intern",
-        "🏭 NAS/Enterprise"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 11:29:39 +0100",
-      "pub_ts": 1797589779,
-      "seen_at": "2026-12-18 14:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690",
-      "title": "MacBook Pro 14\" (2021) - Apple M1 Max mit 10‑Core CPU und 32-core GPU - 64GB RAM - SSD 2000GB - Standard-Display - QWERTZ - Deutsch",
-      "link": "https://www.mydealz.de/deals/macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-pro-14-2021-apple-m1-max-mit-10core-cpu-und-32-core-gpu-64gb-ram-ssd-2000gb-standard-display-qwertz-deutsch-2897690",
-      "source": "MyDealz Elektronik",
-      "merchant": "Back Market",
-      "category": "RAM",
-      "price": 1908.14,
-      "unit_metric": "29.81 €/GB (64 GB)",
-      "specs": [
-        "🏪 Back Market",
-        "🧠 64 GB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 10:46:19 +0100",
-      "pub_ts": 1797587179,
-      "seen_at": "2026-12-18 14:23 UTC"
     }
   ]
 }
