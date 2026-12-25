@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-25 00:59 UTC",
+  "last_scan": "2026-12-25 07:28 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,43 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/steam-ark-survival-ascended-pc-fur-1124-eur-75-rabatt-dino-survival-early-access-180-gb-ssd-2901423",
+      "title": "[Steam] ARK: Survival Ascended (PC) für 11,24 € – 75 % Rabatt, Dino-Survival, Early Access, 180 GB SSD",
+      "link": "https://www.mydealz.de/deals/steam-ark-survival-ascended-pc-fur-1124-eur-75-rabatt-dino-survival-early-access-180-gb-ssd-2901423?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-ark-survival-ascended-pc-fur-1124-eur-75-rabatt-dino-survival-early-access-180-gb-ssd-2901423",
+      "source": "MyDealz Neu",
+      "merchant": "Steam",
+      "category": "SSD",
+      "price": 11.24,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Steam"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 25 Dec 2026 07:06:01 +0100",
+      "pub_ts": 1798178761,
+      "seen_at": "2026-12-25 07:28 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412",
+      "title": "MINISFORUM (minisforumpc.eu) - M2 Air-304 Barebone - Intel Core 3 304 (1P+4LPE/5T) - Dual 2.5G - USB4 - USB-C PD",
+      "link": "https://www.mydealz.de/deals/minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=minisforum-minisforumpceu-m2-air-304-barebone-intel-core-3-304-1p4lpe5t-dual-25g-usb4-usb-c-pd-2901412",
+      "source": "MyDealz Elektronik",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 189.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU",
+        "🧠 RYZEN 5 3500U"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Fri, 25 Dec 2026 05:11:58 +0100",
+      "pub_ts": 1798171918,
+      "seen_at": "2026-12-25 07:28 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/minisforum-ai-x1-pro-refurbished-ryzen-ai-9-hx-370-amd-mini-pc-usb4-oculink-2901372",
       "title": "Minisforum AI X1 Pro (Refurbished), Ryzen AI 9 HX 370, AMD Mini PC, Barebone, NPU, USB4, OCuLink",
@@ -1050,25 +1087,6 @@
       "published": "Fri, 18 Dec 2026 10:46:19 +0100",
       "pub_ts": 1797587179,
       "seen_at": "2026-12-18 14:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
-      "title": "Macbook Air 13'' M5 - Silber - 2026 - M5 - 32GB - 1TB SSD",
-      "link": "https://www.mydealz.de/deals/macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=macbook-air-13-m5-silber-2026-m5-32gb-1tb-ssd-2897526",
-      "source": "MyDealz Elektronik",
-      "merchant": "MacTrade",
-      "category": "RAM",
-      "price": 1717.87,
-      "unit_metric": "53.68 €/GB (32 GB)",
-      "specs": [
-        "🏪 MacTrade",
-        "🧠 32 GB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 18 Dec 2026 06:36:13 +0100",
-      "pub_ts": 1797572173,
-      "seen_at": "2026-12-18 07:32 UTC"
     }
   ]
 }
