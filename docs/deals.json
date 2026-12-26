@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-26 06:22 UTC",
+  "last_scan": "2026-12-26 13:32 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,120 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/hansgrohe-logis-190-waschtischmischer-chrom-ohne-ablaufgarnitur-comfortzone-190-ausladung-166-mm-5-lmin-keramikmischsystem-2902082",
+      "title": "Hansgrohe Logis 190 Waschtischmischer (Chrom, ohne Ablaufgarnitur, ComfortZone 190, Ausladung 166 mm, 5 l/min, Keramikmischsystem)",
+      "link": "https://www.mydealz.de/deals/hansgrohe-logis-190-waschtischmischer-chrom-ohne-ablaufgarnitur-comfortzone-190-ausladung-166-mm-5-lmin-keramikmischsystem-2902082?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hansgrohe-logis-190-waschtischmischer-chrom-ohne-ablaufgarnitur-comfortzone-190-ausladung-166-mm-5-lmin-keramikmischsystem-2902082",
+      "source": "MyDealz Neu",
+      "merchant": "SSD Armaturenshop",
+      "category": "SSD",
+      "price": 77.36,
+      "unit_metric": "",
+      "specs": [
+        "🏪 SSD Armaturenshop"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 14:26:12 +0100",
+      "pub_ts": 1798291572,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-um880-plus-mini-pc-229eur-amd-ryzen-7-8845hs-barebone-2x-ddr5-2x-m2-radeon-780m-oculink-usb4-25g-lan-refurbished-2902052",
+      "title": "336° - Minisforum UM880 Plus Mini PC 229€ - AMD Ryzen 7 8845HS, Barebone (2x DDR5, 2x M.2), Radeon 780M, OCuLink, USB4, 2,5G LAN - refurbished",
+      "link": "https://www.mydealz.de/deals/minisforum-um880-plus-mini-pc-229eur-amd-ryzen-7-8845hs-barebone-2x-ddr5-2x-m2-radeon-780m-oculink-usb4-25g-lan-refurbished-2902052?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=minisforum-um880-plus-mini-pc-229eur-amd-ryzen-7-8845hs-barebone-2x-ddr5-2x-m2-radeon-780m-oculink-usb4-25g-lan-refurbished-2902052",
+      "source": "MyDealz Hot",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 229.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU",
+        "🧠 RYZEN 7 8845HS"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 13:33:01 +0100",
+      "pub_ts": 1798288381,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/alternate-msi-cyborg-15-mit-rtx-5060-55-w-16-gb-ddr5-und-144-hz-fur-100699-eur-inkl-versand-2901914",
+      "title": "133° - [ALTERNATE] MSI Cyborg 15 mit RTX 5060 (55 W), 16 GB DDR5 und 144 Hz für 1.006,99 € inkl. Versand",
+      "link": "https://www.mydealz.de/deals/alternate-msi-cyborg-15-mit-rtx-5060-55-w-16-gb-ddr5-und-144-hz-fur-100699-eur-inkl-versand-2901914?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alternate-msi-cyborg-15-mit-rtx-5060-55-w-16-gb-ddr5-und-144-hz-fur-100699-eur-inkl-versand-2901914",
+      "source": "MyDealz Hot",
+      "merchant": "Alternate",
+      "category": "RAM",
+      "price": 1006.99,
+      "unit_metric": "62.94 €/GB (16 GB)",
+      "specs": [
+        "🏪 Alternate",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 13:27:14 +0100",
+      "pub_ts": 1798288034,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/app-only-eufy-homebase-professional-s1-t9000321-fur-149-eur-inkl-versand-und-notfallknopf-2902033",
+      "title": "[App Only] eufy HomeBase Professional S1 (T9000321) für 149 € inkl. Versand und Notfallknopf",
+      "link": "https://www.mydealz.de/deals/app-only-eufy-homebase-professional-s1-t9000321-fur-149-eur-inkl-versand-und-notfallknopf-2902033?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=app-only-eufy-homebase-professional-s1-t9000321-fur-149-eur-inkl-versand-und-notfallknopf-2902033",
+      "source": "MyDealz Elektronik",
+      "merchant": "Anker",
+      "category": "HDD",
+      "price": 149.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Anker",
+        "🔧 Intern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 12:47:09 +0100",
+      "pub_ts": 1798285629,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/acer-nitro-xz2-xz322qup3bmiiphx-315-zoll-wqhd-180-hz-va-curved-2901947",
+      "title": "Acer Nitro XZ2 XZ322QUP3bmiiphx, 31,5 Zoll, WQHD, 180 Hz, VA, Curved, Gaming Monitor",
+      "link": "https://www.mydealz.de/deals/acer-nitro-xz2-xz322qup3bmiiphx-315-zoll-wqhd-180-hz-va-curved-2901947?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=acer-nitro-xz2-xz322qup3bmiiphx-315-zoll-wqhd-180-hz-va-curved-2901947",
+      "source": "MyDealz Elektronik",
+      "merchant": "notebooksbilliger",
+      "category": "GPU",
+      "price": 184.99,
+      "unit_metric": "",
+      "specs": [
+        "🏪 notebooksbilliger"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 10:26:52 +0100",
+      "pub_ts": 1798277212,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asus-rog-strix-b550-f-gaming-mainboard-am4-atx-pcie-40-25g-lan-2x-m2-neu-versiegelt-ebay-plus-2901912",
+      "title": "ASUS ROG Strix B550-F Gaming Mainboard (AM4, ATX, PCIe 4.0, 2,5G-LAN, 2x M.2) - Neu versiegelt (eBay Plus)",
+      "link": "https://www.mydealz.de/deals/asus-rog-strix-b550-f-gaming-mainboard-am4-atx-pcie-40-25g-lan-2x-m2-neu-versiegelt-ebay-plus-2901912?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=asus-rog-strix-b550-f-gaming-mainboard-am4-atx-pcie-40-25g-lan-2x-m2-neu-versiegelt-ebay-plus-2901912",
+      "source": "MyDealz Elektronik",
+      "merchant": "eBay",
+      "category": "SSD",
+      "price": 116.1,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "🔌 Intern M.2 NVMe",
+        "⚡ PCIe 4.0"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 09:31:25 +0100",
+      "pub_ts": 1798273885,
+      "seen_at": "2026-12-26 13:32 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/gigabyte-b650m-aorus-elute-ax-ice-am5-mainboard-2901798",
       "title": "Gigabyte B650M Aorus Elite AX ICE (AM5 Mainboard)",
@@ -1025,45 +1139,6 @@
       "published": "Sat, 19 Dec 2026 23:18:41 +0100",
       "pub_ts": 1797718721,
       "seen_at": "2026-12-19 23:14 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403",
-      "title": "Corsair Vengeance RGB DDR5 CUDIMM 48GB (2x24GB) 8000MHz CL38 Silber CMHC48GX5M2X8000C38",
-      "link": "https://www.mydealz.de/deals/corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=corsair-vengeance-rgb-ddr5-cudimm-48gb-2x24gb-8000mhz-cl38-silber-cmhc48gx5m2x8000c38-2898403",
-      "source": "MyDealz Neu",
-      "merchant": "Outlet PC",
-      "category": "RAM",
-      "price": 707.99,
-      "unit_metric": "14.75 €/GB (48 GB)",
-      "specs": [
-        "🏪 Outlet PC",
-        "🧠 48 GB",
-        "⚡ DDR5",
-        "CL38"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 19 Dec 2026 13:19:47 +0100",
-      "pub_ts": 1797682787,
-      "seen_at": "2026-12-19 12:57 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261",
-      "title": "[Jacob] HP EliteBook 8 G1a 13, Ryzen 5 230, 16GB RAM, 512GB SSD, 5G, bel. DE, W11 Pro",
-      "link": "https://www.mydealz.de/deals/jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=jacob-hp-elitebook-8-g1a-13-ryzen-5-230-16gb-ram-512gb-ssd-5g-bel-de-w11-pro-2898261",
-      "source": "MyDealz Elektronik",
-      "merchant": "JACOB Elektronik",
-      "category": "SSD",
-      "price": 830.2,
-      "unit_metric": "",
-      "specs": [
-        "🏪 JACOB Elektronik"
-      ],
-      "is_insane": 1,
-      "reason": "Keyword: tiefstpreis",
-      "published": "Sat, 19 Dec 2026 09:40:53 +0100",
-      "pub_ts": 1797669653,
-      "seen_at": "2026-12-19 12:57 UTC"
     }
   ]
 }
