@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-26 13:32 UTC",
+  "last_scan": "2026-12-26 18:22 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,58 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mein-deal.com/?p=1912399",
+      "title": "💻 Microsoft Surface 7 mit 16GB RAM & 512GB SSD für 949€ 💥 (statt 1.099€)",
+      "link": "https://www.mein-deal.com/microsoft-surface-laptop-7-mit-16gb-ram-512gb-ssd/",
+      "source": "Mein-Deal",
+      "merchant": "",
+      "category": "SSD",
+      "price": 1099.0,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 17:43:04 +0000",
+      "pub_ts": 1798306984,
+      "seen_at": "2026-12-26 18:22 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/xilence-xpf40w-xf031-40mm-gehauselufter-40x40x10mm-3-pin-schwarz-white-box-prime-2902140",
+      "title": "Xilence XPF40.W (XF031) 40mm Gehäuselüfter, 40x40x10mm, 3-Pin, Schwarz, White Box (Prime)",
+      "link": "https://www.mydealz.de/deals/xilence-xpf40w-xf031-40mm-gehauselufter-40x40x10mm-3-pin-schwarz-white-box-prime-2902140?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=xilence-xpf40w-xf031-40mm-gehauselufter-40x40x10mm-3-pin-schwarz-white-box-prime-2902140",
+      "source": "MyDealz Elektronik",
+      "merchant": "Amazon",
+      "category": "MINI-PC",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 17:02:08 +0100",
+      "pub_ts": 1798300928,
+      "seen_at": "2026-12-26 18:22 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087",
+      "title": "Minisforum MS-01 Mini-PC Barebone ab 289€ - Intel i5-12600H bis i9-13900H, 2x 10G SFP+, 2x 2,5G, PCIe 4.0, 3x M.2 - refurbished Home-Server",
+      "link": "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087",
+      "source": "MyDealz Mini-PC",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 289.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 14:36:35 +0100",
+      "pub_ts": 1798292195,
+      "seen_at": "2026-12-26 18:22 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/hansgrohe-logis-190-waschtischmischer-chrom-ohne-ablaufgarnitur-comfortzone-190-ausladung-166-mm-5-lmin-keramikmischsystem-2902082",
       "title": "Hansgrohe Logis 190 Waschtischmischer (Chrom, ohne Ablaufgarnitur, ComfortZone 190, Ausladung 166 mm, 5 l/min, Keramikmischsystem)",
