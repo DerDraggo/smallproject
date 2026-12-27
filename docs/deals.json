@@ -1,12 +1,30 @@
 {
-  "last_scan": "2026-12-27 19:18 UTC",
+  "last_scan": "2026-12-27 23:03 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/minisforum-ms-02-ultra-barebone-intel-core-ultra-5-235hx-4x-ddr5-10gbe-pcie-50-fur-559-eur-inkl-versand-2902630",
+      "title": "Minisforum MS-02 Ultra Barebone (Intel Core Ultra 5 235HX, 4x DDR5, 10GbE, PCIe 5.0) für 469 € inkl. Versand",
+      "link": "https://www.mydealz.de/deals/minisforum-ms-02-ultra-barebone-intel-core-ultra-5-235hx-4x-ddr5-10gbe-pcie-50-fur-559-eur-inkl-versand-2902630?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=minisforum-ms-02-ultra-barebone-intel-core-ultra-5-235hx-4x-ddr5-10gbe-pcie-50-fur-559-eur-inkl-versand-2902630",
+      "source": "MyDealz Elektronik",
+      "merchant": "Minisforum EU",
+      "category": "MINI-PC",
+      "price": 469.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Minisforum EU"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 27 Dec 2026 20:22:32 +0100",
+      "pub_ts": 1798399352,
+      "seen_at": "2026-12-27 23:03 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/dell-latitude-7450-2-in-1-14-laptop-999eur-touch-1610-100-srgb-intel-core-ultra-7-165u-16gb-ram-512gb-ssd-2x-tb4-wi-fi-7-neu-2902555",
       "title": "Dell Latitude 7450 2-in-1, 14\" Convertible Laptop - Touchdisplay, 16:10, Intel Core Ultra 7 165U, 16GB RAM, 512GB SSD, 2x TB4, Wi-Fi 7 - neu",
