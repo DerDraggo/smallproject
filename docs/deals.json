@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-27 14:47 UTC",
+  "last_scan": "2026-12-27 19:18 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,25 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/dell-latitude-7450-2-in-1-14-laptop-999eur-touch-1610-100-srgb-intel-core-ultra-7-165u-16gb-ram-512gb-ssd-2x-tb4-wi-fi-7-neu-2902555",
+      "title": "Dell Latitude 7450 2-in-1, 14\" Convertible Laptop - Touchdisplay, 16:10, Intel Core Ultra 7 165U, 16GB RAM, 512GB SSD, 2x TB4, Wi-Fi 7 - neu",
+      "link": "https://www.mydealz.de/deals/dell-latitude-7450-2-in-1-14-laptop-999eur-touch-1610-100-srgb-intel-core-ultra-7-165u-16gb-ram-512gb-ssd-2x-tb4-wi-fi-7-neu-2902555?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=dell-latitude-7450-2-in-1-14-laptop-999eur-touch-1610-100-srgb-intel-core-ultra-7-165u-16gb-ram-512gb-ssd-2x-tb4-wi-fi-7-neu-2902555",
+      "source": "MyDealz Elektronik",
+      "merchant": "Easy Notebooks",
+      "category": "SSD",
+      "price": 999.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Easy Notebooks",
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 27 Dec 2026 16:52:04 +0100",
+      "pub_ts": 1798386724,
+      "seen_at": "2026-12-27 19:18 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/supermicro-1u-server-barebone-125eur-diy-nas-im-19-rack-2x-intel-xeon-e5-2630l-v3-4x-35-hot-swap-10x-sata-ipmi-atx-refurbished-2902476",
       "title": "209° - Supermicro 1U Server Barebone 125€ - DIY-NAS im 19\" Rack, 2x Intel Xeon E5-2630L v3, 4x 3,5\" Hot-Swap, 10x SATA, IPMI, ATX - refurbished",
@@ -1217,59 +1236,6 @@
       "published": "Mon, 21 Dec 2026 07:03:31 +0100",
       "pub_ts": 1797833011,
       "seen_at": "2026-12-24 01:53 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
-      "title": "HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC",
-      "link": "https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170",
-      "source": "MyDealz Mini-PC",
-      "merchant": "RAM-König",
-      "category": "MINI-PC",
-      "price": 189.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 RAM-König",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Sun, 20 Dec 2026 19:55:44 +0100",
-      "pub_ts": 1797792944,
-      "seen_at": "2026-12-20 20:58 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/adata-legend-710-512-gb-2899059",
-      "title": "118° - ADATA LEGEND 710 512 GB SSD-Festplatte",
-      "link": "https://www.mydealz.de/deals/adata-legend-710-512-gb-2899059?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=adata-legend-710-512-gb-2899059",
-      "source": "MyDealz Hot",
-      "merchant": "",
-      "category": "HDD",
-      "price": 59.9,
-      "unit_metric": "",
-      "specs": [],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 20 Dec 2026 18:49:13 +0100",
-      "pub_ts": 1797788953,
-      "seen_at": "2026-12-20 17:56 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023",
-      "title": "135° - Fujitsu Celsius H7510 Workstation für 309 € | i7-10850H, Quadro T1000, 32GB, 512GB SSD, Win11 Pro, QWERTZ | refurb. „Fair“, Displayspuren",
-      "link": "https://www.mydealz.de/deals/fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fujitsu-celsius-h7510-workstation-fur-309-eur-i7-10850h-quadro-t1000-32gb-512gb-ssd-win11-pro-qwertz-refurb-fair-displayspuren-2899023",
-      "source": "MyDealz Hot",
-      "merchant": "Interzero",
-      "category": "SSD",
-      "price": 309.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Interzero"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 20 Dec 2026 17:41:24 +0100",
-      "pub_ts": 1797784884,
-      "seen_at": "2026-12-20 17:56 UTC"
     }
   ]
 }
