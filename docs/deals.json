@@ -1,12 +1,68 @@
 {
-  "last_scan": "2026-12-26 22:12 UTC",
+  "last_scan": "2026-12-27 01:29 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/galaxus-shoop-6-2902275",
+      "title": "[Galaxus Shoop] 6 % Cashback auf (fast) alles, auch iPhone/Apple",
+      "link": "https://www.mydealz.de/deals/galaxus-shoop-6-2902275?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=galaxus-shoop-6-2902275",
+      "source": "MyDealz Neu",
+      "merchant": "Shoop",
+      "category": "HDD",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Shoop"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sun, 27 Dec 2026 00:01:48 +0100",
+      "pub_ts": 1798326108,
+      "seen_at": "2026-12-27 01:29 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-probook-4-g2ir-14-wuxga-ips-core-ultra-5-226v-16gb512gb-arc-130v-2x-usb-c-hdmi-21-lan-138kg-freedos-300-nits-2902270",
+      "title": "HP ProBook 4 G2iR (14\", WUXGA, IPS, Core Ultra 5 226V, 16GB/512GB, Arc 130V, 2x USB-C, HDMI 2.1, LAN, 1,38kg, FreeDOS, 300 NITS)",
+      "link": "https://www.mydealz.de/deals/hp-probook-4-g2ir-14-wuxga-ips-core-ultra-5-226v-16gb512gb-arc-130v-2x-usb-c-hdmi-21-lan-138kg-freedos-300-nits-2902270?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hp-probook-4-g2ir-14-wuxga-ips-core-ultra-5-226v-16gb512gb-arc-130v-2x-usb-c-hdmi-21-lan-138kg-freedos-300-nits-2902270",
+      "source": "MyDealz Neu",
+      "merchant": "OFFICE Partner",
+      "category": "RAM",
+      "price": 747.99,
+      "unit_metric": "46.75 €/GB (16 GB)",
+      "specs": [
+        "🏪 OFFICE Partner",
+        "🧠 16 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 23:30:25 +0100",
+      "pub_ts": 1798324225,
+      "seen_at": "2026-12-27 01:29 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/lenovo-yoga-slim-7-14akp10-14-oled-ryzen-ai-5-330-16-gb-ram-512-gb-ssd-windows-11-2902267",
+      "title": "Lenovo Yoga Slim 7 14AKP10 14\" OLED Ryzen AI 5 330 16 GB RAM 512 GB SSD Windows 11",
+      "link": "https://www.mydealz.de/deals/lenovo-yoga-slim-7-14akp10-14-oled-ryzen-ai-5-330-16-gb-ram-512-gb-ssd-windows-11-2902267?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lenovo-yoga-slim-7-14akp10-14-oled-ryzen-ai-5-330-16-gb-ram-512-gb-ssd-windows-11-2902267",
+      "source": "MyDealz Neu",
+      "merchant": "Coolblue",
+      "category": "SSD",
+      "price": 949.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Coolblue"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Sat, 26 Dec 2026 23:13:58 +0100",
+      "pub_ts": 1798323238,
+      "seen_at": "2026-12-27 01:29 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/apple-macbook-pro-16-2026-cto-notebook-laptop-schwarz-48-gb-1-tb-1-tb-ssd-m5-pro-macos-deutsch-nanotexturglas-2902265",
       "title": "Apple MacBook Pro (16\") 2026 CTO, Notebook / Laptop (schwarz, 48 GB, 1 TB (1 TB SSD), M5-Pro, MacOS, Deutsch, Nanotexturglas)",
@@ -1230,42 +1286,6 @@
       "published": "Sun, 20 Dec 2026 08:58:49 +0100",
       "pub_ts": 1797753529,
       "seen_at": "2026-12-20 13:39 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679",
-      "title": "MSI MAG Infinite S3 14NVL5-2860EU Gaming PC / Tower",
-      "link": "https://www.mydealz.de/deals/msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=msi-mag-infinite-s3-14nvl5-2860eu-gaming-pc-tower-2898679",
-      "source": "MyDealz Neu",
-      "merchant": "Alza",
-      "category": "PREBUILT",
-      "price": 1483.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Alza"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sun, 20 Dec 2026 00:07:28 +0100",
-      "pub_ts": 1797721648,
-      "seen_at": "2026-12-19 23:14 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658",
-      "title": "Grand Theft Auto VI (GTA 6) | inkl. Vorbesteller-Bonus | PS5",
-      "link": "https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=grand-theft-auto-vi-gta-6-inkl-vorbesteller-bonus-ps5-2898658",
-      "source": "MyDealz Neu",
-      "merchant": "eBay",
-      "category": "SSD",
-      "price": 77.59,
-      "unit_metric": "",
-      "specs": [
-        "🏪 eBay"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Sat, 19 Dec 2026 23:18:41 +0100",
-      "pub_ts": 1797718721,
-      "seen_at": "2026-12-19 23:14 UTC"
     }
   ]
 }
