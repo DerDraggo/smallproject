@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-29 11:39 UTC",
+  "last_scan": "2026-12-29 19:07 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,44 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.china-gadgets.de/?p=445727",
+      "title": "96 GB Grafikspeicher! China-GPU Moore Threads MTT S180 fordert Nvidia RTX 5090 heraus",
+      "link": "https://www.china-gadgets.de/moore-threads-mtt-s180-96-gb-gpu-ki-gaming/",
+      "source": "China-Gadgets",
+      "merchant": "",
+      "category": "GPU",
+      "price": null,
+      "unit_metric": "",
+      "specs": [
+        "🟢 NVIDIA CUDA"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 29 Dec 2026 18:00:23 +0000",
+      "pub_ts": 1798567223,
+      "seen_at": "2026-12-29 19:07 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/synology-diskstation-ds225-nas-server-mit-2x-14-tb-hdd-2903443",
+      "title": "Synology DiskStation DS225+ NAS Server mit 2x 14 TB HDD",
+      "link": "https://www.mydealz.de/deals/synology-diskstation-ds225-nas-server-mit-2x-14-tb-hdd-2903443?utm_source=rss&utm_medium=rss&utm_campaign=group-festplatten&utm_content=synology-diskstation-ds225-nas-server-mit-2x-14-tb-hdd-2903443",
+      "source": "MyDealz Festplatten",
+      "merchant": "easy tecs",
+      "category": "HDD",
+      "price": 1170.84,
+      "unit_metric": "83.63 €/TB (14 TB)",
+      "specs": [
+        "🏪 easy tecs",
+        "💾 14 TB",
+        "🏭 NAS/Enterprise"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Tue, 29 Dec 2026 13:03:22 +0100",
+      "pub_ts": 1798545802,
+      "seen_at": "2026-12-29 19:07 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/galaxus-asus-rog-maximus-z890-hero-gaming-mainboard-intel-lga-1851-ddr5-wi-fi-7-6x-m2-2x-thunderbolt-4-2903354",
       "title": "138° - [Galaxus] ASUS ROG Maximus Z890 Hero Gaming-Mainboard, Intel LGA 1851, DDR5, Wi-Fi 7, 6x M.2, 2x Thunderbolt 4",
@@ -1180,44 +1218,6 @@
       "published": "Tue, 22 Dec 2026 22:20:16 +0100",
       "pub_ts": 1797974416,
       "seen_at": "2026-12-22 22:15 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-h610m-s2h-v3-intel-1700-motherboard-matx-3200mhz-ddr4-1xpcie-30-m2-gbe-lan-usb-32-gen-1-2900283",
-      "title": "GIGABYTE H610M S2H V3 Intel-1700 Motherboard (mATX, 3200MHz DDR4, 1xPCIe 3,0 m.2, GbE LAN, USB 3.2 Gen 1)",
-      "link": "https://www.mydealz.de/deals/gigabyte-h610m-s2h-v3-intel-1700-motherboard-matx-3200mhz-ddr4-1xpcie-30-m2-gbe-lan-usb-32-gen-1-2900283?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gigabyte-h610m-s2h-v3-intel-1700-motherboard-matx-3200mhz-ddr4-1xpcie-30-m2-gbe-lan-usb-32-gen-1-2900283",
-      "source": "MyDealz Neu",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 45.04,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR4",
-        "⏱️ 3200 MHz"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 22 Dec 2026 17:45:07 +0100",
-      "pub_ts": 1797957907,
-      "seen_at": "2026-12-22 17:20 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/ecovacs-deebot-x11-pro-omni-weiss-saug-wischroboter-19500-pa-ozmo-roller-20-all-in-one-fur-399-eur-inkl-versand-joybuy-app-394-eur-2900267",
-      "title": "Ecovacs DEEBOT X11 Pro Omni Weiß Saugroboter mit Wischfunktion + AIO-Station, 19.500 Pa, OZMO Roller 2.0 für 399€ [Joybuy, App 394€]",
-      "link": "https://www.mydealz.de/deals/ecovacs-deebot-x11-pro-omni-weiss-saug-wischroboter-19500-pa-ozmo-roller-20-all-in-one-fur-399-eur-inkl-versand-joybuy-app-394-eur-2900267?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ecovacs-deebot-x11-pro-omni-weiss-saug-wischroboter-19500-pa-ozmo-roller-20-all-in-one-fur-399-eur-inkl-versand-joybuy-app-394-eur-2900267",
-      "source": "MyDealz Neu",
-      "merchant": "Joybuy",
-      "category": "SSD",
-      "price": 399.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Tue, 22 Dec 2026 17:04:56 +0100",
-      "pub_ts": 1797955496,
-      "seen_at": "2026-12-22 17:20 UTC"
     }
   ]
 }
