@@ -1,12 +1,186 @@
 {
-  "last_scan": "2026-12-30 15:23 UTC",
+  "last_scan": "2026-12-30 21:31 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/apple-macbook-air-15-2025-m4-16-gb-ram-256-gb-ssd-mw1l3zea-mitternacht-intl-english-tastaturlayout-2904304",
+      "title": "Apple MacBook Air 15\" (2025) M4 – 16 GB RAM, 256 GB SSD, MW1L3ZE/A Mitternacht Intl English Tastaturlayout",
+      "link": "https://www.mydealz.de/deals/apple-macbook-air-15-2025-m4-16-gb-ram-256-gb-ssd-mw1l3zea-mitternacht-intl-english-tastaturlayout-2904304?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apple-macbook-air-15-2025-m4-16-gb-ram-256-gb-ssd-mw1l3zea-mitternacht-intl-english-tastaturlayout-2904304",
+      "source": "MyDealz Neu",
+      "merchant": "DealClub",
+      "category": "SSD",
+      "price": 899.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 DealClub"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 22:26:53 +0100",
+      "pub_ts": 1798666013,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/asrock-b760m-pro-rs-ddr5-mainboard-lga1700-matx-4x-ddr5-3x-m2-pcie-50-x16-25-gbit-lan-bei-mindstar-versandkostenfrei-2904156",
+      "title": "122° - ASRock B760M Pro RS DDR5 Mainboard (LGA1700, mATX, 4x DDR5, 3x M.2, PCIe 5.0 x16, 2,5-Gbit-LAN) bei MindStar versandkostenfrei",
+      "link": "https://www.mydealz.de/deals/asrock-b760m-pro-rs-ddr5-mainboard-lga1700-matx-4x-ddr5-3x-m2-pcie-50-x16-25-gbit-lan-bei-mindstar-versandkostenfrei-2904156?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=asrock-b760m-pro-rs-ddr5-mainboard-lga1700-matx-4x-ddr5-3x-m2-pcie-50-x16-25-gbit-lan-bei-mindstar-versandkostenfrei-2904156",
+      "source": "MyDealz Hot",
+      "merchant": "Mindfactory",
+      "category": "RAM",
+      "price": 89.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Mindfactory",
+        "⚡ DDR5"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: mindstar",
+      "published": "Wed, 30 Dec 2026 21:44:29 +0100",
+      "pub_ts": 1798663469,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/gskill-aegis-16-gb-ddr4-3000-ram-arbeitsspeicher-1x16-gb-dimm-cl16-f4-3000c16s-16gisb-bei-mindstar-versandkostenfrei-2904256",
+      "title": "217° - G.Skill Aegis 16 GB DDR4-3000 RAM / Arbeitsspeicher (1x16 GB, DIMM, CL16, F4-3000C16S-16GISB) bei MindStar versandkostenfrei",
+      "link": "https://www.mydealz.de/deals/gskill-aegis-16-gb-ddr4-3000-ram-arbeitsspeicher-1x16-gb-dimm-cl16-f4-3000c16s-16gisb-bei-mindstar-versandkostenfrei-2904256?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gskill-aegis-16-gb-ddr4-3000-ram-arbeitsspeicher-1x16-gb-dimm-cl16-f4-3000c16s-16gisb-bei-mindstar-versandkostenfrei-2904256",
+      "source": "MyDealz Hot",
+      "merchant": "Mindfactory",
+      "category": "RAM",
+      "price": 99.0,
+      "unit_metric": "6.19 €/GB (16 GB)",
+      "specs": [
+        "🏪 Mindfactory",
+        "🧠 16 GB",
+        "⚡ DDR4",
+        "CL16"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: mindstar",
+      "published": "Wed, 30 Dec 2026 21:34:01 +0100",
+      "pub_ts": 1798662841,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-macbook-pro-14-2025-m516512-gb-10c-cpu-10c-gpu-silver-mde44da-2904186",
+      "title": "Apple MacBook Pro 14\" 2025 M5/16/512 GB 10C CPU 10C GPU Silver MDE44D/A",
+      "link": "https://www.mydealz.de/deals/apple-macbook-pro-14-2025-m516512-gb-10c-cpu-10c-gpu-silver-mde44da-2904186?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=apple-macbook-pro-14-2025-m516512-gb-10c-cpu-10c-gpu-silver-mde44da-2904186",
+      "source": "MyDealz Elektronik",
+      "merchant": "Cyberport",
+      "category": "SSD",
+      "price": 1431.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Cyberport"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 18:35:31 +0100",
+      "pub_ts": 1798652131,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/corsair-vengeance-rgb-pro-sl-16gb-kit-ddr4-3200-cl16-arbeitsspeicher-fur-13689-eur-inkl-versand-idealo-ab-18683-eur-alza-2904184",
+      "title": "Corsair Vengeance RGB PRO SL 16GB Kit DDR4-3200 CL16 Arbeitsspeicher für 136,89 € inkl. Versand (idealo ab 186,83 €) – alza",
+      "link": "https://www.mydealz.de/deals/corsair-vengeance-rgb-pro-sl-16gb-kit-ddr4-3200-cl16-arbeitsspeicher-fur-13689-eur-inkl-versand-idealo-ab-18683-eur-alza-2904184?utm_source=rss&utm_medium=rss&utm_campaign=group-arbeitsspeicher&utm_content=corsair-vengeance-rgb-pro-sl-16gb-kit-ddr4-3200-cl16-arbeitsspeicher-fur-13689-eur-inkl-versand-idealo-ab-18683-eur-alza-2904184",
+      "source": "MyDealz Arbeitsspeicher",
+      "merchant": "Alza",
+      "category": "RAM",
+      "price": 136.89,
+      "unit_metric": "8.56 €/GB (16 GB)",
+      "specs": [
+        "🏪 Alza",
+        "🧠 16 GB",
+        "⚡ DDR4",
+        "⏱️ 3200 MHz",
+        "CL16"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 18:31:07 +0100",
+      "pub_ts": 1798651867,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161",
+      "title": "HP ProDesk 405 G6 Mini PC - AMD Ryzen 3 4300GE, 8GB RAM aufrüstbar, 256GB NVMe SSD, 2x DP + HDMI, Win 11 Pro - refurbished Office-PC",
+      "link": "https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161",
+      "source": "MyDealz Mini-PC",
+      "merchant": "eBay",
+      "category": "MINI-PC",
+      "price": 170.95,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "🧠 I5-10500T",
+        "⚡ 8 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Wed, 30 Dec 2026 17:47:22 +0100",
+      "pub_ts": 1798649242,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-refurbished-15-macbook-air-mit-apple-m4-chip-10core-cpu-und-10core-gpu-mitternacht-2904155",
+      "title": "Apple Refurbished 15\" MacBook Air mit Apple M4 Chip, 10‑Core CPU und 10‑Core GPU - Mitternacht",
+      "link": "https://www.mydealz.de/deals/apple-refurbished-15-macbook-air-mit-apple-m4-chip-10core-cpu-und-10core-gpu-mitternacht-2904155?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=apple-refurbished-15-macbook-air-mit-apple-m4-chip-10core-cpu-und-10core-gpu-mitternacht-2904155",
+      "source": "MyDealz Elektronik",
+      "merchant": "Apple Store",
+      "category": "SSD",
+      "price": 1149.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Apple Store"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 17:40:07 +0100",
+      "pub_ts": 1798648807,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-macbook-air-153-zoll-apple-m4-16-gb-512-gb-2904152",
+      "title": "APPLE MacBook Air 15,3 Zoll - Apple M4 - 16 GB - 512 GB",
+      "link": "https://www.mydealz.de/deals/apple-macbook-air-153-zoll-apple-m4-16-gb-512-gb-2904152?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=apple-macbook-air-153-zoll-apple-m4-16-gb-512-gb-2904152",
+      "source": "MyDealz Elektronik",
+      "merchant": "MediaMarkt",
+      "category": "SSD",
+      "price": 1279.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 17:36:49 +0100",
+      "pub_ts": 1798648609,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/amazon-warehouse-sapphire-radeon-rx-9070-xt-pulse-16gb-2904109",
+      "title": "(Amazon Warehouse) Sapphire Radeon RX 9070 XT Pulse 16gb",
+      "link": "https://www.mydealz.de/deals/amazon-warehouse-sapphire-radeon-rx-9070-xt-pulse-16gb-2904109?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=amazon-warehouse-sapphire-radeon-rx-9070-xt-pulse-16gb-2904109",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "Amazon",
+      "category": "GPU",
+      "price": 1025.22,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "🎮 16 GB VRAM",
+        "🔴 AMD Radeon"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: warehouse",
+      "published": "Wed, 30 Dec 2026 16:43:21 +0100",
+      "pub_ts": 1798645401,
+      "seen_at": "2026-12-30 21:31 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/asus-prime-b365m-ccsm-intel-b365-micro-atx-mainboard-lga-1151-89-gen-6x-sata-2x-m2-4x-ddr4-diy-nas-home-server-gebraucht-2904062",
       "title": "ASUS PRIME B365M-C/CSM Intel B365 Micro-ATX Mainboard - LGA 1151 8./9. Gen, 6x SATA, 2x M.2, 4x DDR4 - DIY-NAS / Home-Server - gebraucht",
@@ -1004,43 +1178,6 @@
       "published": "Thu, 24 Dec 2026 00:06:47 +0100",
       "pub_ts": 1798067207,
       "seen_at": "2026-12-24 01:53 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/nbb-paypal-150-eur-sofortrabatt-auf-24-notebooks-samsung-galaxy-book6-349-eur-acer-swift-lite-16-30799-eur-hp-acer-lenovo-uvm-2900943",
-      "title": "[NBB / PayPal] 150 € Sofortrabatt auf 24 Notebooks | Samsung Galaxy Book6 349 € | Acer Swift Lite 16 307,99 € | HP, Acer, Lenovo uvm.",
-      "link": "https://www.mydealz.de/deals/nbb-paypal-150-eur-sofortrabatt-auf-24-notebooks-samsung-galaxy-book6-349-eur-acer-swift-lite-16-30799-eur-hp-acer-lenovo-uvm-2900943?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nbb-paypal-150-eur-sofortrabatt-auf-24-notebooks-samsung-galaxy-book6-349-eur-acer-swift-lite-16-30799-eur-hp-acer-lenovo-uvm-2900943",
-      "source": "MyDealz Neu",
-      "merchant": "NBB / PayPal",
-      "category": "SSD",
-      "price": 150.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 NBB / PayPal"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 23 Dec 2026 22:29:30 +0100",
-      "pub_ts": 1798061370,
-      "seen_at": "2026-12-23 21:34 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/nbb-paypal-apple-ipad-air-11-2026-m4-12-gb-ram-wifi-128-gb-fur-609-eur-256-gb-fur-709-eur-2900920",
-      "title": "[NBB / PayPal] Apple iPad Air 11” (2026) M4, 12 GB RAM, WiFi, 128 GB für 609 € / 256 GB für 709 €",
-      "link": "https://www.mydealz.de/deals/nbb-paypal-apple-ipad-air-11-2026-m4-12-gb-ram-wifi-128-gb-fur-609-eur-256-gb-fur-709-eur-2900920?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nbb-paypal-apple-ipad-air-11-2026-m4-12-gb-ram-wifi-128-gb-fur-609-eur-256-gb-fur-709-eur-2900920",
-      "source": "MyDealz Neu",
-      "merchant": "notebooksbilliger",
-      "category": "RAM",
-      "price": 609.0,
-      "unit_metric": "4.76 €/GB (128 GB)",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "🧠 128 GB"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 23 Dec 2026 21:23:16 +0100",
-      "pub_ts": 1798057396,
-      "seen_at": "2026-12-23 21:34 UTC"
     }
   ]
 }
