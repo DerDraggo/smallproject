@@ -1,9 +1,9 @@
 {
-  "last_scan": "2026-12-30 00:32 UTC",
+  "last_scan": "2026-12-30 07:16 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
+    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
@@ -1160,44 +1160,6 @@
       "reason": "Aktueller Treffer",
       "published": "Wed, 23 Dec 2026 09:25:17 +0100",
       "pub_ts": 1798014317,
-      "seen_at": "2026-12-23 09:05 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
-      "title": "HP OMEN 35L GT16-0973nd Gaming-PC (Intel Core Ultra 7 265F, RTX 5070 Ti 16 GB, 32 GB DDR5, 2 TB NVMe SSD, Wi-Fi 7, Win 11)",
-      "link": "https://www.mydealz.de/deals/hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=hp-omen-35l-gt16-0973nd-gaming-pc-intel-core-ultra-7-265f-rtx-5070-ti-16-gb-32-gb-ddr5-2-tb-nvme-ssd-wi-fi-7-win-11-2896309",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "Coolblue",
-      "category": "PREBUILT",
-      "price": 2699.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Coolblue",
-        "🧠 ULTRA 7 265F",
-        "🎮 RTX 5070 TI",
-        "⚡ 32 GB RAM",
-        "💾 2 TB SSD"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 23 Dec 2026 07:27:27 +0100",
-      "pub_ts": 1798007247,
-      "seen_at": "2026-12-23 09:05 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435",
-      "title": "Abelssoft bietet noch immer einige Programme im Winter Sale an (3 Produkte für 10 Euro)",
-      "link": "https://www.mydealz.de/deals/abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=abelssoft-bietet-noch-immer-einige-programme-im-winter-sale-an-2900435",
-      "source": "MyDealz Elektronik",
-      "merchant": "",
-      "category": "HDD",
-      "price": 10.0,
-      "unit_metric": "",
-      "specs": [],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Wed, 23 Dec 2026 05:59:20 +0100",
-      "pub_ts": 1798001960,
       "seen_at": "2026-12-23 09:05 UTC"
     }
   ]
