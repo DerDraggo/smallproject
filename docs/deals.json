@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-30 21:31 UTC",
+  "last_scan": "2026-12-31 01:55 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,82 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
+      "title": "353° - [1.898,21€ eff.] AMD Ryzen Threadripper PRO 7975WX Boxed (32C/64T, 4.00-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
+      "link": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
+      "source": "MyDealz Hot",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 1999.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 23:32:14 +0100",
+      "pub_ts": 1798669934,
+      "seen_at": "2026-12-31 01:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
+      "title": "682° - [1.993,17€ eff.] AMD Ryzen Threadripper PRO 7985WX Boxed (64C/128T, 3.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
+      "link": "https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768",
+      "source": "MyDealz Hot",
+      "merchant": "Joybuy",
+      "category": "RAM",
+      "price": 2099.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Joybuy",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 23:22:24 +0100",
+      "pub_ts": 1798669344,
+      "seen_at": "2026-12-31 01:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/apple-macbook-pro-14-m3-pro-18-gb-ram-512-gb-ssd-space-schwarz-zustand-exzellent-2904327",
+      "title": "Apple MacBook Pro 14\" M3 Pro 18 GB RAM 512 GB SSD space schwarz (Zustand: Exzellent)",
+      "link": "https://www.mydealz.de/deals/apple-macbook-pro-14-m3-pro-18-gb-ram-512-gb-ssd-space-schwarz-zustand-exzellent-2904327?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=apple-macbook-pro-14-m3-pro-18-gb-ram-512-gb-ssd-space-schwarz-zustand-exzellent-2904327",
+      "source": "MyDealz Elektronik",
+      "merchant": "reBuy",
+      "category": "SSD",
+      "price": 1441.63,
+      "unit_metric": "",
+      "specs": [
+        "🏪 reBuy"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 23:12:51 +0100",
+      "pub_ts": 1798668771,
+      "seen_at": "2026-12-31 01:55 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cb-hp-omnidesk-m02-0770ng-2904309",
+      "title": "(CB) HP OmniDesk M02-0770ng (Preis über CB Anmelden sonst 999,01€)",
+      "link": "https://www.mydealz.de/deals/cb-hp-omnidesk-m02-0770ng-2904309?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=cb-hp-omnidesk-m02-0770ng-2904309",
+      "source": "MyDealz Elektronik",
+      "merchant": "HP",
+      "category": "RAM",
+      "price": 949.05,
+      "unit_metric": "",
+      "specs": [
+        "🏪 HP",
+        "⚡ DDR5",
+        "⏱️ 5200 MHz"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Wed, 30 Dec 2026 22:32:29 +0100",
+      "pub_ts": 1798666349,
+      "seen_at": "2026-12-31 01:55 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/apple-macbook-air-15-2025-m4-16-gb-ram-256-gb-ssd-mw1l3zea-mitternacht-intl-english-tastaturlayout-2904304",
       "title": "Apple MacBook Air 15\" (2025) M4 – 16 GB RAM, 256 GB SSD, MW1L3ZE/A Mitternacht Intl English Tastaturlayout",
@@ -1105,79 +1181,6 @@
       "published": "Thu, 24 Dec 2026 07:52:23 +0100",
       "pub_ts": 1798095143,
       "seen_at": "2026-12-24 08:03 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974",
-      "title": "SAMSUNG Galaxy Book6 Pro EE 16 Zoll Touch Laptop Intel Core Ultra 5 325 16 GB RAM 512 GB SSD",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=samsung-galaxy-book6-pro-ee-16-zoll-touch-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900974",
-      "source": "MyDealz Neu",
-      "merchant": "computeruniverse",
-      "category": "SSD",
-      "price": 1349.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 computeruniverse"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 00:21:32 +0100",
-      "pub_ts": 1798068092,
-      "seen_at": "2026-12-24 01:53 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971",
-      "title": "Acer Aspire Lite 15 (AL15-53P-57PT) 15,6\" Full-HD, IPS, Intel i5-120U, 8GB RAM, 512GB SS",
-      "link": "https://www.mydealz.de/deals/acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=acer-aspire-lite-15-al15-53p-57pt-156-full-hd-ips-intel-i5-120u-8gb-ram-512gb-ss-2900971",
-      "source": "MyDealz Neu",
-      "merchant": "notebooksbilliger",
-      "category": "RAM",
-      "price": 457.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 notebooksbilliger",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 00:15:36 +0100",
-      "pub_ts": 1798067736,
-      "seen_at": "2026-12-24 01:53 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969",
-      "title": "SAMSUNG Galaxy Book6 16 Zoll Laptop Intel Core Ultra 5 325 16 GB RAM 512 GB SSD",
-      "link": "https://www.mydealz.de/deals/samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=samsung-galaxy-book6-16-zoll-laptop-intel-core-ultra-5-325-16-gb-ram-512-gb-ssd-2900969",
-      "source": "MyDealz Elektronik",
-      "merchant": "computeruniverse",
-      "category": "SSD",
-      "price": 805.99,
-      "unit_metric": "",
-      "specs": [
-        "🏪 computeruniverse"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 00:10:49 +0100",
-      "pub_ts": 1798067449,
-      "seen_at": "2026-12-24 01:53 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967",
-      "title": "Dell Pro Essential 15 PV15265 AMD Ryzen 5 220 Notebook 39,6 cm (15,6\") 16GB RAM, 512GB SSD, Full HD",
-      "link": "https://www.mydealz.de/deals/dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=dell-pro-essential-15-pv15265-amd-ryzen-5-220-notebook-396-cm-156-16gb-ram-512gb-ssd-full-hd-2900967",
-      "source": "MyDealz Elektronik",
-      "merchant": "Playox",
-      "category": "SSD",
-      "price": 704.98,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Playox"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 00:06:47 +0100",
-      "pub_ts": 1798067207,
-      "seen_at": "2026-12-24 01:53 UTC"
     }
   ]
 }
