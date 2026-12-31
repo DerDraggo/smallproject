@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-31 08:51 UTC",
+  "last_scan": "2026-12-31 16:54 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,79 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/microsoft-surface-pro-9-windows-tablet-pc-mit-de-tastatur-slim-pen-2-13-120hz-intel-i7-1265u-16gb-ram-256gb-ssd-refurbished-2904681",
+      "title": "116° - Microsoft Surface Pro 9, Windows Tablet PC mit DE-Tastatur + Slim Pen 2, 13\" 120Hz, Intel i7-1265U, 16GB RAM, 256GB SSD - refurbished",
+      "link": "https://www.mydealz.de/deals/microsoft-surface-pro-9-windows-tablet-pc-mit-de-tastatur-slim-pen-2-13-120hz-intel-i7-1265u-16gb-ram-256gb-ssd-refurbished-2904681?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=microsoft-surface-pro-9-windows-tablet-pc-mit-de-tastatur-slim-pen-2-13-120hz-intel-i7-1265u-16gb-ram-256gb-ssd-refurbished-2904681",
+      "source": "MyDealz Hot",
+      "merchant": "eBay",
+      "category": "SSD",
+      "price": 589.9,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 31 Dec 2026 17:50:09 +0100",
+      "pub_ts": 1798735809,
+      "seen_at": "2026-12-31 16:54 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/msi-pro-h610m-e-ddr5-mainboard-lga1700-matx-m2-pcie-40-x16-bei-mindstar-versandkostenfrei-2904677",
+      "title": "MSI PRO H610M-E DDR5 Mainboard (LGA1700, mATX, M.2, PCIe 4.0 x16) bei MindStar versandkostenfrei",
+      "link": "https://www.mydealz.de/deals/msi-pro-h610m-e-ddr5-mainboard-lga1700-matx-m2-pcie-40-x16-bei-mindstar-versandkostenfrei-2904677?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=msi-pro-h610m-e-ddr5-mainboard-lga1700-matx-m2-pcie-40-x16-bei-mindstar-versandkostenfrei-2904677",
+      "source": "MyDealz Neu",
+      "merchant": "Mindfactory",
+      "category": "RAM",
+      "price": 35.0,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Mindfactory",
+        "⚡ DDR5"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: mindstar",
+      "published": "Thu, 31 Dec 2026 17:16:22 +0100",
+      "pub_ts": 1798733782,
+      "seen_at": "2026-12-31 16:54 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/lexar-m7-gen4-2-tb-nvme-ssd-m2-2280-pcie-40-x4-bis-7400-mbs-lesend-2904659",
+      "title": "Lexar M7 Gen4 2 TB – NVMe-SSD, M.2 2280, PCIe 4.0 x4, bis 7.400 MB/s lesend",
+      "link": "https://www.mydealz.de/deals/lexar-m7-gen4-2-tb-nvme-ssd-m2-2280-pcie-40-x4-bis-7400-mbs-lesend-2904659?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lexar-m7-gen4-2-tb-nvme-ssd-m2-2280-pcie-40-x4-bis-7400-mbs-lesend-2904659",
+      "source": "MyDealz Neu",
+      "merchant": "",
+      "category": "SSD",
+      "price": 261.99,
+      "unit_metric": "131.00 €/TB (2 TB)",
+      "specs": [
+        "💾 2 TB",
+        "🔌 Intern M.2 NVMe",
+        "⚡ PCIe 4.0"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 31 Dec 2026 16:25:40 +0100",
+      "pub_ts": 1798730740,
+      "seen_at": "2026-12-31 16:54 UTC"
+    },
+    {
+      "id": "https://www.china-gadgets.de/?p=445767",
+      "title": "Schluss mit Frickelei: Der offizielle Home Assistant Installer 1.0 ist da!",
+      "link": "https://www.china-gadgets.de/home-assistant-installer-1-0-offiziell-veroeffentlicht/",
+      "source": "China-Gadgets",
+      "merchant": "",
+      "category": "MINI-PC",
+      "price": null,
+      "unit_metric": "",
+      "specs": [],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Thu, 31 Dec 2026 10:00:38 +0000",
+      "pub_ts": 1798711238,
+      "seen_at": "2026-12-31 16:54 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730",
       "title": "353° - [1.898,21€ eff.] AMD Ryzen Threadripper PRO 7975WX Boxed (32C/64T, 4.00-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback",
@@ -1053,95 +1126,6 @@
       "published": "Thu, 24 Dec 2026 20:40:29 +0100",
       "pub_ts": 1798141229,
       "seen_at": "2026-12-24 20:51 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/minisforum-minisforumpceu-bd775i-se-itx-mainboard-mit-cpu-ryzen-7-7745hx-8-kerne-sodimm-ddr5-5200-2901294",
-      "title": "MINISFORUM (minisforumpc.eu) - BD775i SE ITX Mainboard mit CPU - Ryzen 7 7745HX, 8-Kerne, SODIMM DDR5-5200, Kühler",
-      "link": "https://www.mydealz.de/deals/minisforum-minisforumpceu-bd775i-se-itx-mainboard-mit-cpu-ryzen-7-7745hx-8-kerne-sodimm-ddr5-5200-2901294?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=minisforum-minisforumpceu-bd775i-se-itx-mainboard-mit-cpu-ryzen-7-7745hx-8-kerne-sodimm-ddr5-5200-2901294",
-      "source": "MyDealz Elektronik",
-      "merchant": "Minisforum EU",
-      "category": "MINI-PC",
-      "price": 219.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Minisforum EU",
-        "🧠 RYZEN 7 7745HX"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 17:06:07 +0100",
-      "pub_ts": 1798128367,
-      "seen_at": "2026-12-24 20:51 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/apple-imac-m6-grun-mh084da-2901223",
-      "title": "111° - Apple iMac M6 grün MH084D/A",
-      "link": "https://www.mydealz.de/deals/apple-imac-m6-grun-mh084da-2901223?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=apple-imac-m6-grun-mh084da-2901223",
-      "source": "MyDealz Hot",
-      "merchant": "notebooksbilliger",
-      "category": "SSD",
-      "price": 1399.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 notebooksbilliger"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 16:20:04 +0100",
-      "pub_ts": 1798125604,
-      "seen_at": "2026-12-24 15:39 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246",
-      "title": "Microsoft Surface 13-Zoll | Snapdragon X Plus | 16GB RAM | 512GB SSD | Windows 11",
-      "link": "https://www.mydealz.de/deals/microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=microsoft-surface-13-zoll-snapdragon-x-plus-16gb-ram-512gb-ssd-windows-11-2901246",
-      "source": "MyDealz Elektronik",
-      "merchant": "Amazon",
-      "category": "SSD",
-      "price": 849.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Amazon"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 14:58:47 +0100",
-      "pub_ts": 1798120727,
-      "seen_at": "2026-12-24 15:39 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204",
-      "title": "Shining3D Einstar Vega 3D-Scanner (0,05 mm Auflösung, 48 MP, Standalone mit 32 GB RAM und 512 GB SSD, 535 g)",
-      "link": "https://www.mydealz.de/deals/shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=shining3d-einstar-vega-3d-scanner-005-mm-auflosung-48-mp-standalone-mit-32-gb-ram-und-512-gb-ssd-535-g-2901204",
-      "source": "MyDealz Elektronik",
-      "merchant": "voelkner",
-      "category": "SSD",
-      "price": 1558.33,
-      "unit_metric": "",
-      "specs": [
-        "🏪 voelkner"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 13:19:12 +0100",
-      "pub_ts": 1798114752,
-      "seen_at": "2026-12-24 15:39 UTC"
-    },
-    {
-      "id": "https://www.china-gadgets.de/?p=444842",
-      "title": "Mein Weihnachts-Wunschzettel 2026: Warum der Mini-PC ACEMAGIC F9A (Ryzen 395+, 128 GB) darauf landet",
-      "link": "https://www.china-gadgets.de/acemagic-f9a-ryzen-ai-max-395-128gb-wunschzettel/",
-      "source": "China-Gadgets",
-      "merchant": "",
-      "category": "MINI-PC",
-      "price": null,
-      "unit_metric": "",
-      "specs": [],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 12:00:27 +0000",
-      "pub_ts": 1798113627,
-      "seen_at": "2026-12-24 15:39 UTC"
     }
   ]
 }
