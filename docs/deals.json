@@ -1,9 +1,9 @@
 {
-  "last_scan": "2026-12-31 01:55 UTC",
+  "last_scan": "2026-12-31 08:51 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
-    "Schnaeppchenfuchs: HTTP Error 403: Forbidden",
+    "Schnaeppchenfuchs: HTTP Error 404: Not Found",
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
@@ -1142,45 +1142,6 @@
       "published": "Thu, 24 Dec 2026 12:00:27 +0000",
       "pub_ts": 1798113627,
       "seen_at": "2026-12-24 15:39 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047",
-      "title": "276° - Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware",
-      "link": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047",
-      "source": "MyDealz Hot",
-      "merchant": "Hardware Online Shop",
-      "category": "MINI-PC",
-      "price": 119.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Hardware Online Shop",
-        "⚡ 8 GB RAM"
-      ],
-      "is_insane": 1,
-      "reason": "Mini-PC <= 190€",
-      "published": "Thu, 24 Dec 2026 08:16:56 +0100",
-      "pub_ts": 1798096616,
-      "seen_at": "2026-12-24 08:03 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046",
-      "title": "Corsair Vengeance LPX DDR4 RAM 32GB (2x16GB)",
-      "link": "https://www.mydealz.de/deals/corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=corsair-vengeance-lpx-ddr4-ram-32gb-2x16gb-2901046",
-      "source": "MyDealz Neu",
-      "merchant": "Amazon",
-      "category": "RAM",
-      "price": 259.99,
-      "unit_metric": "8.12 €/GB (32 GB)",
-      "specs": [
-        "🏪 Amazon",
-        "🧠 32 GB",
-        "⚡ DDR4"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Thu, 24 Dec 2026 07:52:23 +0100",
-      "pub_ts": 1798095143,
-      "seen_at": "2026-12-24 08:03 UTC"
     }
   ]
 }
