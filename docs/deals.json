@@ -1,5 +1,5 @@
 {
-  "last_scan": "2027-01-01 10:47 UTC",
+  "last_scan": "2027-01-01 18:39 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,163 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/patriot-p400-lite-2-tb-ssd-m2-nvme-ssd-pcie-40-x4-2280-35002700-mbs-bei-mindstar-versandkostenfrei-2905171",
+      "title": "101° - Patriot P400 Lite 2 TB SSD / M.2 NVMe SSD (PCIe 4.0 x4, 2280, 3.500/2.700 MB/s) bei MindStar versandkostenfrei",
+      "link": "https://www.mydealz.de/deals/patriot-p400-lite-2-tb-ssd-m2-nvme-ssd-pcie-40-x4-2280-35002700-mbs-bei-mindstar-versandkostenfrei-2905171?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=patriot-p400-lite-2-tb-ssd-m2-nvme-ssd-pcie-40-x4-2280-35002700-mbs-bei-mindstar-versandkostenfrei-2905171",
+      "source": "MyDealz Hot",
+      "merchant": "Mindfactory",
+      "category": "SSD",
+      "price": 249.0,
+      "unit_metric": "124.50 €/TB (2 TB)",
+      "specs": [
+        "🏪 Mindfactory",
+        "💾 2 TB",
+        "🔌 Intern M.2 NVMe",
+        "⚡ PCIe 4.0"
+      ],
+      "is_insane": 1,
+      "reason": "Keyword: mindstar",
+      "published": "Fri, 01 Jan 2027 19:35:19 +0100",
+      "pub_ts": 1798828519,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/mymediamarkt-asus-rog-xbox-ally-x-ryzen-ai-z2-extreme-24-gb-ram-1-tb-ssd-7-fhd-120-hz-80-wh-2905279",
+      "title": "[myMediaMarkt] ASUS ROG Xbox Ally X | Ryzen AI Z2 Extreme | 24 GB RAM | 1 TB SSD | 7″ FHD 120 Hz | 80 Wh",
+      "link": "https://www.mydealz.de/deals/mymediamarkt-asus-rog-xbox-ally-x-ryzen-ai-z2-extreme-24-gb-ram-1-tb-ssd-7-fhd-120-hz-80-wh-2905279?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mymediamarkt-asus-rog-xbox-ally-x-ryzen-ai-z2-extreme-24-gb-ram-1-tb-ssd-7-fhd-120-hz-80-wh-2905279",
+      "source": "MyDealz Neu",
+      "merchant": "MediaMarkt",
+      "category": "RAM",
+      "price": 839.5,
+      "unit_metric": "34.98 €/GB (24 GB)",
+      "specs": [
+        "🏪 MediaMarkt",
+        "🧠 24 GB",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 19:15:47 +0100",
+      "pub_ts": 1798827347,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/dell-latitude-7440-14-laptop-ab-563eur-qhd-touch-1610-intel-i5-1335u1345u-16gb-ram-512gb-ssd-2x-usb-c-tb4-refurbished-2905236",
+      "title": "194° - Dell Latitude 7440, 14\" Laptop ab 563€ - QHD+ Touch, 16:10, Intel i5-1335U/1345U, 16GB RAM, 512GB SSD, 2x USB-C TB4 - refurbished",
+      "link": "https://www.mydealz.de/deals/dell-latitude-7440-14-laptop-ab-563eur-qhd-touch-1610-intel-i5-1335u1345u-16gb-ram-512gb-ssd-2x-usb-c-tb4-refurbished-2905236?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dell-latitude-7440-14-laptop-ab-563eur-qhd-touch-1610-intel-i5-1335u1345u-16gb-ram-512gb-ssd-2x-usb-c-tb4-refurbished-2905236",
+      "source": "MyDealz Hot",
+      "merchant": "eBay",
+      "category": "SSD",
+      "price": 563.47,
+      "unit_metric": "",
+      "specs": [
+        "🏪 eBay",
+        "📦 Extern USB"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 18:37:08 +0100",
+      "pub_ts": 1798825028,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/patriot-p300-2-tb-m2-nvme-ssd-fur-21789eur-inkl-versand-gunstige-zweitplatte-kein-tempowunder-21001650-mbs-pcie-30-tlc-2905212",
+      "title": "Patriot P300 2 TB M.2 NVMe SSD für 217,89€ inkl. Versand | günstige Zweitplatte, kein Tempowunder (2.100/1.650 MB/s, PCIe 3.0, TLC)",
+      "link": "https://www.mydealz.de/deals/patriot-p300-2-tb-m2-nvme-ssd-fur-21789eur-inkl-versand-gunstige-zweitplatte-kein-tempowunder-21001650-mbs-pcie-30-tlc-2905212?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=patriot-p300-2-tb-m2-nvme-ssd-fur-21789eur-inkl-versand-gunstige-zweitplatte-kein-tempowunder-21001650-mbs-pcie-30-tlc-2905212",
+      "source": "MyDealz SSD",
+      "merchant": "Alternate",
+      "category": "SSD",
+      "price": 217.89,
+      "unit_metric": "108.94 €/TB (2 TB)",
+      "specs": [
+        "🏪 Alternate",
+        "💾 2 TB",
+        "🔌 Intern M.2 NVMe"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 17:41:17 +0100",
+      "pub_ts": 1798821677,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/cb-beyerdynamic-new-year-sale-15-extra-rabatt-auf-reduzierte-kopfhorer-z-b-dt-900-pro-x-limited-black-edition-fur-17765-eur-2905202",
+      "title": "[CB] beyerdynamic New Year Sale + 15 % Extra-Rabatt auf reduzierte Kopfhörer – z. B. DT 900 PRO X Limited Black Edition für 177,65 €",
+      "link": "https://www.mydealz.de/deals/cb-beyerdynamic-new-year-sale-15-extra-rabatt-auf-reduzierte-kopfhorer-z-b-dt-900-pro-x-limited-black-edition-fur-17765-eur-2905202?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=cb-beyerdynamic-new-year-sale-15-extra-rabatt-auf-reduzierte-kopfhorer-z-b-dt-900-pro-x-limited-black-edition-fur-17765-eur-2905202",
+      "source": "MyDealz Elektronik",
+      "merchant": "beyerdynamic",
+      "category": "SSD",
+      "price": 177.65,
+      "unit_metric": "",
+      "specs": [
+        "🏪 beyerdynamic"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 17:24:22 +0100",
+      "pub_ts": 1798820662,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16-gb-ram-512-gb-ssd-windows-11-pro-2905003",
+      "title": "SOYO M5 Mini-PC | AMD Ryzen 3 4300U | 16 GB RAM | 512 GB SSD | Windows 11 Pro",
+      "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16-gb-ram-512-gb-ssd-windows-11-pro-2905003?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=soyo-m5-mini-pc-amd-ryzen-3-4300u-16-gb-ram-512-gb-ssd-windows-11-pro-2905003",
+      "source": "MyDealz Mini-PC",
+      "merchant": "AliExpress",
+      "category": "MINI-PC",
+      "price": 171.64,
+      "unit_metric": "",
+      "specs": [
+        "🏪 AliExpress",
+        "⚡ 16 GB RAM"
+      ],
+      "is_insane": 1,
+      "reason": "Mini-PC <= 190€",
+      "published": "Fri, 01 Jan 2027 13:11:41 +0100",
+      "pub_ts": 1798805501,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/intenso-festplatte-8-tb-hdd-35-zoll-mit-einausschalter-2904979",
+      "title": "INTENSO Festplatte, 8 TB HDD , 3,5 Zoll mit Ein/Ausschalter",
+      "link": "https://www.mydealz.de/deals/intenso-festplatte-8-tb-hdd-35-zoll-mit-einausschalter-2904979?utm_source=rss&utm_medium=rss&utm_campaign=group-festplatten&utm_content=intenso-festplatte-8-tb-hdd-35-zoll-mit-einausschalter-2904979",
+      "source": "MyDealz Festplatten",
+      "merchant": "MediaMarkt",
+      "category": "HDD",
+      "price": 180.66,
+      "unit_metric": "22.58 €/TB (8 TB)",
+      "specs": [
+        "🏪 MediaMarkt",
+        "💾 8 TB",
+        "📦 Extern"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 12:47:36 +0100",
+      "pub_ts": 1798804056,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/captiva-pc-mit-rtx-5080-2904949",
+      "title": "Captiva PC mit RTX 5080",
+      "link": "https://www.mydealz.de/deals/captiva-pc-mit-rtx-5080-2904949?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=captiva-pc-mit-rtx-5080-2904949",
+      "source": "MyDealz Grafikkarten",
+      "merchant": "MediaMarkt",
+      "category": "PREBUILT",
+      "price": 2705.05,
+      "unit_metric": "",
+      "specs": [
+        "🏪 MediaMarkt",
+        "🧠 7800X3D",
+        "🎮 RTX 5080"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 12:22:49 +0100",
+      "pub_ts": 1798802569,
+      "seen_at": "2027-01-01 18:39 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/samsung-galaxy-book4-edge-16-touch-laptop-snapdragon-x-elite-x1e-80-100-16gb-ram-512gb-ssd-3k-oled-win-11-fur-67339eur-at-cyberport-2904890",
       "title": "Samsung Galaxy Book4 Edge 16\" Touch Laptop (Snapdragon X Elite X1E-80-100, 16GB RAM, 512GB SSD, 3K OLED, Win 11) für 673,39€ @ Cyberport",
@@ -973,24 +1130,6 @@
       "published": "Fri, 25 Dec 2026 23:53:51 +0100",
       "pub_ts": 1798239231,
       "seen_at": "2026-12-26 00:23 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/cblabdoo5-eff-968eur-hyperx-omen-16-ap1079ng-valorant-gaming-laptop-2560x1200-240hz-500-nits-rtx5060-ryzen-7-8475hx-512gb-ssd-2901659",
-      "title": "[CB/Labdoo/5%] (eff. 968€) HyperX OMEN 16-ap1079ng - VALORANT Gaming Laptop | 2560x1600 240HZ 500 Nits| RTX5060| Ryzen 7 8475HX| 512GB SSD",
-      "link": "https://www.mydealz.de/deals/cblabdoo5-eff-968eur-hyperx-omen-16-ap1079ng-valorant-gaming-laptop-2560x1200-240hz-500-nits-rtx5060-ryzen-7-8475hx-512gb-ssd-2901659?utm_source=rss&utm_medium=rss&utm_campaign=group-grafikkarten&utm_content=cblabdoo5-eff-968eur-hyperx-omen-16-ap1079ng-valorant-gaming-laptop-2560x1200-240hz-500-nits-rtx5060-ryzen-7-8475hx-512gb-ssd-2901659",
-      "source": "MyDealz Grafikkarten",
-      "merchant": "HP",
-      "category": "SSD",
-      "price": 1199.0,
-      "unit_metric": "",
-      "specs": [
-        "🏪 HP"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 25 Dec 2026 17:18:37 +0100",
-      "pub_ts": 1798215517,
-      "seen_at": "2026-12-25 20:27 UTC"
     }
   ]
 }
