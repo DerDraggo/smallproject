@@ -1,5 +1,5 @@
 {
-  "last_scan": "2027-01-01 18:39 UTC",
+  "last_scan": "2027-01-02 00:10 UTC",
   "total_checked": 306,
   "feed_errors": [
     "MyDealz PC-Systeme: HTTP Error 404: Not Found",
@@ -7,6 +7,45 @@
     "Reddit r/buildapcsalesDE: HTTP Error 404: Not Found"
   ],
   "deals": [
+    {
+      "id": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-wifi-mainboard-am5-atx-ddr5-pcie-50-m2-wifi-6-25g-lan-2905364",
+      "title": "157° - ASUS TUF GAMING B650-PLUS WIFI Mainboard (AM5, ATX, DDR5, PCIe 5.0 M.2, WiFi 6, 2.5G LAN)",
+      "link": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-wifi-mainboard-am5-atx-ddr5-pcie-50-m2-wifi-6-25g-lan-2905364?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=asus-tuf-gaming-b650-plus-wifi-mainboard-am5-atx-ddr5-pcie-50-m2-wifi-6-25g-lan-2905364",
+      "source": "MyDealz Hot",
+      "merchant": "Amazon",
+      "category": "RAM",
+      "price": 121.67,
+      "unit_metric": "",
+      "specs": [
+        "🏪 Amazon",
+        "⚡ DDR5"
+      ],
+      "is_insane": 0,
+      "reason": "Keyword: bestpreis",
+      "published": "Fri, 01 Jan 2027 22:54:28 +0100",
+      "pub_ts": 1798840468,
+      "seen_at": "2027-01-02 00:10 UTC"
+    },
+    {
+      "id": "https://www.mydealz.de/deals/hhp-prodesk-600-g6-25616gb-generaluberholt-2905337",
+      "title": "HP ProDesk 600 G6 i3/256/16gb Generalüberholt",
+      "link": "https://www.mydealz.de/deals/hhp-prodesk-600-g6-25616gb-generaluberholt-2905337?utm_source=rss&utm_medium=rss&utm_campaign=group-elektronik&utm_content=hhp-prodesk-600-g6-25616gb-generaluberholt-2905337",
+      "source": "MyDealz Elektronik",
+      "merchant": "Alternate",
+      "category": "RAM",
+      "price": 208.0,
+      "unit_metric": "13.00 €/GB (16 GB)",
+      "specs": [
+        "🏪 Alternate",
+        "🧠 16 GB",
+        "⚡ DDR4"
+      ],
+      "is_insane": 0,
+      "reason": "Aktueller Treffer",
+      "published": "Fri, 01 Jan 2027 20:23:56 +0100",
+      "pub_ts": 1798831436,
+      "seen_at": "2027-01-02 00:10 UTC"
+    },
     {
       "id": "https://www.mydealz.de/deals/patriot-p400-lite-2-tb-ssd-m2-nvme-ssd-pcie-40-x4-2280-35002700-mbs-bei-mindstar-versandkostenfrei-2905171",
       "title": "101° - Patriot P400 Lite 2 TB SSD / M.2 NVMe SSD (PCIe 4.0 x4, 2280, 3.500/2.700 MB/s) bei MindStar versandkostenfrei",
@@ -1110,26 +1149,6 @@
       "published": "Sat, 26 Dec 2026 09:31:25 +0100",
       "pub_ts": 1798273885,
       "seen_at": "2026-12-26 13:32 UTC"
-    },
-    {
-      "id": "https://www.mydealz.de/deals/gigabyte-b650m-aorus-elute-ax-ice-am5-mainboard-2901798",
-      "title": "Gigabyte B650M Aorus Elite AX ICE (AM5 Mainboard)",
-      "link": "https://www.mydealz.de/deals/gigabyte-b650m-aorus-elute-ax-ice-am5-mainboard-2901798?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gigabyte-b650m-aorus-elute-ax-ice-am5-mainboard-2901798",
-      "source": "MyDealz Neu",
-      "merchant": "Joybuy",
-      "category": "RAM",
-      "price": 76.55,
-      "unit_metric": "",
-      "specs": [
-        "🏪 Joybuy",
-        "⚡ DDR5",
-        "⏱️ 5200 MHz"
-      ],
-      "is_insane": 0,
-      "reason": "Aktueller Treffer",
-      "published": "Fri, 25 Dec 2026 23:53:51 +0100",
-      "pub_ts": 1798239231,
-      "seen_at": "2026-12-26 00:23 UTC"
     }
   ]
 }
